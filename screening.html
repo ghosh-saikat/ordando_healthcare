@@ -1,0 +1,1656 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Orlando Heart & Vascular Center</title>
+
+    <!-- Tailwind CSS -->
+    <link rel="stylesheet" href="./src/output.css" />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <!-- Swiper CSS: Keep if another part of this page uses Swiper -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+  </head>
+
+  <body>
+    <!-- Navbar -->
+    <header
+      class="relative w-full bg-white font-[inter,sans-serif] tracking-widest"
+    >
+      <div
+        class="mx-auto flex max-w-[1440px] items-center justify-between px-4 py-3 lg:px-6"
+      >
+        <!-- Logo -->
+        <a
+          href="./index.html"
+          class="flex shrink-0 items-center"
+          aria-label="Orlando Heart & Vascular Center home"
+        >
+          <img
+            src="./assets/image 1989.png"
+            alt="Orlando Heart & Vascular Center"
+            class="h-auto w-[145px] sm:w-[165px]"
+          />
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav aria-label="Primary navigation">
+          <ul
+            class="hidden items-center gap-5 min-[1120px]:flex xl:gap-7 font-sans font-normal"
+          >
+            <li>
+              <a
+                href="./index.html"
+                class="whitespace-nowrap text-[14px] text-[#292735] transition hover:text-[#7890a7]"
+                >Home</a
+              >
+            </li>
+            <li>
+              <a
+                href="./about.html"
+                class="whitespace-nowrap text-[14px] text-[#292735] transition hover:text-[#7890a7]"
+                >About</a
+              >
+            </li>
+            <li>
+              <a
+                href="./screening.html"
+                class="whitespace-nowrap text-[14px] text-[#292735] transition hover:text-[#7890a7]"
+                >Screening</a
+              >
+            </li>
+            <li>
+              <a
+                href="./services.html"
+                class="whitespace-nowrap text-[14px] text-[#292735] transition hover:text-[#7890a7]"
+                >Treatments</a
+              >
+            </li>
+            <li>
+              <a
+                href="#locations"
+                class="whitespace-nowrap text-[14px] text-[#292735] transition hover:text-[#7890a7]"
+                >Locations</a
+              >
+            </li>
+            <li>
+              <a
+                href="#contact"
+                class="whitespace-nowrap text-[14px] text-[#292735] transition hover:text-[#7890a7]"
+                >Contact</a
+              >
+            </li>
+          </ul>
+        </nav>
+
+        <!-- Desktop Right Side -->
+        <div
+          class="hidden items-center gap-5 min-[1120px]:flex font-sans font-normal"
+        >
+          <!-- Phone -->
+          <a
+            href="tel:4074827788"
+            class="flex items-center gap-2 whitespace-nowrap text-[14px] text-[#527393]"
+          >
+            <img
+              src="./assets/Call.png"
+              class="h-4 w-5 object-contain"
+              alt=""
+            />
+            <span>407 482 7788</span>
+          </a>
+
+          <!-- Language -->
+          <button
+            type="button"
+            class="flex items-center gap-1 whitespace-nowrap text-[14px] text-[#292735]"
+          >
+            <img
+              src="./assets/united-kingdom.png"
+              alt="English"
+              class="h-4 w-5 object-cover"
+            />
+
+            <span>En</span>
+
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="1.5"
+              stroke="currentColor"
+              class="h-3 w-3"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="m19.5 8.25-7.5 7.5-7.5-7.5"
+              />
+            </svg>
+          </button>
+
+          <!-- Appointment Button -->
+          <a
+            href="#"
+            class="whitespace-nowrap rounded-full bg-[#2B283B] px-5 py-2.5 text-center text-[14px] font-medium text-white transition hover:bg-[#414052]"
+          >
+            Schedule Appointment
+          </a>
+        </div>
+
+        <!-- Hamburger Button -->
+        <button
+          id="menuToggle"
+          type="button"
+          class="flex h-10 w-10 flex-col items-center justify-center gap-[5px] rounded-md border border-gray-200 bg-white min-[1120px]:hidden"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobileMenu"
+        >
+          <span
+            class="h-[2px] w-5 rounded bg-[#292735] transition-all duration-300"
+          ></span>
+          <span
+            class="h-[2px] w-5 rounded bg-[#292735] transition-all duration-300"
+          ></span>
+          <span
+            class="h-[2px] w-5 rounded bg-[#292735] transition-all duration-300"
+          ></span>
+        </button>
+      </div>
+
+      <!-- Mobile Menu -->
+      <nav
+        id="mobileMenu"
+        aria-label="Mobile navigation"
+        class="absolute left-0 top-full z-50 hidden w-full border-t border-gray-100 bg-white px-5 py-5 shadow-lg min-[1120px]:hidden"
+      >
+        <!-- Mobile Links -->
+        <ul class="m-0 flex list-none flex-col p-0 font-sans font-normal">
+          <li class="w-full border-b border-gray-100 py-[12px]">
+            <a
+              href="./index.html"
+              class="block text-sm transition hover:text-[#7890a7]"
+            >
+              Home
+            </a>
+          </li>
+          <li class="w-full border-b border-gray-100 py-[12px]">
+            <a
+              href="./about.html"
+              class="block text-sm transition hover:text-[#7890a7]"
+            >
+              About
+            </a>
+          </li>
+          <li class="w-full border-b border-gray-100 py-[12px]">
+            <a
+              href="./screening.html"
+              class="block text-sm transition hover:text-[#7890a7]"
+            >
+              Screening
+            </a>
+          </li>
+          <li class="w-full border-b border-gray-100 py-[12px]">
+            <a
+              href="./services.html"
+              class="block text-sm transition hover:text-[#7890a7]"
+            >
+              Treatments
+            </a>
+          </li>
+          <li class="w-full border-b border-gray-100 py-[12px]">
+            <a
+              href="#locations"
+              class="block text-sm transition hover:text-[#7890a7]"
+            >
+              Locations
+            </a>
+          </li>
+          <li class="w-full border-b border-gray-100 py-[12px]">
+            <a
+              href="#contact"
+              class="block text-sm transition hover:text-[#7890a7]"
+            >
+              Contact
+            </a>
+          </li>
+        </ul>
+
+        <!-- Mobile Phone -->
+        <a
+          href="tel:4074827788"
+          class="mt-5 flex items-center gap-2 text-sm text-[#527393] font-sans font-normal"
+        >
+          <img src="./assets/Call.png" class="h-4 w-5 object-cover" alt="" />
+          <span>407 482 7788</span>
+        </a>
+
+        <!-- Mobile Language -->
+        <button type="button" class="mt-4 flex items-center gap-2 text-sm">
+          <img
+            src="./assets/united-kingdom.png"
+            alt="English"
+            class="h-3 w-4 object-cover"
+          />
+          <span class="font-sans font-normal">English</span>
+          <span class="text-xs">⌄</span>
+        </button>
+
+        <!-- Mobile Appointment -->
+        <a
+          href="#"
+          class="mt-5 block w-full rounded-full bg-[#2B283B] px-5 py-3 font-sans font-normal text-center text-sm w-fit! text-white transition hover:bg-[#414052]"
+        >
+          Schedule Appointment
+        </a>
+      </nav>
+    </header>
+    <main>
+      <!-- ==================== Hero Section ==================== -->
+      <section class="mx-auto mt-2 w-full max-w-[1440px] px-[20px]">
+        <!-- Hero Background Image -->
+        <div
+          class="flex items-center justify-center rounded-xl bg-cover bg-top bg-no-repeat px-4 py-[80px] sm:py-[210px]"
+          style="
+            background-image: url(&quot;./assets/screening-hero-bg.png&quot;);
+          "
+        >
+          <!-- Hero Content -->
+          <div
+            class="flex w-full max-w-[850px] flex-col items-center text-center text-white"
+          >
+            <!-- Heading -->
+            <h1
+              class="font-[instrument] text-[35px] font-normal leading-[1em] sm:text-[40px] md:text-[48px] lg:text-[62px]"
+            >
+              Heart Symptoms Don't Wait.
+
+              <span class="mt-1 block font-[inria] font-semibold italic">
+                Neither Should You.
+              </span>
+            </h1>
+
+            <!-- Description -->
+            <p
+              class="mt-4 max-w-[790px] font-[sans] text-[16px] font-extralight leading-[1.2em] text-white sm:text-xl"
+            >
+              Early screening and preventive care can stop heart disease before
+              symptoms start. Our compassionate team offers same-week
+              appointments — no waiting, no stress.
+            </p>
+
+            <!-- Buttons -->
+            <div
+              class="mt-6 flex w-full flex-col items-center justify-center gap-3 sm:flex-row"
+            >
+              <a
+                href="#"
+                class="w-full rounded-full bg-white px-6 py-3 text-sm font-medium text-[#292735] shadow-sm transition hover:bg-gray-100 sm:w-auto md:text-base"
+              >
+                Book Same-Week Appointment
+              </a>
+
+              <a
+                href="#"
+                class="w-full rounded-full border border-white/60 px-6 py-3 text-sm font-medium text-white transition hover:bg-white/10 sm:w-auto md:text-base"
+              >
+                New Patient Information
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Feature Cards -->
+        <section
+          class="mx-auto -mt-10 w-full max-w-[1440px] px-4 sm:px-6 lg:px-8"
+        >
+          <div
+            class="grid grid-cols-1 items-center gap-4 md:gap-0 lg:grid-cols-[1fr_1.08fr_1fr]"
+          >
+            <!-- First Card -->
+            <div
+              class="flex min-h-[140px] flex-col items-center justify-center gap-3 rounded-xl bg-white px-4 py-6 text-center shadow-[0_5px_25px_rgba(35,35,60,0.07)] md:rounded-r-none"
+            >
+              <img src="./assets/heart-icon-screening.png" alt="" />
+
+              <div>
+                <h3
+                  class="text-[20px] font-semibold leading-snug text-[#212529] lg:text-xl"
+                >
+                  1 in 3 Adults has Heart Disease
+                </h3>
+
+                <p class="mt-1 text-[16px] text-[#212529]">
+                  — many don't know it.
+                </p>
+              </div>
+            </div>
+
+            <!-- Middle Highlighted Card -->
+            <div
+              class="flex min-h-[174px] flex-col items-center justify-center gap-3 rounded-2xl bg-gradient-to-t from-[#C6CFF1] to-[#F1F3FF] px-4 py-7 text-center shadow-[0_8px_28px_rgba(35,35,60,0.12)]"
+            >
+              <img src="./assets/heart-icon2-screening.png" alt="" />
+
+              <div>
+                <h3
+                  class="text-[20px] font-semibold leading-snug text-[#212529] lg:text-2xl"
+                >
+                  Up to 80% of heart
+                </h3>
+
+                <p class="mt-1 text-[16px] text-[#212529]">
+                  attacks are preventable.
+                </p>
+              </div>
+            </div>
+
+            <!-- Third Card -->
+            <div
+              class="flex min-h-[140px] flex-col items-center justify-center gap-3 rounded-xl bg-white px-4 py-6 text-center shadow-[0_5px_25px_rgba(35,35,60,0.07)] md:rounded-l-none"
+            >
+              <img src="./assets/heart-icon-screening.png" alt="" />
+
+              <div>
+                <h3
+                  class="text-[18px] font-semibold leading-snug text-[#212529] lg:text-xl"
+                >
+                  Same-week screening
+                </h3>
+
+                <p class="mt-1 text-[16px] text-[#212529]">
+                  can make all the difference.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </section>
+
+      <!-- ==================== Why Get Screened Section ==================== -->
+      <section class="mx-auto w-full max-w-[1440px] px-4 py-12 sm:px-6 lg:px-5">
+        <!-- Section Heading -->
+        <h2
+          class="mb-8 text-center font-instrument text-[30px] font-medium leading-tight text-[#292929] sm:mb-10 lg:text-[60px]"
+        >
+          Why Get
+          <span class="font-[inria] font-bold italic text-[#A18CEB]">
+            Screened?
+          </span>
+        </h2>
+
+        <!-- Cards Grid -->
+        <div class="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          <!-- Card 1 -->
+          <div
+            class="flex min-h-[210px] flex-col items-center justify-start rounded-2xl bg-white px-5 py-6 text-center shadow-[0_16px_44px_rgba(213,219,228,0.44)]"
+          >
+            <div
+              class="mb-4 flex size-[90px] items-center justify-center rounded-full bg-[#F5F5F5]"
+            >
+              <img
+                src="./assets/heart-icon3.png"
+                class="size-[44px] object-cover"
+                alt=""
+              />
+            </div>
+
+            <h3 class="mb-3 font-inter text-[24px] font-medium text-[#292735]">
+              Silent Threat:
+            </h3>
+
+            <p class="font-inter text-[18px] leading-relaxed text-gray-600">
+              Heart disease develops over decades. By the time you feel
+              symptoms, significant damage may already exist.
+            </p>
+          </div>
+
+          <!-- Card 2 -->
+          <div
+            class="flex min-h-[210px] flex-col items-center justify-center rounded-2xl bg-white px-5 py-6 text-center shadow-[0_16px_44px_rgba(213,219,228,0.44)]"
+          >
+            <div
+              class="mb-4 flex size-[90px] items-center justify-center rounded-full bg-[#F5F5F6]"
+            >
+              <img
+                src="./assets/heart+icon.png"
+                class="size-[44px] object-cover"
+                alt=""
+              />
+            </div>
+
+            <h3 class="mb-3 font-inter text-[24px] font-medium text-[#292735]">
+              Early Detection Saves Lives:
+            </h3>
+
+            <p class="font-inter text-[18px] leading-relaxed text-gray-600">
+              Screening tests detect arterial blockages, irregular rhythms, and
+              valve problems years before heart attacks or strokes occur.
+            </p>
+          </div>
+
+          <!-- Card 3 -->
+          <div
+            class="flex min-h-[210px] flex-col items-center justify-center rounded-2xl bg-white px-5 py-6 text-center shadow-[0_16px_44px_rgba(213,219,228,0.44)]"
+          >
+            <div
+              class="mb-4 flex size-[90px] items-center justify-center rounded-full bg-[#F5F5F6]"
+            >
+              <img
+                src="./assets/heart-icon4.png"
+                class="size-[44px] object-cover"
+                alt=""
+              />
+            </div>
+
+            <h3 class="mb-3 font-inter text-[24px] font-medium text-[#292735]">
+              It's Easier Than You Think:
+            </h3>
+
+            <p class="font-inter text-[18px] leading-relaxed text-gray-600">
+              Most screenings are painless, take less than an hour, and may be
+              covered by insurance.
+            </p>
+          </div>
+        </div>
+
+        <!-- Bottom Button -->
+        <div class="mt-8 flex justify-center sm:mt-10">
+          <a
+            href="#"
+            class="inline-flex min-h-11 items-center justify-center rounded-full bg-[#2B2740] px-9 py-3 text-[13px] font-medium text-white transition-colors duration-300 hover:bg-[#A18CEB] sm:text-base"
+          >
+            See What Screenings You Need
+          </a>
+        </div>
+      </section>
+
+      <!-- ==================== Heart Screening Section ==================== -->
+      <section class="w-full px-4 py-12 sm:px-6 lg:px-8">
+        <div class="mx-auto max-w-[1440px]">
+          <!-- Section Header -->
+          <div
+            class="mb-16 grid grid-cols-1 items-center gap-4 lg:mb-10 lg:grid-cols-[1.4fr_1fr]"
+          >
+            <div>
+              <h2
+                class="font-instrument text-[30px] font-medium leading-[1em] text-[#212529] lg:text-[60px]"
+              >
+                What's Included in <br />
+                <span class="font-inria font-normal italic text-[#9787E5]">
+                  Your Heart Screening
+                </span>
+              </h2>
+
+              <p class="mt-2 font-inter text-base text-[#464747] sm:text-lg">
+                Comprehensive Evaluation to Assess Your Heart Health
+              </p>
+            </div>
+
+            <p
+              class="max-w-md font-inter text-base leading-relaxed text-[#212529] sm:text-xl lg:justify-self-end"
+            >
+              Based on your age, symptoms, and risk factors, your screening may
+              include:
+            </p>
+          </div>
+
+          <!-- Screening Cards Grid -->
+          <div class="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            <!-- Card 1: Physical Exam -->
+            <div
+              class="flex h-full flex-col rounded-2xl bg-white px-5 py-14 shadow-[0_16px_44px_rgba(213,219,228,0.44)] sm:px-[45px]"
+            >
+              <div class="mb-3 flex justify-center">
+                <div
+                  class="flex size-[90px] items-center justify-center rounded-full bg-[#F4F4F5]"
+                >
+                  <img
+                    src="./assets/comprehensive.png"
+                    class="size-[50px] object-cover"
+                    alt=""
+                  />
+                </div>
+              </div>
+
+              <p class="mb-3 text-center text-base text-[#9787E5]">
+                Core Screening Tests
+              </p>
+
+              <h3
+                class="mb-4 text-center text-[24px] font-medium leading-snug text-[#212529]"
+              >
+                Comprehensive Physical Exam & Risk Assessment
+              </h3>
+
+              <ul
+                class="mx-auto mt-8 space-y-3 text-[18px] leading-relaxed text-[#212529]"
+              >
+                <li class="flex items-start gap-4">
+                  <img src="./assets/fi_753344.png" alt="" class="mt-1" />
+                  Medical history review
+                </li>
+
+                <li class="flex items-start gap-4">
+                  <img src="./assets/fi_753344.png" alt="" class="mt-1" />
+                  Family history evaluation
+                </li>
+
+                <li class="flex items-start gap-4">
+                  <img src="./assets/fi_753344.png" alt="" class="mt-1" />
+                  Blood pressure measurement
+                </li>
+
+                <li class="flex items-start gap-4">
+                  <img src="./assets/fi_753344.png" alt="" class="mt-1" />
+                  Heart and lung examination
+                </li>
+
+                <li class="flex items-start gap-4">
+                  <img src="./assets/fi_753344.png" alt="" />
+                  Cardiovascular risk calculation
+                </li>
+              </ul>
+            </div>
+
+            <!-- Card 2: Electrocardiogram -->
+            <div
+              class="flex h-full flex-col rounded-2xl bg-white px-5 py-14 shadow-[0_16px_44px_rgba(213,219,228,0.44)] sm:px-[45px]"
+            >
+              <div class="mb-3 flex justify-center">
+                <div
+                  class="flex size-[90px] items-center justify-center rounded-full bg-[#F4F4F5]"
+                >
+                  <img
+                    src="./assets/electro.png"
+                    class="size-[50px] object-cover"
+                    alt=""
+                  />
+                </div>
+              </div>
+
+              <p class="mb-3 text-center text-base text-[#9787E5]">
+                Core Screening Tests
+              </p>
+
+              <h3
+                class="mb-4 text-center text-[24px] font-medium leading-snug text-[#212529]"
+              >
+                Electrocardiogram
+                <span class="font-inria italic text-[#9787E5]">(EKG)</span>
+              </h3>
+
+              <ul
+                class="mx-auto mt-8 space-y-3 text-[18px] leading-relaxed text-[#212529]"
+              >
+                <li class="flex items-start gap-4">
+                  <img src="./assets/fi_753344.png" alt="" class="mt-1" />
+                  Records your heart's electrical activity
+                </li>
+
+                <li class="flex items-start gap-4">
+                  <img src="./assets/fi_753344.png" alt="" class="mt-1" />
+                  Detects irregular rhythms and previous heart attacks
+                </li>
+
+                <li class="flex items-start gap-4">
+                  <img src="./assets/fi_753344.png" alt="" class="mt-1" />
+                  Takes 5-10 minutes
+                </li>
+
+                <li class="flex items-start gap-4">
+                  <img src="./assets/fi_753344.png" alt="" class="mt-1" />
+                  Completely painless
+                </li>
+              </ul>
+            </div>
+
+            <!-- Card 3: Echocardiogram -->
+            <div
+              class="flex h-full flex-col rounded-2xl bg-white px-5 py-14 shadow-[0_16px_44px_rgba(213,219,228,0.44)] sm:px-[45px]"
+            >
+              <div class="mb-3 flex justify-center">
+                <div
+                  class="flex size-[90px] items-center justify-center rounded-full bg-[#F4F4F5]"
+                >
+                  <img
+                    src="./assets/comprehensive.png"
+                    class="size-[50px] object-cover"
+                    alt=""
+                  />
+                </div>
+              </div>
+
+              <p class="mb-3 text-center text-base text-[#9787E5]">
+                Core Screening Tests
+              </p>
+
+              <h3
+                class="mb-4 text-center text-[24px] font-medium leading-snug text-[#212529]"
+              >
+                Echocardiogram
+                <span class="font-inria italic text-[#9787E5]">
+                  (Heart Ultrasound)
+                </span>
+              </h3>
+
+              <ul
+                class="mx-auto mt-8 space-y-3 text-[18px] leading-relaxed text-[#212529]"
+              >
+                <li class="flex items-start gap-4">
+                  <img src="./assets/fi_753344.png" alt="" class="mt-1" />
+                  Shows your heart's structure and function
+                </li>
+
+                <li class="flex items-start gap-4">
+                  <img src="./assets/fi_753344.png" alt="" class="mt-1" />
+                  Evaluates heart valves and pumping strength
+                </li>
+
+                <li class="flex items-start gap-4">
+                  <img src="./assets/fi_753344.png" alt="" class="mt-1" />
+                  Detects heart failure and valve problems
+                </li>
+
+                <li class="flex items-start gap-4">
+                  <img src="./assets/fi_753344.png" alt="" class="mt-1" />
+                  Takes 30-45 minutes
+                </li>
+
+                <li class="flex items-start gap-4">
+                  <img src="./assets/fi_753344.png" alt="" class="mt-1" />
+                  Non-invasive, uses sound waves (like pregnancy ultrasound)
+                </li>
+              </ul>
+            </div>
+
+            <!-- Card 4: Stress Testing -->
+            <div
+              class="flex h-full flex-col rounded-2xl bg-white px-5 py-14 shadow-[0_16px_44px_rgba(213,219,228,0.44)] sm:px-[45px]"
+            >
+              <div class="mb-3 flex justify-center">
+                <div
+                  class="flex size-[90px] items-center justify-center rounded-full bg-[#F4F4F5]"
+                >
+                  <img
+                    src="./assets/stress.png"
+                    class="size-[50px] object-cover"
+                    alt=""
+                  />
+                </div>
+              </div>
+
+              <p class="mb-3 text-center text-base text-[#9787E5]">
+                Additional Tests Based on Your Risk
+              </p>
+
+              <h3
+                class="mb-4 text-center text-[24px] font-medium leading-snug text-[#212529]"
+              >
+                Stress Testing
+              </h3>
+
+              <ul
+                class="mx-auto mt-8 space-y-3 text-[18px] leading-relaxed text-[#212529]"
+              >
+                <li class="flex items-start gap-4">
+                  <img src="./assets/fi_753344.png" alt="" class="mt-1" />
+                  Evaluates heart function during exercise
+                </li>
+
+                <li class="flex items-start gap-4">
+                  <img src="./assets/fi_753344.png" alt="" class="mt-1" />
+                  Detects blocked coronary arteries
+                </li>
+
+                <li class="flex items-start gap-4">
+                  <img src="./assets/fi_753344.png" alt="" class="mt-1" />
+                  Treadmill or pharmacological (medication-based) options
+                </li>
+
+                <li class="flex items-start gap-4">
+                  <img src="./assets/fi_753344.png" alt="" class="mt-1" />
+                  Takes 30-45 minutes
+                </li>
+              </ul>
+            </div>
+
+            <!-- Card 5: Original repeated Echocardiogram content retained -->
+            <div
+              class="flex h-full flex-col rounded-2xl bg-white px-5 py-14 shadow-[0_16px_44px_rgba(213,219,228,0.44)] sm:px-[45px]"
+            >
+              <div class="mb-3 flex justify-center">
+                <div
+                  class="flex size-[90px] items-center justify-center rounded-full bg-[#F4F4F5]"
+                >
+                  <img
+                    src="./assets/comprehensive.png"
+                    class="size-[50px] object-cover"
+                    alt=""
+                  />
+                </div>
+              </div>
+
+              <p class="mb-3 text-center text-base text-[#9787E5]">
+                Core Screening Tests
+              </p>
+
+              <h3
+                class="mb-4 text-center text-[24px] font-medium leading-snug text-[#212529]"
+              >
+                Echocardiogram
+                <span class="font-inria italic text-[#9787E5]">
+                  (Heart Ultrasound)
+                </span>
+              </h3>
+
+              <ul
+                class="mx-auto mt-8 space-y-3 text-[18px] leading-relaxed text-[#212529]"
+              >
+                <li class="flex items-start gap-4">
+                  <img src="./assets/fi_753344.png" alt="" class="mt-1" />
+                  Shows your heart's structure and function
+                </li>
+
+                <li class="flex items-start gap-4">
+                  <img src="./assets/fi_753344.png" alt="" class="mt-1" />
+                  Evaluates heart valves and pumping strength
+                </li>
+
+                <li class="flex items-start gap-4">
+                  <img src="./assets/fi_753344.png" alt="" class="mt-1" />
+                  Detects heart failure and valve problems
+                </li>
+
+                <li class="flex items-start gap-4">
+                  <img src="./assets/fi_753344.png" alt="" class="mt-1" />
+                  Takes 30-45 minutes
+                </li>
+
+                <li class="flex items-start gap-4">
+                  <img src="./assets/fi_753344.png" alt="" class="mt-1" />
+                  Non-invasive, uses sound waves (like pregnancy ultrasound)
+                </li>
+              </ul>
+            </div>
+
+            <!-- Card 6: Original repeated Echocardiogram content retained -->
+            <div
+              class="flex h-full flex-col rounded-2xl bg-white px-5 py-14 shadow-[0_16px_44px_rgba(213,219,228,0.44)] sm:px-[45px]"
+            >
+              <div class="mb-3 flex justify-center">
+                <div
+                  class="flex size-[90px] items-center justify-center rounded-full bg-[#F4F4F5]"
+                >
+                  <img
+                    src="./assets/comprehensive.png"
+                    class="size-[50px] object-cover"
+                    alt=""
+                  />
+                </div>
+              </div>
+
+              <p class="mb-3 text-center text-base text-[#9787E5]">
+                Core Screening Tests
+              </p>
+
+              <h3
+                class="mb-4 text-center text-[24px] font-medium leading-snug text-[#212529]"
+              >
+                Echocardiogram
+                <span class="font-inria italic text-[#9787E5]">
+                  (Heart Ultrasound)
+                </span>
+              </h3>
+
+              <ul
+                class="mx-auto mt-8 space-y-3 text-[18px] leading-relaxed text-[#212529]"
+              >
+                <li class="flex items-start gap-4">
+                  <img src="./assets/fi_753344.png" alt="" class="mt-1" />
+                  Shows your heart's structure and function
+                </li>
+
+                <li class="flex items-start gap-4">
+                  <img src="./assets/fi_753344.png" alt="" class="mt-1" />
+                  Evaluates heart valves and pumping strength
+                </li>
+
+                <li class="flex items-start gap-4">
+                  <img src="./assets/fi_753344.png" alt="" class="mt-1" />
+                  Detects heart failure and valve problems
+                </li>
+
+                <li class="flex items-start gap-4">
+                  <img src="./assets/fi_753344.png" alt="" class="mt-1" />
+                  Takes 30-45 minutes
+                </li>
+
+                <li class="flex items-start gap-4">
+                  <img src="./assets/fi_753344.png" alt="" />
+                  Non-invasive, uses sound waves (like pregnancy ultrasound)
+                </li>
+              </ul>
+            </div>
+
+            <!-- Card 7: Blood Work -->
+            <div
+              class="flex h-full flex-col rounded-2xl bg-white px-5 py-14 shadow-[0_16px_44px_rgba(213,219,228,0.44)] sm:px-[45px]"
+            >
+              <div class="mb-3 flex justify-center">
+                <div
+                  class="flex size-[90px] items-center justify-center rounded-full bg-[#F4F4F5]"
+                >
+                  <img
+                    src="./assets/blood.png"
+                    class="size-[50px] object-cover"
+                    alt=""
+                  />
+                </div>
+              </div>
+
+              <p class="mb-3 text-center text-base text-[#9787E5]">
+                Additional Tests Based on Your Risk
+              </p>
+
+              <h3
+                class="mb-4 text-center text-[24px] font-medium leading-snug text-[#212529]"
+              >
+                Blood Work
+                <span class="font-inria italic text-[#9787E5]">
+                  (If Needed)
+                </span>
+              </h3>
+
+              <ul
+                class="mx-auto mt-8 space-y-3 text-[18px] leading-relaxed text-[#212529]"
+              >
+                <li class="flex items-start gap-4">
+                  <img src="./assets/fi_753344.png" alt="" class="mt-1" />
+                  Cholesterol panel (lipid profile)
+                </li>
+
+                <li class="flex items-start gap-4">
+                  <img src="./assets/fi_753344.png" alt="" class="mt-1" />
+                  Blood sugar (diabetes screening)
+                </li>
+
+                <li class="flex items-start gap-4">
+                  <img src="./assets/fi_753344.png" alt="" class="mt-1" />
+                  Other cardiac markers
+                </li>
+
+                <li class="flex items-start gap-4">
+                  <img src="./assets/fi_753344.png" alt="" class="mt-1" />
+                  Takes 30-45 minutes
+                </li>
+
+                <li class="flex items-start gap-4">
+                  <img src="./assets/fi_753344.png" alt="" class="mt-1" />
+                  Non-invasive, uses sound waves (like pregnancy ultrasound)
+                </li>
+              </ul>
+            </div>
+
+            <!-- Card 8: Nuclear Stress Test -->
+            <div
+              class="flex h-full flex-col rounded-2xl bg-white px-5 py-14 shadow-[0_16px_44px_rgba(213,219,228,0.44)] sm:px-[45px]"
+            >
+              <div class="mb-3 flex justify-center">
+                <div
+                  class="flex size-[90px] items-center justify-center rounded-full bg-[#F4F4F5]"
+                >
+                  <img
+                    src="./assets/nuclear.png"
+                    class="size-[50px] object-cover"
+                    alt=""
+                  />
+                </div>
+              </div>
+
+              <p class="mb-3 text-center text-base text-[#9787E5]">
+                Advanced Imaging (when indicated)
+              </p>
+
+              <h3
+                class="mb-4 text-center text-[24px] font-medium leading-snug text-[#212529]"
+              >
+                Nuclear Stress Test
+              </h3>
+
+              <ul
+                class="mx-auto mt-8 space-y-3 text-[18px] leading-relaxed text-[#212529]"
+              >
+                <li class="flex items-start gap-4">
+                  <img src="./assets/fi_753344.png" alt="" class="mt-1" />
+                  More detailed evaluation of blood flow to heart
+                </li>
+
+                <li class="flex items-start gap-4">
+                  <img src="./assets/fi_753344.png" alt="" class="mt-1" />
+                  Uses small amount of radioactive tracer
+                </li>
+
+                <li class="flex items-start gap-4">
+                  <img src="./assets/fi_753344.png" alt="" class="mt-1" />
+                  Recommended for high-risk patients or unclear standard stress
+                  test
+                </li>
+
+                <li class="flex items-start gap-4">
+                  <img src="./assets/fi_753344.png" alt="" class="mt-1" />
+                  Takes 30-45 minutes
+                </li>
+              </ul>
+            </div>
+
+            <!-- Card 9: Coronary Calcium Scoring -->
+            <div
+              class="flex h-full flex-col rounded-2xl bg-white px-5 py-14 shadow-[0_16px_44px_rgba(213,219,228,0.44)] sm:px-[45px]"
+            >
+              <div class="mb-3 flex justify-center">
+                <div
+                  class="flex size-[90px] items-center justify-center rounded-full bg-[#F4F4F5]"
+                >
+                  <img
+                    src="./assets/coronary.png"
+                    class="size-[50px] object-cover"
+                    alt=""
+                  />
+                </div>
+              </div>
+
+              <p class="mb-3 text-center text-base text-[#9787E5]">
+                Advanced Imaging (when indicated)
+              </p>
+
+              <h3
+                class="mb-4 text-center text-[24px] font-medium leading-snug text-[#212529]"
+              >
+                Coronary Calcium Scoring
+                <span class="font-inria italic text-[#9787E5]">
+                  (CT scan)
+                </span>
+              </h3>
+
+              <ul
+                class="mx-auto mt-8 space-y-3 text-[18px] leading-relaxed text-[#212529]"
+              >
+                <li class="flex items-start gap-4">
+                  <img src="./assets/fi_753344.png" alt="" class="mt-1" />
+                  Detects calcium buildup in coronary arteries
+                </li>
+
+                <li class="flex items-start gap-4">
+                  <img src="./assets/fi_753344.png" alt="" class="mt-1" />
+                  Early warning sign of heart disease
+                </li>
+
+                <li class="flex items-start gap-4">
+                  <img src="./assets/fi_753344.png" alt="" class="mt-1" />
+                  Quick, non-invasive scan
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== Who Should Be Screened Section ==================== -->
+      <section class="mx-auto w-full px-4 py-12 sm:px-6 lg:px-8 lg:py-16">
+        <div
+          class="mx-auto grid max-w-[1440px] grid-cols-1 items-start gap-8 lg:grid-cols-2 lg:gap-12"
+        >
+          <!-- Left Content -->
+          <div>
+            <p class="mb-3 text-xl text-[#212529]">Who Should Be Screened?</p>
+
+            <h2
+              class="font-instrument text-[30px] font-medium leading-[1em] text-[#212529] lg:text-[60px]"
+            >
+              Is Heart Screening
+              <span class="block font-inria font-medium italic text-[#9787E5]">
+                Right for You?
+              </span>
+            </h2>
+
+            <p class="mt-4 text-[18px] leading-relaxed text-[#212529]">
+              Even one of these risk factors means screening could save your
+              life.
+            </p>
+
+            <!-- Checklist -->
+            <ul class="mt-6 space-y-4 text-[16px] text-[#212529]">
+              <li class="flex items-start gap-3">
+                <img
+                  src="./assets/fi_753344.png"
+                  class="mt-0.5 size-5 object-cover"
+                  alt=""
+                />
+                <span>
+                  Over age 40 <strong>(Men)</strong> or 50
+                  <strong>(Women)</strong>
+                </span>
+              </li>
+
+              <li class="flex items-start gap-3">
+                <img
+                  src="./assets/fi_753344.png"
+                  class="mt-0.5 size-5 object-cover"
+                  alt=""
+                />
+                <span>Family History of Heart Disease</span>
+              </li>
+
+              <li class="flex items-start gap-3">
+                <img
+                  src="./assets/fi_753344.png"
+                  class="mt-0.5 size-5 object-cover"
+                  alt=""
+                />
+                <span>High Blood Pressure or Cholesterol</span>
+              </li>
+
+              <li class="flex items-start gap-3">
+                <img
+                  src="./assets/fi_753344.png"
+                  class="mt-0.5 size-5 object-cover"
+                  alt=""
+                />
+                <span>Diabetes or Pre-diabetes</span>
+              </li>
+
+              <li class="flex items-start gap-3">
+                <img
+                  src="./assets/fi_753344.png"
+                  class="mt-0.5 size-5 object-cover"
+                  alt=""
+                />
+                <span>Current or Former Smoker</span>
+              </li>
+
+              <li class="flex items-start gap-3">
+                <img
+                  src="./assets/fi_753344.png"
+                  class="mt-0.5 size-5 object-cover"
+                  alt=""
+                />
+                <span>Overweight or Sedentary Lifestyle</span>
+              </li>
+
+              <li class="flex items-start gap-3">
+                <img
+                  src="./assets/fi_753344.png"
+                  class="mt-0.5 size-5 object-cover"
+                  alt=""
+                />
+                <span>
+                  Experiencing chest discomfort, shortness of breath, or unusual
+                  fatigue, palpitations, dizziness, fainting
+                </span>
+              </li>
+            </ul>
+
+            <!-- Button -->
+            <a
+              href="#"
+              class="mt-7 inline-flex w-full items-center justify-center rounded-full bg-[#2B2740] px-8 py-3 text-[20px] font-medium text-white transition hover:bg-[#9787E5] sm:w-auto sm:min-w-[420px]"
+            >
+              Schedule Your Screening
+            </a>
+          </div>
+
+          <!-- Right Image -->
+          <div>
+            <img
+              src="./assets/screening_schedule.png"
+              alt="Doctor examining a patient"
+              class="w-full rounded-xl"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== Appointment Process Section ==================== -->
+
+      <section class="mx-auto max-w-[1440px] px-4 py-12 sm:px-6 lg:py-16">
+        <!-- Section Header -->
+        <div
+          class="mb-8 flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between lg:mb-10"
+        >
+          <div>
+            <p class="mb-3 font-sans text-xl text-[#212529]">
+              What to Expect at Your Screening
+            </p>
+
+            <h2
+              class="font-instrument text-[30px] font-medium leading-tight text-[#212529] lg:text-[60px]"
+            >
+              Simple, Fast,
+              <br />
+              and
+              <span class="font-inria font-bold italic text-[#9787E5]">
+                Detailed
+              </span>
+            </h2>
+
+            <p class="mt-4 text-lg text-[#212529]">
+              Most patients return to normal activities immediately after
+              screening.
+            </p>
+          </div>
+
+          <!-- Button -->
+          <a
+            href="#"
+            class="inline-flex w-full items-center justify-center rounded-full bg-[#2B2740] px-8 py-3 font-sans text-sm font-medium text-white transition hover:bg-[#9787E5] sm:w-auto sm:min-w-[420px] sm:text-xl"
+          >
+            Book Your Appointment
+          </a>
+        </div>
+
+        <!-- Steps Grid -->
+        <div class="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          <!-- Step 1 -->
+          <div
+            class="flex flex-col items-center gap-2.5 rounded-2xl bg-white px-5 py-7 text-center shadow-[0_16px_44px_rgba(213,219,228,0.44)]"
+          >
+            <div
+              class="mb-4 flex size-[90px] items-center justify-center rounded-full bg-[#F4F4F5] text-xl text-[#302B43]"
+            >
+              <img
+                src="./assets/heart-apt1.png"
+                class="size-11 object-cover"
+                alt=""
+              />
+            </div>
+
+            <p class="mb-2 text-xl font-semibold text-[#9787E5]">Step 1:</p>
+
+            <h3 class="text-[18px] font-semibold leading-snug text-[#212529]">
+              Detailed Consultation
+            </h3>
+
+            <p
+              class="mt-6 font-sans text-[18px] leading-relaxed text-[#464747]"
+            >
+              Review your health history and risk factors with our team
+            </p>
+          </div>
+
+          <!-- Step 2 -->
+          <div
+            class="flex flex-col items-center gap-2.5 rounded-2xl bg-white px-5 py-7 text-center shadow-[0_12px_35px_rgba(213,219,228,0.4)]"
+          >
+            <div
+              class="mb-4 flex size-[90px] items-center justify-center rounded-full bg-[#F4F4F5] text-xl text-[#302B43]"
+            >
+              <img
+                src="./assets/heart-apt2.png"
+                class="size-11 object-cover"
+                alt=""
+              />
+            </div>
+
+            <p class="mb-2 text-xl font-semibold text-[#9787E5]">Step 2:</p>
+
+            <h3 class="text-[18px] font-semibold leading-snug text-[#212529]">
+              Non-Invasive Testing
+            </h3>
+
+            <p
+              class="mt-6 font-sans text-[18px] leading-relaxed text-[#464747]"
+            >
+              Painless tests performed in our comfortable office
+            </p>
+          </div>
+
+          <!-- Step 3 -->
+          <div
+            class="flex flex-col items-center gap-2.5 rounded-2xl bg-white px-5 py-7 text-center shadow-[0_12px_35px_rgba(213,219,228,0.4)]"
+          >
+            <div
+              class="mb-4 flex size-[90px] items-center justify-center rounded-full bg-[#F4F4F5] text-xl text-[#302B43]"
+            >
+              <img
+                src="./assets/heart-apt3.png"
+                class="size-11 object-cover"
+                alt=""
+              />
+            </div>
+
+            <p class="mb-2 text-xl font-semibold text-[#9787E5]">Step 3:</p>
+
+            <h3 class="text-[18px] font-semibold leading-snug text-[#212529]">
+              Results & Discussion
+            </h3>
+
+            <p
+              class="mt-6 font-sans text-[18px] leading-relaxed text-[#464747]"
+            >
+              Your doctor explains findings in plain English, same day
+            </p>
+          </div>
+
+          <!-- Step 4 -->
+          <div
+            class="flex flex-col items-center gap-2.5 rounded-2xl bg-white px-5 py-7 text-center shadow-[0_12px_35px_rgba(213,219,228,0.4)]"
+          >
+            <div
+              class="mb-4 flex size-[90px] items-center justify-center rounded-full bg-[#F4F4F5] text-xl text-[#302B43]"
+            >
+              <img
+                src="./assets/heart-apt4.png"
+                class="size-11 object-cover"
+                alt=""
+              />
+            </div>
+
+            <p class="mb-2 text-xl font-semibold text-[#9787E5]">Step 4:</p>
+
+            <h3 class="text-[18px] font-semibold leading-snug text-[#212529]">
+              Personalized Plan
+            </h3>
+
+            <p
+              class="mt-6 font-sans text-[18px] leading-relaxed text-[#464747]"
+            >
+              Get a clear roadmap for heart health, whether prevention or
+              treatment
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== Insurance Section ==================== -->
+      <section class="w-full px-4 py-12 sm:px-6 lg:px-8 lg:py-16">
+        <div class="mx-auto max-w-[1440px]">
+          <!-- Section Header -->
+          <div
+            class="mb-8 flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between"
+          >
+            <div>
+              <p class="mb-3 text-xl text-[#2B2645]">Insurance & Cost</p>
+
+              <h2
+                class="font-instrument text-[30px] font-medium leading-[1em] text-[#212529] lg:text-[60px]"
+              >
+                Most Screenings Are
+                <br />
+                Covered by
+                <span class="font-inria font-bold italic text-[#9787E5]">
+                  Insurance
+                </span>
+              </h2>
+
+              <p class="mt-4 text-lg text-[#464747]">
+                We accept most major insurance plans:
+              </p>
+            </div>
+
+            <!-- Button -->
+            <a
+              href="#"
+              class="inline-flex w-full items-center justify-center rounded-full bg-[#2B2645] px-8 py-3 font-sans text-base font-medium text-white transition hover:bg-[#9787E5] sm:w-auto sm:min-w-[200px]"
+            >
+              See Full List
+            </a>
+          </div>
+
+          <!-- Brand Marquee -->
+          <div
+            class="marquee-wrapper overflow-hidden border border-dashed border-[#D8D0FA] py-6"
+          >
+            <div
+              class="flex w-max animate-marquee items-center gap-12 sm:gap-16 lg:gap-20"
+            >
+              <!-- First Logo Group -->
+              <div
+                class="flex shrink-0 items-center gap-12 sm:gap-16 lg:gap-20"
+              >
+                <img
+                  src="./assets/Blue-Cross-Blue-Shield-Logo 1.png"
+                  alt="BlueCross BlueShield"
+                  class="h-10 w-auto max-w-[150px] object-contain"
+                />
+
+                <img
+                  src="./assets/Aetna-Logo 2.png"
+                  alt="Aetna"
+                  class="h-10 w-auto max-w-[130px] object-contain"
+                />
+
+                <img
+                  src="./assets/UnitedHealthcare_(logo).svg 2.png"
+                  alt="United Healthcare"
+                  class="h-10 w-auto max-w-[150px] object-contain"
+                />
+
+                <img
+                  src="./assets/images 2.png"
+                  alt="Humana"
+                  class="h-10 w-auto max-w-[130px] object-contain"
+                />
+
+                <img
+                  src="./assets/Centers_for_Medicare_and_Medicaid_Services_logo.svg 1.png"
+                  alt="CMS"
+                  class="h-10 w-auto max-w-[140px] object-contain"
+                />
+
+                <img
+                  src="./assets/images 2.png"
+                  alt="Humana"
+                  class="h-10 w-auto max-w-[130px] object-contain"
+                />
+
+                <img
+                  src="./assets/UnitedHealthcare_(logo).svg 2.png"
+                  alt="United Healthcare"
+                  class="h-10 w-auto max-w-[150px] object-contain"
+                />
+              </div>
+
+              <!-- Duplicate Logo Group -->
+              <div
+                class="flex shrink-0 items-center gap-12 sm:gap-16 lg:gap-20"
+                aria-hidden="true"
+              >
+                <img
+                  src="./assets/Blue-Cross-Blue-Shield-Logo 1.png"
+                  alt=""
+                  class="h-10 w-auto max-w-[150px] object-contain"
+                />
+
+                <img
+                  src="./assets/Aetna-Logo 2.png"
+                  alt=""
+                  class="h-10 w-auto max-w-[130px] object-contain"
+                />
+
+                <img
+                  src="./assets/UnitedHealthcare_(logo).svg 2.png"
+                  alt=""
+                  class="h-10 w-auto max-w-[150px] object-contain"
+                />
+
+                <img
+                  src="./assets/images 2.png"
+                  alt=""
+                  class="h-10 w-auto max-w-[130px] object-contain"
+                />
+
+                <img
+                  src="./assets/Centers_for_Medicare_and_Medicaid_Services_logo.svg 1.png"
+                  alt=""
+                  class="h-10 w-auto max-w-[140px] object-contain"
+                />
+
+                <img
+                  src="./assets/images 2.png"
+                  alt=""
+                  class="h-10 w-auto max-w-[130px] object-contain"
+                />
+
+                <img
+                  src="./assets/UnitedHealthcare_(logo).svg 2.png"
+                  alt=""
+                  class="h-10 w-auto max-w-[150px] object-contain"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== Cost Information Section ==================== -->
+      <section class="w-full px-4 py-10 sm:px-6 lg:px-8">
+        <div
+          class="mx-auto grid max-w-[1440px] grid-cols-1 gap-4 md:grid-cols-2 lg:gap-5"
+        >
+          <!-- Left Image -->
+          <div>
+            <img
+              src="./assets/question-image.png"
+              alt="Medical professionals walking in a hospital"
+              class="h-[300px] w-full rounded-lg object-cover sm:h-[400px] lg:h-[518px]"
+            />
+          </div>
+
+          <!-- Right Content -->
+          <div
+            class="flex flex-col justify-center gap-5 rounded-lg bg-[#29243F] px-6 py-8 text-white sm:px-10 lg:px-12"
+          >
+            <h3 class="mb-4 font-sans text-[27px] font-semibold">
+              Worried about costs?
+            </h3>
+
+            <ul class="mb-6 flex flex-col gap-3">
+              <li
+                class="flex items-start gap-3 text-[20px] leading-relaxed text-gray-300"
+              >
+                <img
+                  src="./assets/fi_753344 (1).png"
+                  class="mt-1 size-5 object-cover"
+                  alt=""
+                />
+
+                <span class="font-sans text-xl">
+                  Most preventive screenings are
+                  <strong class="font-semibold text-white">100%</strong> covered
+                </span>
+              </li>
+
+              <li
+                class="flex items-start gap-3 text-[20px] leading-relaxed text-gray-300"
+              >
+                <img
+                  src="./assets/fi_753344 (1).png"
+                  class="mt-1 size-5 object-cover"
+                  alt=""
+                />
+
+                <span class="font-sans text-xl">
+                  We verify your coverage before your appointment
+                </span>
+              </li>
+
+              <li
+                class="flex items-start gap-3 text-[20px] leading-relaxed text-gray-300"
+              >
+                <img
+                  src="./assets/fi_753344 (1).png"
+                  class="mt-1 size-5 object-cover"
+                  alt=""
+                />
+
+                <span class="font-sans text-xl">
+                  Payment plans available for
+                  <strong class="font-semibold text-white">
+                    out-of-pocket
+                  </strong>
+                  costs
+                </span>
+              </li>
+            </ul>
+
+            <div>
+              <a
+                href="tel:4074827788"
+                class="inline-flex max-w-[340px] rounded-full bg-[#9787E5] px-6 py-3 text-xl font-semibold text-white transition-colors hover:bg-[#8270D0]"
+              >
+                Questions? Call 407-482-7788
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ==================== Footer ==================== -->
+    <footer class="w-full px-2 sm:px-4">
+      <div
+        class="mx-auto max-w-[1440px] rounded-t-xl bg-[#191919] px-5 pb-5 pt-[60px] text-white sm:px-8 lg:px-12"
+      >
+        <!-- Footer Content -->
+        <div
+          class="mx-auto grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-[3fr_1fr_1fr]"
+        >
+          <!-- Logo and Description -->
+          <div>
+            <!-- Logo -->
+            <a href="#" class="mb-4 inline-flex items-center gap-2">
+              <img
+                src="./assets/logo_white 2.png"
+                alt="Orlando Heart & Vascular Center"
+                class="w-[150px] object-contain"
+              />
+            </a>
+
+            <!-- Description -->
+            <p
+              class="mb-[20px] max-w-[260px] font-sans text-[16px] leading-relaxed text-gray-300"
+            >
+              Orlando Heart & Vascular Center, was established for those seeking
+              cardiovascular healthcare tailored to their own terms.
+            </p>
+
+            <!-- Social Links -->
+            <div class="mt-4 flex items-center gap-3">
+              <a
+                href="#"
+                aria-label="Facebook"
+                class="flex h-7 w-7 items-center justify-center rounded bg-[#302b49] text-white transition hover:bg-[#9787E5]"
+              >
+                <i class="fa-brands fa-facebook-f text-sm"></i>
+              </a>
+
+              <a
+                href="#"
+                aria-label="X"
+                class="flex h-7 w-7 items-center justify-center rounded bg-[#302b49] text-white transition hover:bg-[#9787E5]"
+              >
+                <i class="fa-brands fa-x-twitter text-sm"></i>
+              </a>
+
+              <a
+                href="#"
+                aria-label="Instagram"
+                class="flex h-7 w-7 items-center justify-center rounded bg-[#302b49] text-white transition hover:bg-[#9787E5]"
+              >
+                <i class="fa-brands fa-instagram text-sm"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Quick Links -->
+          <div>
+            <h3 class="mb-4 font-sans text-[26px] font-semibold">
+              Quick Links
+            </h3>
+
+            <ul class="space-y-3 text-[16px] text-gray-300">
+              <li>
+                <a href="#" class="transition hover:text-[#9787E5]"> Home </a>
+              </li>
+
+              <li>
+                <a href="#" class="transition hover:text-[#9787E5]"> About </a>
+              </li>
+
+              <li>
+                <a href="#" class="transition hover:text-[#9787E5]">
+                  Our Doctors
+                </a>
+              </li>
+
+              <li>
+                <a href="#" class="transition hover:text-[#9787E5]">
+                  Insurance
+                </a>
+              </li>
+
+              <li>
+                <a href="#" class="transition hover:text-[#9787E5]">
+                  Privacy Policy
+                </a>
+              </li>
+
+              <li>
+                <a href="#" class="transition hover:text-[#9787E5]">
+                  Contacts
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Main Locations -->
+          <div>
+            <h3 class="mb-4 font-sans text-[26px] font-semibold">
+              Main Locations
+            </h3>
+
+            <ul class="space-y-3 font-sans text-[16px] text-gray-300">
+              <!-- Address -->
+              <li class="flex items-start gap-3">
+                <i class="fa-solid fa-location-dot mt-0.5 text-gray-400"></i>
+
+                <span> 11616 Lake Underhill Rd, Ste 215, Orlando, FL </span>
+              </li>
+
+              <!-- Phone -->
+              <li class="flex items-center gap-3">
+                <i class="fa-solid fa-phone-volume text-gray-400"></i>
+
+                <a
+                  href="tel:4074827788"
+                  class="transition hover:text-[#9787E5]"
+                >
+                  407 482 7788
+                </a>
+              </li>
+
+              <!-- Days -->
+              <li class="flex items-center gap-3">
+                <i class="fa-regular fa-clock text-gray-400"></i>
+
+                <span>Monday - Friday</span>
+              </li>
+
+              <!-- Time -->
+              <li class="flex items-center gap-3">
+                <i class="fa-regular fa-clock text-gray-400"></i>
+
+                <span>08:30AM - 05:00 PM</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Copyright -->
+        <div class="mt-8 pt-4 text-center">
+          <p class="font-sans text-[14px] text-gray-300">
+            Copyright 2025, Orlando Heart & Vascular Center, All Rights Reserved
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="./script.js"></script>
+  </body>
+</html>

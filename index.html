@@ -1,0 +1,1530 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Orlando Heart & Vascular Center</title>
+
+    <link rel="stylesheet" href="./src/output.css" />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <!-- Swiper CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+  </head>
+
+  <body>
+    <!-- Navbar -->
+    <header
+      class="relative w-full bg-white font-[inter,sans-serif] tracking-widest"
+    >
+      <div
+        class="mx-auto flex max-w-[1440px] items-center justify-between px-4 py-3 lg:px-6"
+      >
+        <!-- Logo -->
+        <a
+          href="./index.html"
+          class="flex shrink-0 items-center"
+          aria-label="Orlando Heart & Vascular Center home"
+        >
+          <img
+            src="./assets/image 1989.png"
+            alt="Orlando Heart & Vascular Center"
+            class="h-auto w-[145px] sm:w-[165px]"
+          />
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav aria-label="Primary navigation">
+          <ul
+            class="hidden items-center gap-5 min-[1120px]:flex xl:gap-7 font-sans font-normal"
+          >
+            <li>
+              <a
+                href="./index.html"
+                class="whitespace-nowrap text-[14px] text-[#292735] transition hover:text-[#7890a7]"
+                >Home</a
+              >
+            </li>
+            <li>
+              <a
+                href="./about.html"
+                class="whitespace-nowrap text-[14px] text-[#292735] transition hover:text-[#7890a7]"
+                >About</a
+              >
+            </li>
+            <li>
+              <a
+                href="./screening.html"
+                class="whitespace-nowrap text-[14px] text-[#292735] transition hover:text-[#7890a7]"
+                >Screening</a
+              >
+            </li>
+            <li>
+              <a
+                href="./services.html"
+                class="whitespace-nowrap text-[14px] text-[#292735] transition hover:text-[#7890a7]"
+                >Treatments</a
+              >
+            </li>
+            <li>
+              <a
+                href="#locations"
+                class="whitespace-nowrap text-[14px] text-[#292735] transition hover:text-[#7890a7]"
+                >Locations</a
+              >
+            </li>
+            <li>
+              <a
+                href="#contact"
+                class="whitespace-nowrap text-[14px] text-[#292735] transition hover:text-[#7890a7]"
+                >Contact</a
+              >
+            </li>
+          </ul>
+        </nav>
+
+        <!-- Desktop Right Side -->
+        <div
+          class="hidden items-center gap-5 min-[1120px]:flex font-sans font-normal"
+        >
+          <!-- Phone -->
+          <a
+            href="tel:4074827788"
+            class="flex items-center gap-2 whitespace-nowrap text-[14px] text-[#527393]"
+          >
+            <img
+              src="./assets/Call.png"
+              class="h-4 w-5 object-contain"
+              alt=""
+            />
+            <span>407 482 7788</span>
+          </a>
+
+          <!-- Language -->
+          <button
+            type="button"
+            class="flex items-center gap-1 whitespace-nowrap text-[14px] text-[#292735]"
+          >
+            <img
+              src="./assets/united-kingdom.png"
+              alt="English"
+              class="h-4 w-5 object-cover"
+            />
+
+            <span>En</span>
+
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="1.5"
+              stroke="currentColor"
+              class="h-3 w-3"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="m19.5 8.25-7.5 7.5-7.5-7.5"
+              />
+            </svg>
+          </button>
+
+          <!-- Appointment Button -->
+          <a
+            href="#"
+            class="whitespace-nowrap rounded-full bg-[#2B283B] px-5 py-2.5 text-center text-[14px] font-medium text-white transition hover:bg-[#414052]"
+          >
+            Schedule Appointment
+          </a>
+        </div>
+
+        <!-- Hamburger Button -->
+        <button
+          id="menuToggle"
+          type="button"
+          class="flex h-10 w-10 flex-col items-center justify-center gap-[5px] rounded-md border border-gray-200 bg-white min-[1120px]:hidden"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobileMenu"
+        >
+          <span
+            class="h-[2px] w-5 rounded bg-[#292735] transition-all duration-300"
+          ></span>
+          <span
+            class="h-[2px] w-5 rounded bg-[#292735] transition-all duration-300"
+          ></span>
+          <span
+            class="h-[2px] w-5 rounded bg-[#292735] transition-all duration-300"
+          ></span>
+        </button>
+      </div>
+
+      <!-- Mobile Menu -->
+      <nav
+        id="mobileMenu"
+        aria-label="Mobile navigation"
+        class="absolute left-0 top-full z-50 hidden w-full border-t border-gray-100 bg-white px-5 py-5 shadow-lg min-[1120px]:hidden"
+      >
+        <!-- Mobile Links -->
+        <ul class="m-0 flex list-none flex-col p-0 font-sans font-normal">
+          <li class="w-full border-b border-gray-100 py-[12px]">
+            <a
+              href="./index.html"
+              class="block text-sm transition hover:text-[#7890a7]"
+            >
+              Home
+            </a>
+          </li>
+          <li class="w-full border-b border-gray-100 py-[12px]">
+            <a
+              href="./about.html"
+              class="block text-sm transition hover:text-[#7890a7]"
+            >
+              About
+            </a>
+          </li>
+          <li class="w-full border-b border-gray-100 py-[12px]">
+            <a
+              href="./screening.html"
+              class="block text-sm transition hover:text-[#7890a7]"
+            >
+              Screening
+            </a>
+          </li>
+          <li class="w-full border-b border-gray-100 py-[12px]">
+            <a
+              href="./services.html"
+              class="block text-sm transition hover:text-[#7890a7]"
+            >
+              Treatments
+            </a>
+          </li>
+          <li class="w-full border-b border-gray-100 py-[12px]">
+            <a
+              href="#locations"
+              class="block text-sm transition hover:text-[#7890a7]"
+            >
+              Locations
+            </a>
+          </li>
+          <li class="w-full border-b border-gray-100 py-[12px]">
+            <a
+              href="#contact"
+              class="block text-sm transition hover:text-[#7890a7]"
+            >
+              Contact
+            </a>
+          </li>
+        </ul>
+
+        <!-- Mobile Phone -->
+        <a
+          href="tel:4074827788"
+          class="mt-5 flex items-center gap-2 text-sm text-[#527393] font-sans font-normal"
+        >
+          <img src="./assets/Call.png" class="h-4 w-5 object-cover" alt="" />
+          <span>407 482 7788</span>
+        </a>
+
+        <!-- Mobile Language -->
+        <button type="button" class="mt-4 flex items-center gap-2 text-sm">
+          <img
+            src="./assets/united-kingdom.png"
+            alt="English"
+            class="h-3 w-4 object-cover"
+          />
+          <span class="font-sans font-normal">English</span>
+          <span class="text-xs">⌄</span>
+        </button>
+
+        <!-- Mobile Appointment -->
+        <a
+          href="#"
+          class="mt-5 block w-full rounded-full bg-[#2B283B] px-5 py-3 font-sans font-normal text-center text-sm w-fit! text-white transition hover:bg-[#414052]"
+        >
+          Schedule Appointment
+        </a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section class="mx-auto mt-2 w-full max-w-[1440px] px-[20px]">
+        <div
+          class="flex items-center justify-center rounded-xl bg-cover bg-no-repeat bg-top px-4 pt-[80px] sm:pt-[210px] pb-[80px]"
+          style="background-image: url(&quot;./assets/hero.png&quot;)"
+        >
+          <div
+            class="flex w-full max-w-[850px] flex-col items-center text-center text-white"
+          >
+            <div
+              class="mb-4 flex items-center justify-center gap-2 text-[11px] sm:text-xs"
+            >
+              <span
+                class="rounded-lg bg-white px-2 py-1.5 font-semibold text-[#292735] text-sm md:text-xl"
+              >
+                20,000+
+              </span>
+              <span class="text-sm md:text-xl">Patients Cared For</span>
+            </div>
+
+            <h1
+              class="font-instrument text-[35px] font-normal leading-[1em] sm:text-3xl md:text-4xl lg:text-[62px]"
+            >
+              Expert Heart & Vascular Care
+              <span
+                class="mt-1 block font-semibold italic font-[inria,sans-serif]"
+              >
+                When You Need It
+              </span>
+            </h1>
+
+            <p
+              class="mt-4 max-w-[790px] text-[16px] leading-[1.2em] font-sans font-extralight text-white sm:text-xl"
+            >
+              From preventive screening to advanced treatment, our
+              board-certified cardiologists provide comprehensive care with
+              same-week appointments.
+            </p>
+
+            <div
+              class="mt-6 flex w-full flex-col items-center justify-center gap-3 sm:flex-row"
+            >
+              <a
+                href="#appointment"
+                class="w-full rounded-full bg-white px-6 py-3 text-sm md:text-base font-medium text-[#292735] shadow-sm transition hover:bg-gray-100 sm:w-auto"
+              >
+                Book Same-Week Appointment
+              </a>
+              <a
+                href="#insurance"
+                class="w-full rounded-full border border-white/60 px-6 py-3 text-sm md:text-xl font-medium text-white transition hover:bg-white/10 sm:w-auto"
+              >
+                New Patient Information
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Feature Cards -->
+        <h2 class="sr-only" id="trust-stats-title">
+          Our experience and patient trust
+        </h2>
+        <div
+          aria-labelledby="trust-stats-title"
+          class="mx-auto -mt-10 grid w-[82%] grid-cols-1 rounded-2xl bg-white shadow-lg sm:-mt-10 md:grid-cols-4"
+        >
+          <div
+            class="flex flex-col items-center justify-center gap-2 py-12 px-7 text-center rounded-2xl"
+          >
+            <span class="text-xl">
+              <img src="./assets/star.png" alt="" class="object-cover w-full" />
+            </span>
+            <h3 class="font-semibold text-[#292735] text-[20px] lg:text-2xl">
+              4.0 Stars
+            </h3>
+            <p class="text-[16px] text-gray-500">180+ Reviews</p>
+          </div>
+
+          <div
+            class="flex flex-col items-center justify-center gap-2 py-12 px-7 text-center rounded-2xl"
+          >
+            <span class="text-xl">
+              <img
+                src="./assets/archive-book.png"
+                alt=""
+                class="object-cover w-full"
+              />
+            </span>
+            <h3 class="font-semibold text-[#292735] text-[20px] lg:text-2xl">
+              Board-Certified
+            </h3>
+            <p class="text-[16px] text-gray-500">Cardiologists</p>
+          </div>
+
+          <div
+            class="flex flex-col items-center justify-center gap-2 bg-gradient-to-t from-[#C6CFF1] to-[#F1F3FF] py-12 px-7 text-center rounded-3xl"
+          >
+            <span class="text-xl">
+              <img src="./assets/bank.png" class="object-cover w-full" alt="" />
+            </span>
+            <h3 class="font-semibold text-[#292735] text-[20px] lg:text-2xl">
+              Since 2015
+            </h3>
+            <p class="text-[16px] text-gray-600">Serving Orlando</p>
+          </div>
+
+          <div
+            class="flex flex-col items-center justify-center gap-2 py-12 px-7 text-center rounded-2xl"
+          >
+            <span class="text-xl">
+              <img
+                src="./assets/shield-tick.png"
+                class="object-cover w-full"
+                alt=""
+              />
+            </span>
+            <h3 class="font-semibold text-[#292735] text-2xl font-extrabold">
+              Most Insurance
+            </h3>
+            <p class="text-[16px] text-gray-500">Accepted</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- How We Can Help You -->
+      <section
+        id="screening"
+        aria-labelledby="help-title"
+        class="mx-auto w-full max-w-[1440px] px-[20px] py-8 lg:py-[60px]"
+      >
+        <h2
+          id="help-title"
+          class="mb-[50px] text-center text-[32px] text-[#34343c] lg:text-[60px] font-medium"
+        >
+          How We Can
+          <span class="font-serif italic text-[#9584e9]">Help You</span>
+        </h2>
+
+        <div
+          class="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-3 lg:gap-8"
+        >
+          <!-- Card 1 -->
+          <div class="flex flex-col items-center text-center">
+            <div
+              class="mb-4 flex h-[90px] w-[90px] items-center justify-center rounded-full bg-[#F5F5F5] p-[23px]"
+            >
+              <img
+                src="./assets/frame.png"
+                class="w-full object-cover"
+                alt=""
+              />
+            </div>
+
+            <h3 class="text-2xl font-semibold text-[#212529]">
+              Prevention & Screening
+            </h3>
+            <p class="mt-1 text-xl font-medium text-[#2B2740]">
+              Catch Problems Early
+            </p>
+            <p
+              class="my-[15px] max-w-[390px] text-[14px] sm:text-xl leading-[1.2em] text-[#464747]"
+            >
+              No symptoms? Get screened to detect heart disease early before
+              it’s critical.
+            </p>
+
+            <ul
+              class="mt-3 flex flex-col gap-2 text-left text-[16px] sm:text-xl text-[#555560]"
+            >
+              <li class="flex items-center gap-2">
+                <svg
+                  class="h-5 w-5 shrink-0 text-[#2B2740]"
+                  viewBox="0 0 20 20"
+                  fill="currentColor"
+                >
+                  <path
+                    fill-rule="evenodd"
+                    d="M10 1.7a8.3 8.3 0 1 0 0 16.6 8.3 8.3 0 0 0 0-16.6Zm3.6 6.1-4.2 4.8a1 1 0 0 1-1.5 0L6.4 11a1 1 0 1 1 1.5-1.3l.8.9 3.4-3.9a1 1 0 0 1 1.5 1.1Z"
+                    clip-rule="evenodd"
+                  />
+                </svg>
+                Stress tests & echocardiograms
+              </li>
+              <li class="flex items-center gap-2">
+                <svg
+                  class="h-5 w-5 shrink-0 text-[#2B2740]"
+                  viewBox="0 0 20 20"
+                  fill="currentColor"
+                >
+                  <path
+                    fill-rule="evenodd"
+                    d="M10 1.7a8.3 8.3 0 1 0 0 16.6 8.3 8.3 0 0 0 0-16.6Zm3.6 6.1-4.2 4.8a1 1 0 0 1-1.5 0L6.4 11a1 1 0 1 1 1.5-1.3l.8.9 3.4-3.9a1 1 0 0 1 1.5 1.1Z"
+                    clip-rule="evenodd"
+                  />
+                </svg>
+                Same-week appointments
+              </li>
+              <li class="flex items-center gap-2">
+                <svg
+                  class="h-5 w-5 shrink-0 text-[#2B2740]"
+                  viewBox="0 0 20 20"
+                  fill="currentColor"
+                >
+                  <path
+                    fill-rule="evenodd"
+                    d="M10 1.7a8.3 8.3 0 1 0 0 16.6 8.3 8.3 0 0 0 0-16.6Zm3.6 6.1-4.2 4.8a1 1 0 0 1-1.5 0L6.4 11a1 1 0 1 1 1.5-1.3l.8.9 3.4-3.9a1 1 0 0 1 1.5 1.1Z"
+                    clip-rule="evenodd"
+                  />
+                </svg>
+                Insurance typically covers screening
+              </li>
+            </ul>
+
+            <a
+              href="#screening"
+              class="mt-5 inline-flex rounded-full border border-[#b9b9c2] px-5 py-3.5 text-[16px] font-medium text-[#34343c] transition hover:bg-[#34343c] hover:text-white"
+            >
+              Learn About Screening
+            </a>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="flex flex-col items-center text-center">
+            <div
+              class="mb-4 flex h-[90px] w-[90px] items-center justify-center rounded-full bg-[#F5F5F5] p-[23px]"
+            >
+              <img
+                src="./assets/Vector.png"
+                class="w-full object-cover"
+                alt=""
+              />
+            </div>
+
+            <h3 class="text-2xl font-semibold text-[#212529]">
+              Treatment & Management
+            </h3>
+            <p class="mt-1 text-xl font-medium text-[#2B2740]">
+              Expert Cardiac and Vascular Care
+            </p>
+            <p
+              class="my-[15px] max-w-[390px] text-[14px] sm:text-xl leading-[1.2em] text-[#464747]"
+            >
+              Comprehensive treatment for coronary disease, heart failure, and
+              valve disorders.
+            </p>
+
+            <ul
+              class="mt-3 flex flex-col gap-2 text-left text-[16px] sm:text-xl text-[#555560]"
+            >
+              <li class="flex items-center gap-2">
+                <svg
+                  class="h-5 w-5 shrink-0 text-[#2B2740]"
+                  viewBox="0 0 20 20"
+                  fill="currentColor"
+                >
+                  <path
+                    fill-rule="evenodd"
+                    d="M10 1.7a8.3 8.3 0 1 0 0 16.6 8.3 8.3 0 0 0 0-16.6Zm3.6 6.1-4.2 4.8a1 1 0 0 1-1.5 0L6.4 11a1 1 0 1 1 1.5-1.3l.8.9 3.4-3.9a1 1 0 0 1 1.5 1.1Z"
+                    clip-rule="evenodd"
+                  />
+                </svg>
+                Board-certified specialists
+              </li>
+              <li class="flex items-center gap-2">
+                <svg
+                  class="h-5 w-5 shrink-0 text-[#2B2740]"
+                  viewBox="0 0 20 20"
+                  fill="currentColor"
+                >
+                  <path
+                    fill-rule="evenodd"
+                    d="M10 1.7a8.3 8.3 0 1 0 0 16.6 8.3 8.3 0 0 0 0-16.6Zm3.6 6.1-4.2 4.8a1 1 0 0 1-1.5 0L6.4 11a1 1 0 1 1 1.5-1.3l.8.9 3.4-3.9a1 1 0 0 1 1.5 1.1Z"
+                    clip-rule="evenodd"
+                  />
+                </svg>
+                Advanced diagnostics in-office
+              </li>
+              <li class="flex items-center gap-2">
+                <svg
+                  class="h-5 w-5 shrink-0 text-[#2B2740]"
+                  viewBox="0 0 20 20"
+                  fill="currentColor"
+                >
+                  <path
+                    fill-rule="evenodd"
+                    d="M10 1.7a8.3 8.3 0 1 0 0 16.6 8.3 8.3 0 0 0 0-16.6Zm3.6 6.1-4.2 4.8a1 1 0 0 1-1.5 0L6.4 11a1 1 0 1 1 1.5-1.3l.8.9 3.4-3.9a1 1 0 0 1 1.5 1.1Z"
+                    clip-rule="evenodd"
+                  />
+                </svg>
+                Coordinated, personalized care
+              </li>
+            </ul>
+
+            <a
+              href="./services.html"
+              class="mt-5 inline-flex rounded-full bg-[#2B2740] px-5 py-3.5 text-[16px] font-medium text-white transition hover:bg-[#51486b]"
+            >
+              View Conditions We Treat
+            </a>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="flex flex-col items-center text-center">
+            <div
+              class="mb-4 flex h-[90px] w-[90px] items-center justify-center rounded-full bg-[#F5F5F5] p-[23px]"
+            >
+              <img
+                src="./assets/calendar.png"
+                class="w-full object-cover"
+                alt=""
+              />
+            </div>
+
+            <h3 class="text-2xl font-semibold text-[#212529]">Fast Access</h3>
+            <p class="mt-1 text-xl font-medium text-[#2B2740]">
+              Same-Week Appointments
+            </p>
+            <p
+              class="my-[15px] max-w-[390px] text-[14px] sm:text-xl leading-[1.2em] text-[#464747]"
+            >
+              Most practices have 4–6 week waits. We see new patients within
+              days.
+            </p>
+
+            <ul
+              class="mt-3 flex flex-col gap-2 text-left text-[16px] sm:text-xl text-[#555560]"
+            >
+              <li class="flex items-center gap-2">
+                <svg
+                  class="h-5 w-5 shrink-0 text-[#2B2740]"
+                  viewBox="0 0 20 20"
+                  fill="currentColor"
+                >
+                  <path
+                    fill-rule="evenodd"
+                    d="M10 1.7a8.3 8.3 0 1 0 0 16.6 8.3 8.3 0 0 0 0-16.6Zm3.6 6.1-4.2 4.8a1 1 0 0 1-1.5 0L6.4 11a1 1 0 1 1 1.5-1.3l.8.9 3.4-3.9a1 1 0 0 1 1.5 1.1Z"
+                    clip-rule="evenodd"
+                  />
+                </svg>
+                New patients welcome
+              </li>
+              <li class="flex items-center gap-2">
+                <svg
+                  class="h-5 w-5 shrink-0 text-[#2B2740]"
+                  viewBox="0 0 20 20"
+                  fill="currentColor"
+                >
+                  <path
+                    fill-rule="evenodd"
+                    d="M10 1.7a8.3 8.3 0 1 0 0 16.6 8.3 8.3 0 0 0 0-16.6Zm3.6 6.1-4.2 4.8a1 1 0 0 1-1.5 0L6.4 11a1 1 0 1 1 1.5-1.3l.8.9 3.4-3.9a1 1 0 0 1 1.5 1.1Z"
+                    clip-rule="evenodd"
+                  />
+                </svg>
+                Three convenient locations
+              </li>
+              <li class="flex items-center gap-2">
+                <svg
+                  class="h-5 w-5 shrink-0 text-[#2B2740]"
+                  viewBox="0 0 20 20"
+                  fill="currentColor"
+                >
+                  <path
+                    fill-rule="evenodd"
+                    d="M10 1.7a8.3 8.3 0 1 0 0 16.6 8.3 8.3 0 0 0 0-16.6Zm3.6 6.1-4.2 4.8a1 1 0 0 1-1.5 0L6.4 11a1 1 0 1 1 1.5-1.3l.8.9 3.4-3.9a1 1 0 0 1 1.5 1.1Z"
+                    clip-rule="evenodd"
+                  />
+                </svg>
+                Insurance verified before visit
+              </li>
+            </ul>
+
+            <a
+              href="#appointment"
+              class="mt-5 inline-flex rounded-full border border-[#b9b9c2] px-5 py-3.5 text-[16px] font-medium text-[#34343c] transition hover:bg-[#34343c] hover:text-white"
+            >
+              Schedule Now
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Patient Testimonials -->
+      <section
+        id="testimonials"
+        aria-labelledby="testimonials-title"
+        class="mx-auto w-full max-w-[1440px] px-[20px] py-8 lg:py-[60px]"
+      >
+        <div class="mb-8">
+          <p class="mb-2 text-[20px] text-[#4a4960] font-sans">
+            Patient Testimonials
+          </p>
+
+          <h2
+            id="testimonials-title"
+            class="text-[30px] leading-[1em] font-instrument tracking-tight text-[#303039] lg:text-[60px]"
+          >
+            Real Patients,
+            <span class="font-inria font-bold italic text-[#9584e9]">
+              Real Results
+            </span>
+          </h2>
+
+          <a
+            href="#google-reviews"
+            class="mt-4 inline-flex rounded-full bg-[#2d2945] px-5 py-3 text-[16px] font-sans text-white transition hover:bg-[#494265]"
+          >
+            Read More Reviews on Google
+          </a>
+        </div>
+
+        <!-- Swiper Slider -->
+        <div class="swiper testimonialSwiper overflow-hidden">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide featured-slide h-auto">
+              <div
+                class="flex h-full min-h-[280px] overflow-hidden rounded-2xl bg-gradient-to-r from-[#CBD1EB] to-[#E8EBFF]"
+              >
+                <div class="flex w-[65%] flex-col justify-between p-4 sm:p-5">
+                  <p
+                    class="text-[20px] font-semibold font-sans leading-[1.5em] text-[#343344]"
+                  >
+                    — James T., 56,<br />
+                    Orlando
+                  </p>
+                  <p
+                    class="card-para mt-5 text-[16px] leading-[1.4] text-[#343344]"
+                  >
+                    Dr. Sompallis's screening caught a 70% blockage before I had
+                    any symptoms. His early intervention probably saved my life.
+                  </p>
+                </div>
+
+                <div
+                  class="flex w-[75%] items-end justify-center patient-image-bg"
+                  style="
+                    background-image: url(./assets/testimonial-img.png);
+                    background-position: 80% 100%;
+                    background-repeat: no-repeat;
+                    background-size: 230px;
+                  "
+                ></div>
+              </div>
+            </div>
+
+            <div class="swiper-slide h-auto">
+              <div
+                class="flex h-full min-h-[280px] flex-col justify-between rounded-2xl bg-[#2D2945] p-5"
+              >
+                <p
+                  class="text-[20px] font-medium leading-[1.5em] text-[#C6CBE8]"
+                >
+                  — James T., 56,<br />
+                  Orlando
+                </p>
+                <p class="text-sm leading-5 text-[#E8E6F0]">
+                  "Quick, professional, and my insurance covered everything. The
+                  peace of mind alone was worth it."
+                </p>
+              </div>
+            </div>
+
+            <div class="swiper-slide h-auto">
+              <div
+                class="flex h-full min-h-[280px] flex-col justify-between rounded-2xl bg-[#2D2945] p-5"
+              >
+                <p class="text-[20px] font-medium leading-5 text-[#C6CBE8]">
+                  — Maria G., 62,<br />
+                  Winter Park
+                </p>
+                <p class="text-sm leading-5 text-[#E8E6F0]">
+                  "I appreciate the convenience of booking and canceling
+                  appointments anytime, anywhere."
+                </p>
+              </div>
+            </div>
+
+            <div class="swiper-slide h-auto">
+              <div
+                class="flex h-full min-h-[280px] flex-col justify-between rounded-2xl bg-[#2D2945] p-5"
+              >
+                <p class="text-[20px] font-medium leading-5 text-[#E8E6F0]">
+                  — Michael R., 48,<br />
+                  Orlando
+                </p>
+                <p class="text-sm leading-5 text-[#E8E6F0]">
+                  "The staff made me feel comfortable and explained everything
+                  clearly throughout my visit."
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slider Controls -->
+        <div class="mt-6 flex items-center justify-between">
+          <button
+            type="button"
+            class="testimonial-prev flex h-10 w-11 items-center justify-center rounded-full bg-[#d9d9dc] text-white transition hover:bg-[#2d2945]"
+            aria-label="Previous testimonial"
+          >
+            <i
+              class="fa-solid fa-arrow-left"
+              style="color: rgb(255, 255, 255)"
+            ></i>
+          </button>
+
+          <div
+            class="testimonial-pagination flex items-center justify-center gap-2"
+            role="group"
+            aria-label="Testimonial pagination"
+          ></div>
+
+          <button
+            type="button"
+            class="testimonial-next flex h-10 w-11 items-center justify-center rounded-full bg-[#2d2945] text-white transition hover:bg-[#494265]"
+            aria-label="Next testimonial"
+          >
+            <i
+              class="fa-solid fa-arrow-right"
+              style="color: rgb(255, 255, 255)"
+            ></i>
+          </button>
+        </div>
+      </section>
+
+      <!-- Trust Section -->
+      <section
+        id="doctors"
+        aria-labelledby="doctors-title"
+        class="w-full px-4 py-8 lg:py-[60px] sm:px-[20px] lg:px-[20px]"
+      >
+        <div class="mx-auto max-w-[1440px]">
+          <div class="mb-6 text-center sm:mb-8 max-w-[850px] mx-auto">
+            <h2
+              id="doctors-title"
+              class="text-[30px] font-medium leading-[1.3em] text-[#212529] sm:text-[30px] lg:text-[60px]"
+            >
+              Board Certified Cardiologists
+              <span
+                class="font-serif text-[30px] italic text-[#9787E5] lg:text-[60px]"
+              >
+                You Can Trust
+              </span>
+            </h2>
+          </div>
+
+          <div
+            class="grid min-[320px]:grid-cols-1 gap-4 min-[425px]:grid-cols-2 lg:grid-cols-3"
+          >
+            <!-- Doctor Card 1 -->
+            <div
+              class="flex h-full flex-col rounded-xl bg-white shadow-[0_8px_25px_rgba(30,40,60,0.08)]"
+            >
+              <img
+                src="./assets/trust-img1.png"
+                alt="Dr. Vineel Sompalli"
+                class="w-full h-[400px] max-md:h-[350px] rounded-xl object-fill object-[50%_50%]"
+              />
+
+              <div class="flex flex-1 flex-col p-3 sm:p-4 justify-between">
+                <h3 class="mb-1 text-[24px] font-medium text-[#292b30]">
+                  Dr. Vineel Sompalli
+                </h3>
+                <p class="mb-[20px] text-[20px] text-[#292b30]">
+                  Interventional Cardiologist
+                </p>
+
+                <ul
+                  class="mb-4 space-y-2 text-[12px] leading-[1.4] text-[#464747]"
+                >
+                  <li class="flex items-start gap-1.5">
+                    <svg
+                      class="h-5 w-5 shrink-0 text-[#2B2740]"
+                      viewBox="0 0 20 20"
+                      fill="currentColor"
+                    >
+                      <path
+                        fill-rule="evenodd"
+                        d="M10 1.7a8.3 8.3 0 1 0 0 16.6 8.3 8.3 0 0 0 0-16.6Zm3.6 6.1-4.2 4.8a1 1 0 0 1-1.5 0L6.4 11a1 1 0 1 1 1.5-1.3l.8.9 3.4-3.9a1 1 0 0 1 1.5 1.1Z"
+                        clip-rule="evenodd"
+                      />
+                    </svg>
+                    <span class="text-[16px]"
+                      >Board Certified - Interventional Cardiology</span
+                    >
+                  </li>
+                  <li class="flex items-start gap-1.5">
+                    <svg
+                      class="h-5 w-5 shrink-0 text-[#2B2740]"
+                      viewBox="0 0 20 20"
+                      fill="currentColor"
+                    >
+                      <path
+                        fill-rule="evenodd"
+                        d="M10 1.7a8.3 8.3 0 1 0 0 16.6 8.3 8.3 0 0 0 0-16.6Zm3.6 6.1-4.2 4.8a1 1 0 0 1-1.5 0L6.4 11a1 1 0 1 1 1.5-1.3l.8.9 3.4-3.9a1 1 0 0 1 1.5 1.1Z"
+                        clip-rule="evenodd"
+                      />
+                    </svg>
+                    <span class="text-[16px]"
+                      >20+ Years Experience - Cardiac and Vascular care</span
+                    >
+                  </li>
+                  <li class="flex items-start gap-1.5">
+                    <svg
+                      class="h-5 w-5 shrink-0 text-[#2B2740]"
+                      viewBox="0 0 20 20"
+                      fill="currentColor"
+                    >
+                      <path
+                        fill-rule="evenodd"
+                        d="M10 1.7a8.3 8.3 0 1 0 0 16.6 8.3 8.3 0 0 0 0-16.6Zm3.6 6.1-4.2 4.8a1 1 0 0 1-1.5 0L6.4 11a1 1 0 1 1 1.5-1.3l.8.9 3.4-3.9a1 1 0 0 1 1.5 1.1Z"
+                        clip-rule="evenodd"
+                      />
+                    </svg>
+                    <span class="text-[16px]"
+                      >15,000+ Procedures - Cardiac and Vascular
+                      procedures</span
+                    >
+                  </li>
+                </ul>
+
+                <a
+                  href="#"
+                  class="mt-[30px] w-fit rounded-full bg-[#2B2740] px-4 py-3 text-white transition hover:bg-[#48415f]"
+                >
+                  View More
+                </a>
+              </div>
+            </div>
+
+            <!-- Doctor Card 2 -->
+            <div
+              class="flex h-full flex-col rounded-xl bg-white shadow-[0_8px_25px_rgba(30,40,60,0.08)]"
+            >
+              <img
+                src="./assets/trust-img2.png"
+                alt="Dr. Shravan Ambati"
+                class="w-full h-[400px] max-md:h-[350px] rounded-xl object-fill object-[50%_50%]"
+              />
+
+              <div class="flex flex-1 flex-col justify-between p-3 sm:p-4">
+                <h3 class="mb-1 text-[24px] font-medium text-[#292b30]">
+                  Dr. Shravan Ambati
+                </h3>
+                <p class="mb-[20px] text-[20px] text-[#292b30]">
+                  Electrophysiologist
+                </p>
+
+                <ul
+                  class="mb-4 space-y-2 text-[12px] leading-[1.4] text-[#464747]"
+                >
+                  <li class="flex items-start gap-1.5">
+                    <svg
+                      class="h-5 w-5 shrink-0 text-[#2B2740]"
+                      viewBox="0 0 20 20"
+                      fill="currentColor"
+                    >
+                      <path
+                        fill-rule="evenodd"
+                        d="M10 1.7a8.3 8.3 0 1 0 0 16.6 8.3 8.3 0 0 0 0-16.6Zm3.6 6.1-4.2 4.8a1 1 0 0 1-1.5 0L6.4 11a1 1 0 1 1 1.5-1.3l.8.9 3.4-3.9a1 1 0 0 1 1.5 1.1Z"
+                        clip-rule="evenodd"
+                      />
+                    </svg>
+                    <span class="text-[16px]"
+                      >Board Certified - Cardiac Electrophysiology,</span
+                    >
+                  </li>
+                  <li class="flex items-start gap-1.5">
+                    <svg
+                      class="h-5 w-5 shrink-0 text-[#2B2740]"
+                      viewBox="0 0 20 20"
+                      fill="currentColor"
+                    >
+                      <path
+                        fill-rule="evenodd"
+                        d="M10 1.7a8.3 8.3 0 1 0 0 16.6 8.3 8.3 0 0 0 0-16.6Zm3.6 6.1-4.2 4.8a1 1 0 0 1-1.5 0L6.4 11a1 1 0 1 1 1.5-1.3l.8.9 3.4-3.9a1 1 0 0 1 1.5 1.1Z"
+                        clip-rule="evenodd"
+                      />
+                    </svg>
+                    <span class="text-[16px]"
+                      >Board Certified - Cardiac Electrophysiology,</span
+                    >
+                  </li>
+                  <li class="flex items-start gap-1.5">
+                    <svg
+                      class="h-5 w-5 shrink-0 text-[#2B2740]"
+                      viewBox="0 0 20 20"
+                      fill="currentColor"
+                    >
+                      <path
+                        fill-rule="evenodd"
+                        d="M10 1.7a8.3 8.3 0 1 0 0 16.6 8.3 8.3 0 0 0 0-16.6Zm3.6 6.1-4.2 4.8a1 1 0 0 1-1.5 0L6.4 11a1 1 0 1 1 1.5-1.3l.8.9 3.4-3.9a1 1 0 0 1 1.5 1.1Z"
+                        clip-rule="evenodd"
+                      />
+                    </svg>
+                    <span class="text-[16px]">Heart Rhythm Specialist</span>
+                  </li>
+                </ul>
+
+                <a
+                  href="#"
+                  class="mt-[30px] w-fit rounded-full bg-[#2B2740] px-4 py-3 text-white transition hover:bg-[#48415f]"
+                >
+                  View More
+                </a>
+              </div>
+            </div>
+
+            <!-- Doctor Card 3 -->
+            <div
+              class="flex h-full flex-col rounded-xl bg-white shadow-[0_8px_25px_rgba(30,40,60,0.08)]"
+            >
+              <img
+                src="./assets/trust-img3.png"
+                alt="Dr. Aalok Patel"
+                class="w-full h-[400px] max-md:h-[350px] rounded-xl object-fill object-[50%_50%]"
+              />
+
+              <div class="flex flex-1 flex-col justify-between p-3 sm:p-4">
+                <h3 class="mb-1 text-[24px] font-medium text-[#292b30]">
+                  Dr. Aalok Patel
+                </h3>
+                <p class="mb-[20px] text-[20px] text-[#292b30]">
+                  Interventional Cardiologist
+                </p>
+
+                <ul
+                  class="mb-4 space-y-2 text-[12px] leading-[1.4] text-[#464747]"
+                >
+                  <li class="flex items-start gap-1.5">
+                    <svg
+                      class="h-5 w-5 shrink-0 text-[#2B2740]"
+                      viewBox="0 0 20 20"
+                      fill="currentColor"
+                    >
+                      <path
+                        fill-rule="evenodd"
+                        d="M10 1.7a8.3 8.3 0 1 0 0 16.6 8.3 8.3 0 0 0 0-16.6Zm3.6 6.1-4.2 4.8a1 1 0 0 1-1.5 0L6.4 11a1 1 0 1 1 1.5-1.3l.8.9 3.4-3.9a1 1 0 0 1 1.5 1.1Z"
+                        clip-rule="evenodd"
+                      />
+                    </svg>
+                    <span class="text-[16px]"
+                      >Board Certified - Interventional Cardiology</span
+                    >
+                  </li>
+                  <li class="flex items-start gap-1.5">
+                    <svg
+                      class="h-5 w-5 shrink-0 text-[#2B2740]"
+                      viewBox="0 0 20 20"
+                      fill="currentColor"
+                    >
+                      <path
+                        fill-rule="evenodd"
+                        d="M10 1.7a8.3 8.3 0 1 0 0 16.6 8.3 8.3 0 0 0 0-16.6Zm3.6 6.1-4.2 4.8a1 1 0 0 1-1.5 0L6.4 11a1 1 0 1 1 1.5-1.3l.8.9 3.4-3.9a1 1 0 0 1 1.5 1.1Z"
+                        clip-rule="evenodd"
+                      />
+                    </svg>
+                    <span class="text-[16px]"
+                      >Heart Disease Treatment Specialist</span
+                    >
+                  </li>
+                  <li class="flex items-start gap-1.5">
+                    <svg
+                      class="h-5 w-5 shrink-0 text-[#2B2740]"
+                      viewBox="0 0 20 20"
+                      fill="currentColor"
+                    >
+                      <path
+                        fill-rule="evenodd"
+                        d="M10 1.7a8.3 8.3 0 1 0 0 16.6 8.3 8.3 0 0 0 0-16.6Zm3.6 6.1-4.2 4.8a1 1 0 0 1-1.5 0L6.4 11a1 1 0 1 1 1.5-1.3l.8.9 3.4-3.9a1 1 0 0 1 1.5 1.1Z"
+                        clip-rule="evenodd"
+                      />
+                    </svg>
+                    <span class="text-[16px]">10+ Years Experience</span>
+                  </li>
+                </ul>
+
+                <a
+                  href="#"
+                  class="mt-[30px] w-fit rounded-full bg-[#2B2740] px-4 py-3 text-white transition hover:bg-[#48415f]"
+                >
+                  View More
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Insurance Section -->
+      <section id="insurance" aria-labelledby="insurance-title" class="">
+        <div
+          class="mx-auto max-w-[1440px] w-full px-4 py-8 lg:py-[60px] sm:px-[20px]"
+        >
+          <div class="mb-10 text-center max-w-[850px] mx-auto">
+            <h2
+              id="insurance-title"
+              class="text-[30px] font-medium font-sans leading-[1em] text-[#9787E5] lg:text-[60px]"
+            >
+              Convenient Care Covered,
+              <span
+                class="font-serif text-[30px] font-medium font-inria italic text-[#2B2740] lg:text-[60px]"
+              >
+                by Insurance
+              </span>
+            </h2>
+          </div>
+
+          <div
+            class="mx-auto rounded-xl border border-gray-100 bg-white p-4 shadow-[0_8px_25px_rgba(30,40,60,0.08)] sm:p-6"
+          >
+            <h3 class="mb-4 text-[24px] font-medium font-sans text-[#292b30]">
+              Check If We Accept Your Insurance
+            </h3>
+
+            <form
+              role="search"
+              class="flex items-center gap-3 rounded-lg border border-[#46474742] bg-[#f5f5f5] px-3 py-2"
+            >
+              <label for="insurance-search" class="sr-only">
+                Search accepted insurance plans
+              </label>
+              <i
+                aria-hidden="true"
+                class="h-6 w-6 fa-solid fa-magnifying-glass p-0.5"
+                style="color: rgb(30, 48, 80)"
+              ></i>
+              <input
+                id="insurance-search"
+                name="insurance"
+                type="text"
+                placeholder="Search"
+                class="w-full bg-transparent text-[16px] text-[#464747] outline-none placeholder:text-[#464747] placeholder:text-[18px]"
+              />
+            </form>
+
+            <p class="mt-3 mb-6 text-[18px] text-[#464747]">Search results:</p>
+
+            <ul
+              aria-label="Accepted insurance plans"
+              class="flex flex-wrap gap-[15px] max-w-[1000px]"
+            >
+              <li
+                class="flex items-center gap-2 rounded-xl border border-[#46474742] bg-[#f5f5f5] px-4 py-3 text-[18px] text-[#464747]"
+              >
+                <img src="./assets/tick-circle.png" alt="" />
+                CIGNA - Accepted
+              </li>
+              <li
+                class="flex items-center gap-2 rounded-xl border border-[#46474742] bg-[#f5f5f5] px-4 py-3 text-[18px] text-[#464747]"
+              >
+                <img src="./assets/tick-circle.png" alt="" />
+                CIGNA LocalPlus - Accepted
+              </li>
+              <li
+                class="flex items-center gap-2 rounded-xl border border-[#46474742] bg-[#f5f5f5] px-4 py-3 text-[18px] text-[#464747]"
+              >
+                <img src="./assets/tick-circle.png" alt="" />
+                CIGNA Disney (Advent Health Cast Care) - Accepted
+              </li>
+              <li
+                class="flex items-center gap-2 rounded-xl border border-[#46474742] bg-[#f5f5f5] px-4 py-3 text-[18px] text-[#464747]"
+              >
+                <img src="./assets/tick-circle.png" alt="" />
+                CIGNA Medicare Advantage - Accepted
+              </li>
+            </ul>
+
+            <div
+              class="mt-12 flex items-center gap-2 rounded-xl bg-[rgba(99,102,241,0.1)] p-3 text-[12px] leading-relaxed text-[#2B2740]"
+            >
+              <img class="object-cover" src="./assets/info-circle.png" alt="" />
+              <p class="text-[16px] lg:text-[24px] leading-[1.3em]">
+                Most preventive screenings are 100% covered. We verify your
+                coverage before your appointment.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Locations Section -->
+      <section
+        id="locations"
+        aria-labelledby="locations-title"
+        class="w-full px-4 py-8 lg:py-[60px] sm:px-6 lg:px-[20px]"
+      >
+        <div class="mx-auto max-w-[1440px]">
+          <div class="mb-12 text-center">
+            <h2
+              id="locations-title"
+              class="text-[30px] font-medium font-instrument leading-tight text-[#212529] sm:text-[32px] lg:text-[60px]"
+            >
+              Three Central Florida
+              <span class="font-inria italic text-[#9787E5]">Locations</span>
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            <!-- Location Card 1 -->
+            <div
+              class="flex flex-col rounded-2xl bg-white p-5 shadow-[0_8px_25px_rgba(30,40,60,0.08)]"
+            >
+              <h3
+                class="mb-4 text-[20px] font-medium text-[#212529] sm:text-[24px]"
+              >
+                Main Office - Lake Underhill
+              </h3>
+              <div
+                class="mb-3 flex items-start gap-3 text-[16px] text-[#555] sm:text-[18px]"
+              >
+                <i
+                  class="fa-solid fa-location-dot mt-1 text-[#9787E5]"
+                  aria-hidden="true"
+                ></i>
+                <address class="not-italic">
+                  11616 Lake Underhill Rd, Ste 215, Orlando
+                </address>
+              </div>
+              <div
+                class="flex items-start gap-3 text-[16px] text-[#555] sm:text-[18px]"
+              >
+                <i
+                  class="fa-regular fa-clock mt-1 text-[#9787E5]"
+                  aria-hidden="true"
+                ></i>
+                <div>
+                  <p>Mon-Fri: 8:00 AM - 5:00 PM</p>
+                  <p>Sat: 9:00 AM - 1:00 PM</p>
+                </div>
+              </div>
+              <div class="my-4 border-t border-gray-200"></div>
+              <div class="flex items-center gap-3">
+                <a
+                  href="#"
+                  class="flex flex-1 items-center justify-center rounded-full border border-[#2B283D] px-3 py-2 text-[14px] text-[#2B283D] transition hover:bg-[#2B283D] hover:text-white sm:text-[16px]"
+                >
+                  Get Directions
+                </a>
+                <a
+                  href="tel:+14075551234"
+                  class="flex items-center justify-center gap-2 rounded-full bg-[#2B283D] px-4 py-2 text-[14px] text-white transition hover:bg-[#9787E5] sm:text-[16px]"
+                >
+                  Call
+                  <img
+                    src="./assets/call-calling.png"
+                    class="w-[15px] object-cover h-[15px]"
+                    alt=""
+                  />
+                </a>
+              </div>
+            </div>
+
+            <!-- Location Card 2 -->
+            <div
+              class="flex flex-col rounded-2xl bg-white p-5 shadow-[0_8px_25px_rgba(30,40,60,0.08)]"
+            >
+              <h3
+                class="mb-4 text-[20px] font-medium text-[#212529] sm:text-[24px]"
+              >
+                Main Office - Lake Underhill
+              </h3>
+              <div
+                class="mb-3 flex items-start gap-3 text-[16px] text-[#555] sm:text-[18px]"
+              >
+                <i
+                  class="fa-solid fa-location-dot mt-1 text-[#9787E5]"
+                  aria-hidden="true"
+                ></i>
+                <address class="not-italic">
+                  11616 Lake Underhill Rd, Ste 215, Orlando
+                </address>
+              </div>
+              <div
+                class="flex items-start gap-3 text-[16px] text-[#555] sm:text-[18px]"
+              >
+                <i
+                  class="fa-regular fa-clock mt-1 text-[#9787E5]"
+                  aria-hidden="true"
+                ></i>
+                <div>
+                  <p>Mon-Fri: 8:00 AM - 5:00 PM</p>
+                  <p>Sat: 9:00 AM - 1:00 PM</p>
+                </div>
+              </div>
+              <div class="my-4 border-t border-gray-200"></div>
+              <div class="flex items-center gap-3">
+                <a
+                  href="#"
+                  class="flex flex-1 items-center justify-center rounded-full border border-[#2B283D] px-3 py-2 text-[14px] text-[#2B283D] transition hover:bg-[#2B283D] hover:text-white sm:text-[16px]"
+                >
+                  Get Directions
+                </a>
+                <a
+                  href="tel:+14075551234"
+                  class="flex items-center justify-center gap-2 rounded-full bg-[#2B283D] px-4 py-2 text-[14px] text-white transition hover:bg-[#9787E5] sm:text-[16px]"
+                >
+                  Call
+                  <img
+                    src="./assets/call-calling.png"
+                    class="w-[15px] object-cover h-[15px]"
+                    alt=""
+                  />
+                </a>
+              </div>
+            </div>
+
+            <!-- Location Card 3 -->
+            <div
+              class="flex flex-col rounded-2xl bg-white p-5 shadow-[0_8px_25px_rgba(30,40,60,0.08)]"
+            >
+              <h3
+                class="mb-4 text-[20px] font-medium text-[#212529] sm:text-[24px]"
+              >
+                Main Office - Lake Underhill
+              </h3>
+              <div
+                class="mb-3 flex items-start gap-3 text-[16px] text-[#555] sm:text-[18px]"
+              >
+                <i
+                  class="fa-solid fa-location-dot mt-1 text-[#9787E5]"
+                  aria-hidden="true"
+                ></i>
+                <address class="not-italic">
+                  11616 Lake Underhill Rd, Ste 215, Orlando
+                </address>
+              </div>
+              <div
+                class="flex items-start gap-3 text-[16px] text-[#555] sm:text-[18px]"
+              >
+                <i
+                  class="fa-regular fa-clock mt-1 text-[#9787E5]"
+                  aria-hidden="true"
+                ></i>
+                <div>
+                  <p>Mon-Fri: 8:00 AM - 5:00 PM</p>
+                  <p>Sat: 9:00 AM - 1:00 PM</p>
+                </div>
+              </div>
+              <div class="my-4 border-t border-gray-200"></div>
+              <div class="flex items-center gap-3">
+                <a
+                  href="#"
+                  class="flex flex-1 items-center justify-center rounded-full border border-[#2B283D] px-3 py-2 text-[14px] text-[#2B283D] transition hover:bg-[#2B283D] hover:text-white sm:text-[16px]"
+                >
+                  Get Directions
+                </a>
+                <a
+                  href="tel:+14075551234"
+                  class="flex items-center justify-center gap-2 rounded-full bg-[#2B283D] px-4 py-2 text-[14px] text-white transition hover:bg-[#9787E5] sm:text-[16px]"
+                >
+                  Call
+                  <img
+                    src="./assets/call-calling.png"
+                    class="w-[15px] object-cover h-[15px]"
+                    alt=""
+                  />
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Consultation Section -->
+      <section
+        id="appointment"
+        aria-labelledby="consultation-title"
+        class="w-full px-4 py-8 lg:py-[60px] sm:px-6 lg:px-[20px]"
+      >
+        <div
+          class="mx-auto lg:py-[100px] flex max-w-[1440px] flex-col items-center justify-center overflow-hidden rounded-xl bg-cover bg-center bg-no-repeat px-5 py-10 text-center sm:px-8"
+          style="
+            background: url(&quot;./assets/consultation_bg.png&quot;) no-repeat
+              center/cover;
+          "
+        >
+          <div class="z-10 mx-auto max-w-[1000px]">
+            <h2
+              id="consultation-title"
+              class="mb-5 text-[24px] font-sans font-bold leading-tight text-white sm:text-[30px] lg:text-[48px]"
+            >
+              Don’t Wait for Symptoms.
+              <br class="hidden sm:block" />
+              Get Expert Care This Week.
+            </h2>
+
+            <p
+              class="mb-6 text-[16px] leading-relaxed font-extralight font-sans tracking-wider text-white sm:text-[16px] lg:text-[25px]"
+            >
+              Same-week appointments available.
+              <strong class="font-extrabold">
+                Call 407-482-7788 or book online now.
+              </strong>
+            </p>
+
+            <a
+              href="#appointment"
+              class="inline-flex items-center justify-center rounded-full bg-[#9787E5] px-7 py-3 text-[16px] font-medium text-white transition duration-300 hover:bg-[#8573d4] sm:px-9 lg:text-[20px]"
+            >
+              Book Consultation Now
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer id="contact" class="w-full px-2 sm:px-4">
+      <div
+        class="mx-auto max-w-[1440px] rounded-t-xl bg-[#191919] px-5 pb-5 pt-[60px] text-white sm:px-8 lg:px-12"
+      >
+        <div
+          class="mx-auto grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-[56%_20%_20%]"
+        >
+          <!-- Logo and Description -->
+          <div>
+            <a href="#" class="mb-4 inline-flex items-center gap-2">
+              <img
+                src="./assets/logo_white 2.png"
+                alt="Orlando Heart & Vascular Center"
+                class="w-[150px] object-contain"
+              />
+            </a>
+
+            <p
+              class="max-w-[260px] text-[16px] font-sans leading-relaxed text-gray-300 font-[sans] mb-[20px]"
+            >
+              Orlando Heart & Vascular Center, was established for those seeking
+              cardiovascular healthcare tailored to their own terms.
+            </p>
+
+            <div class="mt-4 flex items-center gap-3">
+              <a
+                href="#"
+                aria-label="Facebook"
+                class="flex h-7 w-7 items-center justify-center rounded bg-[#302b49] text-white transition hover:bg-[#9787E5]"
+              >
+                <i
+                  class="fa-brands fa-facebook-f text-sm"
+                  aria-hidden="true"
+                ></i>
+              </a>
+              <a
+                href="#"
+                aria-label="X"
+                class="flex h-7 w-7 items-center justify-center rounded bg-[#302b49] text-white transition hover:bg-[#9787E5]"
+              >
+                <i
+                  class="fa-brands fa-x-twitter text-sm"
+                  aria-hidden="true"
+                ></i>
+              </a>
+              <a
+                href="#"
+                aria-label="Instagram"
+                class="flex h-7 w-7 items-center justify-center rounded bg-[#302b49] text-white transition hover:bg-[#9787E5]"
+              >
+                <i
+                  class="fa-brands fa-instagram text-sm"
+                  aria-hidden="true"
+                ></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Quick Links -->
+          <div>
+            <h3 class="mb-4 text-[26px] font-sans font-semibold">
+              Quick Links
+            </h3>
+
+            <ul class="space-y-3 text-[16px] text-gray-300">
+              <li>
+                <a href="./index.html" class="transition hover:text-[#9787E5]"
+                  >Home</a
+                >
+              </li>
+              <li>
+                <a href="./about.html" class="transition hover:text-[#9787E5]"
+                  >About</a
+                >
+              </li>
+              <li>
+                <a href="#doctors" class="transition hover:text-[#9787E5]"
+                  >Our Doctors</a
+                >
+              </li>
+              <li>
+                <a href="#insurance" class="transition hover:text-[#9787E5]"
+                  >Insurance</a
+                >
+              </li>
+              <li>
+                <a href="#" class="transition hover:text-[#9787E5]"
+                  >Privacy Policy</a
+                >
+              </li>
+              <li>
+                <a href="#contact" class="transition hover:text-[#9787E5]"
+                  >Contacts</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Mail Locations -->
+          <div>
+            <h3 class="mb-4 text-[26px] font-semibold font-sans">
+              Mail Locations
+            </h3>
+
+            <ul class="space-y-3 text-[16px] text-gray-300 font-sans">
+              <li class="flex items-start gap-3">
+                <i
+                  class="fa-solid fa-location-dot mt-0.5 text-gray-400"
+                  aria-hidden="true"
+                ></i>
+                <address class="not-italic">
+                  11616 Lake Underhill Rd, Ste 215, Orlando, FL
+                </address>
+              </li>
+              <li class="flex items-center gap-3">
+                <i
+                  class="fa-solid fa-phone-volume text-gray-400"
+                  aria-hidden="true"
+                ></i>
+                <a
+                  href="tel:4074827788"
+                  class="transition hover:text-[#9787E5]"
+                >
+                  407 482 7788
+                </a>
+              </li>
+              <li class="flex items-center gap-3">
+                <i
+                  class="fa-regular fa-clock text-gray-400"
+                  aria-hidden="true"
+                ></i>
+                <span>Monday - Friday</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <i
+                  class="fa-regular fa-clock text-gray-400"
+                  aria-hidden="true"
+                ></i>
+                <span>08:30AM - 05:00 PM</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Copyright -->
+        <div class="mt-8 pt-4 text-center">
+          <p class="text-[14px] text-gray-300 font-sans">
+            Copyright 2025, Orlando Heart & Vascular Center, All Rights Reserved
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- Existing JavaScript -->
+    <script src="./script.js"></script>
+  </body>
+</html>

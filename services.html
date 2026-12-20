@@ -1,0 +1,1344 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Orlando Heart & Vascular Center</title>
+
+    <link rel="stylesheet" href="./src/output.css" />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <!-- Swiper CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+  </head>
+
+  <body>
+    <!-- Header and Navigation -->
+    <header class="relative w-full bg-white font-sans tracking-widest">
+      <nav
+        aria-label="Main navigation"
+        class="mx-auto flex max-w-[1440px] items-center justify-between px-4 py-3 lg:px-6"
+      >
+        <!-- Logo -->
+        <a href="./index.html" class="flex items-center">
+          <img
+            src="./assets/image 1989.png"
+            alt="Orlando Heart & Vascular Center"
+            class="h-auto w-[145px] sm:w-[165px]"
+          />
+        </a>
+
+        <!-- Desktop Navigation -->
+        <ul
+          class="hidden items-center gap-5 font-sans font-normal min-[1120px]:flex xl:gap-7"
+        >
+          <li>
+            <a
+              href="./index.html"
+              class="whitespace-nowrap text-[14px] text-[#292735] transition hover:text-[#7890a7]"
+            >
+              Home
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="./about.html"
+              class="whitespace-nowrap text-[14px] text-[#292735] transition hover:text-[#7890a7]"
+            >
+              About
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="./screening.html"
+              class="whitespace-nowrap text-[14px] text-[#292735] transition hover:text-[#7890a7]"
+            >
+              Screening
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="./services.html"
+              aria-current="page"
+              class="whitespace-nowrap text-[14px] text-[#292735] transition hover:text-[#7890a7]"
+            >
+              Treatments
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="#"
+              class="whitespace-nowrap text-[14px] text-[#292735] transition hover:text-[#7890a7]"
+            >
+              Locations
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="#"
+              class="whitespace-nowrap text-[14px] text-[#292735] transition hover:text-[#7890a7]"
+            >
+              Contact
+            </a>
+          </li>
+        </ul>
+
+        <!-- Desktop Right Side -->
+        <div
+          class="hidden items-center gap-5 font-sans font-normal min-[1120px]:flex"
+        >
+          <!-- Phone -->
+          <a
+            href="tel:4074827788"
+            class="flex items-center gap-2 whitespace-nowrap text-[14px] text-[#527393]"
+          >
+            <img
+              src="./assets/Call.png"
+              class="h-4 w-5 object-contain"
+              alt=""
+            />
+            <span>407 482 7788</span>
+          </a>
+
+          <!-- Language -->
+          <button
+            type="button"
+            class="flex items-center gap-1 whitespace-nowrap text-[14px] text-[#292735]"
+          >
+            <img
+              src="./assets/united-kingdom.png"
+              alt="English"
+              class="h-4 w-5 object-cover"
+            />
+
+            <span>En</span>
+
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="1.5"
+              stroke="currentColor"
+              class="h-3 w-3"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="m19.5 8.25-7.5 7.5-7.5-7.5"
+              />
+            </svg>
+          </button>
+
+          <!-- Appointment Button -->
+          <a
+            href="#"
+            class="whitespace-nowrap rounded-full bg-[#2B283B] px-5 py-2.5 text-center text-[14px] font-medium text-white transition hover:bg-[#414052]"
+          >
+            Schedule Appointment
+          </a>
+        </div>
+
+        <!-- Hamburger Button -->
+        <button
+          id="menuToggle"
+          type="button"
+          class="flex h-10 w-10 flex-col items-center justify-center gap-[5px] rounded-md border border-gray-200 bg-white min-[1120px]:hidden"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobileMenu"
+        >
+          <span
+            class="h-[2px] w-5 rounded bg-[#292735] transition-all duration-300"
+          ></span>
+
+          <span
+            class="h-[2px] w-5 rounded bg-[#292735] transition-all duration-300"
+          ></span>
+
+          <span
+            class="h-[2px] w-5 rounded bg-[#292735] transition-all duration-300"
+          ></span>
+        </button>
+      </nav>
+
+      <!-- Mobile Menu -->
+      <div
+        id="mobileMenu"
+        class="absolute left-0 top-full z-50 hidden w-full border-t border-gray-100 bg-white px-5 py-5 shadow-lg min-[1120px]:hidden"
+      >
+        <nav aria-label="Mobile navigation">
+          <ul class="flex flex-col font-sans font-normal">
+            <li class="border-b border-gray-100">
+              <a
+                href="./index.html"
+                class="block py-3 text-sm transition hover:text-[#7890a7]"
+              >
+                Home
+              </a>
+            </li>
+
+            <li class="border-b border-gray-100">
+              <a
+                href="./about.html"
+                class="block py-3 text-sm transition hover:text-[#7890a7]"
+              >
+                About
+              </a>
+            </li>
+
+            <li class="border-b border-gray-100">
+              <a
+                href="./screening.html"
+                class="block py-3 text-sm transition hover:text-[#7890a7]"
+              >
+                Screening
+              </a>
+            </li>
+
+            <li class="border-b border-gray-100">
+              <a
+                href="./services.html"
+                aria-current="page"
+                class="block py-3 text-sm transition hover:text-[#7890a7]"
+              >
+                Treatments
+              </a>
+            </li>
+
+            <li class="border-b border-gray-100">
+              <a
+                href="#"
+                class="block py-3 text-sm transition hover:text-[#7890a7]"
+              >
+                Locations
+              </a>
+            </li>
+
+            <li class="border-b border-gray-100">
+              <a
+                href="#"
+                class="block py-3 text-sm transition hover:text-[#7890a7]"
+              >
+                Contact
+              </a>
+            </li>
+          </ul>
+        </nav>
+
+        <!-- Mobile Phone -->
+        <a
+          href="tel:4074827788"
+          class="mt-5 flex items-center gap-2 font-sans text-sm font-normal text-[#527393]"
+        >
+          <img src="./assets/Call.png" class="h-4 w-5 object-cover" alt="" />
+          <span>407 482 7788</span>
+        </a>
+
+        <!-- Mobile Language -->
+        <button type="button" class="mt-4 flex items-center gap-2 text-sm">
+          <img
+            src="./assets/united-kingdom.png"
+            alt="English"
+            class="h-3 w-4 object-cover"
+          />
+
+          <span class="font-sans font-normal">English</span>
+          <span class="text-xs">⌄</span>
+        </button>
+
+        <!-- Mobile Appointment -->
+        <a
+          href="#"
+          class="mt-5 block w-full rounded-full bg-[#2B283B] px-5 py-3 text-center font-sans text-sm font-normal text-white transition hover:bg-[#414052]"
+        >
+          Schedule Appointment
+        </a>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="min-h-screen">
+      <!-- Hero Section -->
+      <section class="mx-auto mt-2 w-full max-w-[1440px] px-[20px]">
+        <div
+          class="flex items-center justify-center rounded-xl bg-cover bg-center bg-no-repeat px-4 pb-[80px] pt-[80px] sm:pt-[210px]"
+          style="background-image: url(&quot;./assets/services-hero.png&quot;)"
+        >
+          <div
+            class="flex w-full max-w-[850px] flex-col items-center text-center text-white"
+          >
+            <h1
+              class="max-w-[620px] font-instrument text-[30px] font-light leading-[1em] sm:text-4xl md:text-5xl lg:text-[62px]"
+            >
+              Conditions We Treat &
+
+              <span class="font-inria italic"> Services We Provide </span>
+            </h1>
+
+            <p
+              class="mt-4 max-w-[850px] text-[16px] leading-relaxed text-white sm:text-xl"
+            >
+              From preventive screening to advanced interventions, we provide
+              comprehensive cardiac care for every stage of heart health.
+            </p>
+
+            <div
+              class="mt-6 flex w-full flex-col items-center justify-center gap-3 sm:flex-row"
+            >
+              <a
+                href="#"
+                class="w-full rounded-full bg-white px-6 py-3 text-[14px] font-medium text-[#292735] shadow-sm transition hover:bg-gray-100 sm:w-auto sm:text-[16px]"
+              >
+                Book Same-Week Appointment
+              </a>
+
+              <a
+                href="#"
+                class="w-full rounded-full border border-white/60 px-6 py-3 text-[14px] font-medium text-white transition hover:bg-white/10 sm:w-auto sm:text-[16px]"
+              >
+                New Patient Information
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Early Detection Section -->
+      <section class="w-full px-4 py-20 sm:px-6 lg:px-8">
+        <div class="mx-auto max-w-[1440px]">
+          <h2
+            class="mb-8 text-center font-instrument text-[30px] font-medium leading-tight text-[#212529] lg:mb-10 lg:text-[60px]"
+          >
+            Prevention &
+            <span class="font-inria font-light italic text-[#9787E5]">
+              Early Detection
+            </span>
+          </h2>
+
+          <div
+            class="grid grid-cols-1 items-stretch gap-4 md:grid-cols-[3fr_7fr] lg:gap-6"
+          >
+            <!-- Left Image -->
+            <div class="h-full overflow-hidden">
+              <img
+                src="./assets/early-detection.png"
+                alt="Early detection and heart health screening"
+                class="h-full w-full rounded-3xl object-cover align-middle"
+              />
+            </div>
+
+            <!-- Right Content -->
+            <div
+              class="min-w-0 rounded-xl border border-[#EAE6F5] bg-white p-5 shadow-[0_8px_32px_rgba(213,219,228,0.44)] sm:p-7 lg:p-[45px]"
+            >
+              <h3
+                class="mb-2 font-sans text-lg font-bold leading-snug text-[#2B2740] sm:text-2xl"
+              >
+                Catch Heart Problems Before They Start
+              </h3>
+
+              <p
+                class="mb-6 font-sans text-base leading-relaxed text-[#464747] sm:text-lg"
+              >
+                Early detection saves lives. Our advanced diagnostic testing
+                helps identify heart disease risk factors before symptoms
+                appear.
+              </p>
+
+              <div class="flex items-center">
+                <div
+                  class="me-[15px] h-[20px] w-[5px] rounded-4xl bg-[#9787E5]"
+                ></div>
+
+                <h4
+                  class="font-inria text-xl font-light italic text-[#9787E5] sm:text-2xl"
+                >
+                  Services:
+                </h4>
+              </div>
+
+              <ul
+                class="mb-5 mt-6 space-y-[15px] text-base leading-relaxed text-[#464747]"
+              >
+                <li class="flex items-start gap-3">
+                  <img
+                    src="./assets/fi_753344.png"
+                    class="mt-1 h-5 w-5 object-cover"
+                    alt=""
+                  />
+                  <p class="font-sans">
+                    <strong class="text-lg font-semibold">
+                      Heart Health Screening
+                    </strong>
+                    - Comprehensive cardiovascular risk assessment
+                  </p>
+                </li>
+
+                <li class="flex items-start gap-3">
+                  <img
+                    src="./assets/fi_753344.png"
+                    class="mt-1 h-5 w-5 object-cover"
+                    alt=""
+                  />
+                  <p class="font-sans">
+                    <strong class="text-lg font-semibold">
+                      Stress Testing -
+                    </strong>
+                    Evaluate heart function during exercise
+                  </p>
+                </li>
+
+                <li class="flex items-start gap-3">
+                  <img
+                    src="./assets/fi_753344.png"
+                    class="mt-1 h-5 w-5 object-cover"
+                    alt=""
+                  />
+                  <p class="font-sans">
+                    <strong class="text-lg font-semibold">
+                      Echocardiogram -
+                    </strong>
+                    Ultrasound imaging of heart structure and function
+                  </p>
+                </li>
+
+                <li class="flex items-start gap-3">
+                  <img
+                    src="./assets/fi_753344.png"
+                    class="mt-1 h-5 w-5 object-cover"
+                    alt=""
+                  />
+                  <p class="font-sans">
+                    <strong class="text-lg font-semibold">
+                      Vascular Ultrasound -
+                    </strong>
+                    Non-invasive imaging of blood vessels
+                  </p>
+                </li>
+
+                <li class="flex items-start gap-3">
+                  <img
+                    src="./assets/fi_753344.png"
+                    class="mt-1 h-5 w-5 object-cover"
+                    alt=""
+                  />
+                  <p class="font-sans">
+                    <strong class="text-lg font-semibold">
+                      Metabolic Disorder Treatment -
+                    </strong>
+                    Aggressive weight loss management
+                  </p>
+                </li>
+              </ul>
+
+              <a
+                href="#"
+                class="mt-[10px] inline-flex items-center gap-2 rounded-full bg-[#2B2740] px-5 py-2.5 font-sans text-base font-medium text-white transition-colors duration-300 hover:bg-[#A18CEB]"
+              >
+                Learn About Screening
+
+                <img
+                  src="./assets/right-arrow.png"
+                  class="h-[15px] w-[15px] object-cover"
+                  alt=""
+                />
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Heart Disease Treatment Section -->
+      <section class="w-full px-4 pb-20 sm:px-6 lg:px-8">
+        <div class="mx-auto max-w-[1440px]">
+          <h2
+            class="mb-8 text-center font-instrument text-[30px] font-medium leading-tight text-[#212529] lg:mb-10 lg:text-[60px]"
+          >
+            Heart Disease
+            <span class="font-inria font-light italic text-[#9787E5]">
+              Treatment
+            </span>
+          </h2>
+
+          <div
+            class="grid grid-cols-1 items-stretch gap-4 md:grid-cols-[7fr_3fr] lg:gap-6"
+          >
+            <!-- Left Content -->
+            <div
+              class="min-w-0 rounded-xl border border-[#EAE6F5] bg-[#F7F5FF] p-5 shadow-[0_8px_32px_rgba(213,219,228,0.44)] sm:p-7 lg:p-[45px]"
+            >
+              <h3
+                class="mb-2 font-sans text-lg font-bold leading-snug text-[#2B2740] sm:text-2xl"
+              >
+                Expert Care for Coronary Artery Disease
+              </h3>
+
+              <p
+                class="mb-6 font-sans text-base leading-relaxed text-[#464747] sm:text-lg"
+              >
+                If you've been diagnosed with coronary artery disease or have
+                experienced chest pain, we offer both medical management and
+                advanced interventional procedures.
+              </p>
+
+              <div class="flex items-center">
+                <div
+                  class="me-[15px] h-[20px] w-[5px] rounded-4xl bg-[#9787E5]"
+                ></div>
+
+                <h4
+                  class="font-inria text-xl font-light italic text-[#9787E5] sm:text-2xl"
+                >
+                  Services:
+                </h4>
+              </div>
+
+              <ul
+                class="mb-5 mt-6 space-y-[15px] text-base leading-relaxed text-[#464747]"
+              >
+                <li class="flex items-start gap-3">
+                  <img
+                    src="./assets/fi_753344.png"
+                    class="mt-1 h-5 w-5 object-cover"
+                    alt=""
+                  />
+                  <p class="font-sans">
+                    <strong class="text-lg font-semibold">
+                      Medical Management -
+                    </strong>
+                    Medication optimization and lifestyle counseling
+                  </p>
+                </li>
+
+                <li class="flex items-start gap-3">
+                  <img
+                    src="./assets/fi_753344.png"
+                    class="mt-1 h-5 w-5 object-cover"
+                    alt=""
+                  />
+                  <p class="font-sans">
+                    <strong class="text-lg font-semibold">
+                      Cardiac Catheterization -
+                    </strong>
+                    Minimally invasive diagnostic procedure
+                  </p>
+                </li>
+
+                <li class="flex items-start gap-3">
+                  <img
+                    src="./assets/fi_753344.png"
+                    class="mt-1 h-5 w-5 object-cover"
+                    alt=""
+                  />
+                  <p class="font-sans">
+                    <strong class="text-lg font-semibold">
+                      Angioplasty & Stenting -
+                    </strong>
+                    Open blocked arteries to restore blood flow
+                  </p>
+                </li>
+
+                <li class="flex items-start gap-3">
+                  <img
+                    src="./assets/fi_753344.png"
+                    class="mt-1 h-5 w-5 object-cover"
+                    alt=""
+                  />
+                  <p class="font-sans">
+                    <strong class="text-lg font-semibold">
+                      Advanced Imaging -
+                    </strong>
+                    PET scans and other diagnostic tools
+                  </p>
+                </li>
+              </ul>
+
+              <a
+                href="#"
+                class="mt-[10px] inline-flex max-w-full items-center justify-center gap-2 rounded-full bg-[#9787E5] px-5 py-2.5 text-sm font-medium text-white transition-colors duration-300 hover:bg-[#A18CEB] sm:text-base"
+              >
+                Learn About Heart Disease Treatment
+
+                <img
+                  src="./assets/right-arrow.png"
+                  class="h-[15px] w-[15px] object-cover"
+                  alt=""
+                />
+              </a>
+            </div>
+
+            <!-- Right Image -->
+            <div class="h-full">
+              <img
+                src="./assets/disease-treatment.png"
+                alt="Heart disease treatment"
+                class="h-full w-full rounded-3xl object-cover align-middle"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Heart Failure Management -->
+      <section class="w-full px-4 pb-20 sm:px-6 lg:px-8">
+        <div class="mx-auto max-w-[1440px]">
+          <h2
+            class="mb-8 text-center font-instrument text-[30px] font-medium leading-tight text-[#212529] lg:mb-10 lg:text-[60px]"
+          >
+            Heart Failure
+            <span class="font-inria font-light italic text-[#9787E5]">
+              Management
+            </span>
+          </h2>
+
+          <div
+            class="grid grid-cols-1 items-stretch gap-4 md:grid-cols-[3fr_7fr] lg:gap-6"
+          >
+            <!-- Left Image -->
+            <div class="h-full">
+              <img
+                src="./assets/failure-mgt.png"
+                alt="Heart failure management"
+                class="h-full w-full rounded-3xl object-cover align-middle"
+              />
+            </div>
+
+            <!-- Right Content -->
+            <div
+              class="min-w-0 rounded-xl border border-[#EAE6F5] bg-white p-5 shadow-[0_8px_32px_rgba(213,219,228,0.44)] sm:p-7 lg:p-[45px]"
+            >
+              <h3
+                class="mb-2 font-sans text-lg font-bold leading-snug text-[#2B2740] sm:text-2xl"
+              >
+                Comprehensive Heart Failure Care
+              </h3>
+
+              <p
+                class="mb-6 font-sans text-base leading-relaxed text-[#464747] sm:text-lg"
+              >
+                Living with heart failure requires ongoing management. Our team
+                provides coordinated care to improve your quality of life.
+              </p>
+
+              <div class="flex items-center">
+                <div
+                  class="me-[15px] h-[20px] w-[5px] rounded-4xl bg-[#9787E5]"
+                ></div>
+
+                <h4
+                  class="font-inria text-xl font-light italic text-[#9787E5] sm:text-2xl"
+                >
+                  Services:
+                </h4>
+              </div>
+
+              <ul
+                class="mb-5 mt-6 space-y-[15px] text-base leading-relaxed text-[#464747]"
+              >
+                <li class="flex items-start gap-3">
+                  <img
+                    src="./assets/fi_753344.png"
+                    class="mt-1 h-5 w-5 object-cover"
+                    alt=""
+                  />
+                  <p class="font-sans">
+                    <strong class="text-lg font-semibold">
+                      Heart Failure Clinic -
+                    </strong>
+                    Regular monitoring and medication adjustment
+                  </p>
+                </li>
+
+                <li class="flex items-start gap-3">
+                  <img
+                    src="./assets/fi_753344.png"
+                    class="mt-1 h-5 w-5 object-cover"
+                    alt=""
+                  />
+                  <p class="font-sans">
+                    <strong class="text-lg font-semibold">
+                      Advanced Diagnostics -
+                    </strong>
+                    Evaluate heart function and progression
+                  </p>
+                </li>
+
+                <li class="flex items-start gap-3">
+                  <img
+                    src="./assets/fi_753344.png"
+                    class="mt-1 h-5 w-5 object-cover"
+                    alt=""
+                  />
+                  <p class="font-sans">
+                    <strong class="text-lg font-semibold">
+                      Device Management -
+                    </strong>
+                    Pacemaker and defibrillator care
+                  </p>
+                </li>
+
+                <li class="flex items-start gap-3">
+                  <img
+                    src="./assets/fi_753344.png"
+                    class="mt-1 h-5 w-5 object-cover"
+                    alt=""
+                  />
+                  <p class="font-sans">
+                    <strong class="text-lg font-semibold">
+                      Care Coordination -
+                    </strong>
+                    Work with your other doctors for comprehensive care
+                  </p>
+                </li>
+              </ul>
+
+              <a
+                href="#"
+                class="mt-[10px] inline-flex max-w-full items-center justify-center gap-2 rounded-full bg-[#2B2740] px-5 py-2.5 text-sm font-medium text-white transition-colors duration-300 hover:bg-[#A18CEB] sm:text-base"
+              >
+                Learn About Heart Failure Care
+
+                <img
+                  src="./assets/right-arrow.png"
+                  class="h-[15px] w-[15px] object-cover"
+                  alt=""
+                />
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Vascular Disease Treatment -->
+      <section class="w-full px-4 pb-20 sm:px-6 lg:px-8">
+        <div class="mx-auto max-w-[1440px]">
+          <h2
+            class="mb-8 text-center font-instrument text-[30px] font-medium leading-tight text-[#212529] lg:mb-10 lg:text-[60px]"
+          >
+            Vascular Disease
+            <span class="font-inria font-light italic text-[#9787E5]">
+              Treatment
+            </span>
+          </h2>
+
+          <div
+            class="grid grid-cols-1 items-stretch gap-4 md:grid-cols-[7fr_3fr] lg:gap-6"
+          >
+            <!-- Left Content -->
+            <div
+              class="min-w-0 rounded-xl border border-[#EAE6F5] bg-[#F7F5FF] p-5 shadow-[0_8px_32px_rgba(213,219,228,0.44)] sm:p-7 lg:p-[45px]"
+            >
+              <h3
+                class="mb-2 font-sans text-lg font-bold leading-snug text-[#9787E5] sm:text-2xl"
+              >
+                Restore Circulation, Relieve Symptoms
+              </h3>
+
+              <p
+                class="mb-6 font-sans text-base leading-relaxed text-[#464747] sm:text-lg"
+              >
+                Peripheral artery disease can cause leg pain, wounds, and
+                mobility issues. We offer minimally invasive treatments to
+                restore blood flow.
+              </p>
+
+              <div class="flex items-center">
+                <div
+                  class="me-[15px] h-[20px] w-[5px] rounded-4xl bg-[#9787E5]"
+                ></div>
+
+                <h4
+                  class="font-inria text-xl font-light italic text-[#9787E5] sm:text-2xl"
+                >
+                  Services:
+                </h4>
+              </div>
+
+              <ul
+                class="mb-5 mt-6 space-y-[15px] text-base leading-relaxed text-[#464747]"
+              >
+                <li class="flex items-start gap-3">
+                  <img
+                    src="./assets/fi_753344.png"
+                    class="mt-1 h-5 w-5 object-cover"
+                    alt=""
+                  />
+                  <p class="font-sans">
+                    <strong class="text-lg font-semibold">
+                      Peripheral Angioplasty -
+                    </strong>
+                    Open blocked leg arteries
+                  </p>
+                </li>
+
+                <li class="flex items-start gap-3">
+                  <img
+                    src="./assets/fi_753344.png"
+                    class="mt-1 h-5 w-5 object-cover"
+                    alt=""
+                  />
+                  <p class="font-sans">
+                    <strong class="text-lg font-semibold">
+                      Vascular Stenting -
+                    </strong>
+                    Keep arteries open long-term
+                  </p>
+                </li>
+
+                <li class="flex items-start gap-3">
+                  <img
+                    src="./assets/fi_753344.png"
+                    class="mt-1 h-5 w-5 object-cover"
+                    alt=""
+                  />
+                  <p class="font-sans">
+                    <strong class="text-lg font-semibold">Wound Care -</strong>
+                    Specialized treatment for vascular wounds
+                  </p>
+                </li>
+
+                <li class="flex items-start gap-3">
+                  <img
+                    src="./assets/fi_753344.png"
+                    class="mt-1 h-5 w-5 object-cover"
+                    alt=""
+                  />
+                  <p class="font-sans">
+                    <strong class="text-lg font-semibold">
+                      Limb Salvage -
+                    </strong>
+                    Advanced interventions to prevent amputation
+                  </p>
+                </li>
+              </ul>
+
+              <a
+                href="#"
+                class="mt-[10px] inline-flex max-w-full items-center justify-center gap-2 rounded-full bg-[#9787E5] px-5 py-2.5 text-sm font-medium text-white transition-colors duration-300 hover:bg-[#A18CEB] sm:text-base"
+              >
+                Learn About Vascular Care
+
+                <img
+                  src="./assets/right-arrow.png"
+                  class="h-[15px] w-[15px] object-cover"
+                  alt=""
+                />
+              </a>
+            </div>
+
+            <!-- Right Image -->
+            <div class="h-full">
+              <img
+                src="./assets/disease-trt.png"
+                alt="Vascular disease treatment"
+                class="h-full w-full rounded-3xl object-cover align-middle"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Valve Disease Management -->
+      <section class="w-full px-4 pb-20 sm:px-6 lg:px-8">
+        <div class="mx-auto max-w-[1440px]">
+          <h2
+            class="mb-8 text-center font-instrument text-[30px] font-medium leading-tight text-[#212529] lg:mb-10 lg:text-[60px]"
+          >
+            Valve Disease
+            <span class="font-inria font-light italic text-[#9787E5]">
+              Management
+            </span>
+          </h2>
+
+          <div
+            class="grid grid-cols-1 items-stretch gap-4 md:grid-cols-[3fr_7fr] lg:gap-6"
+          >
+            <!-- Left Image -->
+            <div class="h-full">
+              <img
+                src="./assets/disease-trt1.png"
+                alt="Valve disease management"
+                class="h-full w-full rounded-3xl object-cover align-middle"
+              />
+            </div>
+
+            <!-- Right Content -->
+            <div
+              class="min-w-0 rounded-xl border border-[#EAE6F5] bg-white p-5 shadow-[0_8px_32px_rgba(213,219,228,0.44)] sm:p-7 lg:p-[45px]"
+            >
+              <h3
+                class="mb-2 font-sans text-lg font-bold leading-snug text-[#9787E5] sm:text-2xl"
+              >
+                Expert Valve Disorder Management
+              </h3>
+
+              <p
+                class="mb-6 font-sans text-base leading-relaxed text-[#464747] sm:text-lg"
+              >
+                Heart valve problems can cause fatigue, shortness of breath, and
+                other symptoms. We provide evaluation and treatment options.
+              </p>
+
+              <div class="flex items-center">
+                <div
+                  class="me-[15px] h-[20px] w-[5px] rounded-4xl bg-[#9787E5]"
+                ></div>
+
+                <h4
+                  class="font-inria text-xl font-light italic text-[#9787E5] sm:text-2xl"
+                >
+                  Services:
+                </h4>
+              </div>
+
+              <ul
+                class="mb-5 mt-6 space-y-[15px] text-base leading-relaxed text-[#464747]"
+              >
+                <li class="flex items-start gap-3">
+                  <img
+                    src="./assets/fi_753344.png"
+                    class="mt-1 h-5 w-5 object-cover"
+                    alt=""
+                  />
+                  <p class="font-sans">
+                    <strong class="text-lg font-semibold">
+                      Valve Assessment -
+                    </strong>
+                    Advanced imaging to evaluate valve function
+                  </p>
+                </li>
+
+                <li class="flex items-start gap-3">
+                  <img
+                    src="./assets/fi_753344.png"
+                    class="mt-1 h-5 w-5 object-cover"
+                    alt=""
+                  />
+                  <p class="font-sans">
+                    <strong class="text-lg font-semibold">
+                      Medical Management -
+                    </strong>
+                    Monitor and manage valve conditions
+                  </p>
+                </li>
+
+                <li class="flex items-start gap-3">
+                  <img
+                    src="./assets/fi_753344.png"
+                    class="mt-1 h-5 w-5 object-cover"
+                    alt=""
+                  />
+                  <p class="font-sans">
+                    <strong class="text-lg font-semibold">
+                      Surgical Referral -
+                    </strong>
+                    Coordinate with cardiac surgeons when needed
+                  </p>
+                </li>
+
+                <li class="flex items-start gap-3">
+                  <img
+                    src="./assets/fi_753344.png"
+                    class="mt-1 h-5 w-5 object-cover"
+                    alt=""
+                  />
+                  <p class="font-sans">
+                    <strong class="text-lg font-semibold">
+                      Follow-Up Care -
+                    </strong>
+                    Ongoing monitoring after valve procedures
+                  </p>
+                </li>
+
+                <li class="flex items-start gap-3">
+                  <img
+                    src="./assets/fi_753344.png"
+                    class="mt-1 h-5 w-5 object-cover"
+                    alt=""
+                  />
+                  <p class="font-sans">
+                    <strong class="text-lg font-semibold">
+                      Structural Heart Interventions -
+                    </strong>
+                    Ongoing monitoring after valve procedures
+                  </p>
+                </li>
+              </ul>
+
+              <a
+                href="#"
+                class="mt-[10px] inline-flex max-w-full items-center justify-center gap-2 rounded-full bg-[#2B2740] px-5 py-2.5 text-sm font-medium text-white transition-colors duration-300 hover:bg-[#A18CEB] sm:text-base"
+              >
+                Learn About Valve Disease
+
+                <img
+                  src="./assets/right-arrow.png"
+                  class="h-[15px] w-[15px] object-cover"
+                  alt=""
+                />
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Diagnostic Testing -->
+      <section class="w-full px-4 pb-20 sm:px-6 lg:px-8">
+        <div class="mx-auto max-w-[1440px]">
+          <h2
+            class="mb-8 text-center font-instrument text-[30px] font-medium leading-tight text-[#212529] lg:mb-10 lg:text-[60px]"
+          >
+            Diagnostic
+            <span class="font-inria font-light italic text-[#9787E5]">
+              Testing
+            </span>
+          </h2>
+
+          <div
+            class="grid grid-cols-1 items-stretch gap-4 md:grid-cols-[7fr_3fr] lg:gap-6"
+          >
+            <!-- Left Content -->
+            <div
+              class="min-w-0 rounded-xl border border-[#EAE6F5] bg-[#F7F5FF] p-5 shadow-[0_8px_32px_rgba(213,219,228,0.44)] sm:p-7 lg:p-[45px]"
+            >
+              <h3
+                class="mb-2 font-sans text-lg font-bold leading-snug text-[#9787E5] sm:text-2xl"
+              >
+                Advanced Testing, Convenient Locations
+              </h3>
+
+              <p
+                class="mb-6 font-sans text-base leading-relaxed text-[#464747] sm:text-lg"
+              >
+                We offer comprehensive diagnostic testing at all our locations,
+                so you can get answers close to home.
+              </p>
+
+              <div class="flex items-center">
+                <div
+                  class="me-[15px] h-[20px] w-[5px] rounded-4xl bg-[#9787E5]"
+                ></div>
+
+                <h4
+                  class="font-inria text-xl font-light italic text-[#2B2740] sm:text-2xl"
+                >
+                  Available Tests:
+                </h4>
+              </div>
+
+              <ul
+                class="mb-5 mt-6 space-y-[15px] text-base leading-relaxed text-[#464747]"
+              >
+                <li class="flex items-start gap-3">
+                  <img
+                    src="./assets/fi_753344.png"
+                    class="mt-1 h-5 w-5 object-cover"
+                    alt=""
+                  />
+                  <p class="font-sans">
+                    <strong class="text-lg font-semibold">
+                      Echocardiogram -
+                    </strong>
+                    (Heart Ultrasound)
+                  </p>
+                </li>
+
+                <li class="flex items-start gap-3">
+                  <img
+                    src="./assets/fi_753344.png"
+                    class="mt-1 h-5 w-5 object-cover"
+                    alt=""
+                  />
+                  <p class="font-sans">
+                    <strong class="text-lg font-semibold">
+                      Stress Testing
+                    </strong>
+                    (Treadmill and Pharmacological)
+                  </p>
+                </li>
+
+                <li class="flex items-start gap-3">
+                  <img
+                    src="./assets/fi_753344.png"
+                    class="mt-1 h-5 w-5 object-cover"
+                    alt=""
+                  />
+                  <p class="font-sans">
+                    <strong class="text-lg font-semibold">
+                      Vascular Ultrasound
+                    </strong>
+                    (Carotid, Aorta, Peripheral arteries)
+                  </p>
+                </li>
+
+                <li class="flex items-start gap-3">
+                  <img
+                    src="./assets/fi_753344.png"
+                    class="mt-1 h-5 w-5 object-cover"
+                    alt=""
+                  />
+                  <p class="font-sans">
+                    <strong class="text-lg font-semibold">
+                      Holter Monitor
+                    </strong>
+                    (24-hour heart rhythm monitoring)
+                  </p>
+                </li>
+
+                <li class="flex items-start gap-3">
+                  <img
+                    src="./assets/fi_753344.png"
+                    class="mt-1 h-5 w-5 object-cover"
+                    alt=""
+                  />
+                  <p class="font-sans">
+                    <strong class="text-lg font-semibold">
+                      Event Monitor
+                    </strong>
+                    (Extended heart rhythm monitoring)
+                  </p>
+                </li>
+
+                <li class="flex items-start gap-3">
+                  <img
+                    src="./assets/fi_753344.png"
+                    class="mt-1 h-5 w-5 object-cover"
+                    alt=""
+                  />
+                  <p class="font-sans">
+                    <strong class="text-lg font-semibold">
+                      Ankle-Brachial Index
+                    </strong>
+                    (Peripheral artery disease screening)
+                  </p>
+                </li>
+              </ul>
+
+              <a
+                href="#"
+                class="mt-[10px] inline-flex max-w-full items-center justify-center gap-2 rounded-full bg-[#9787E5] px-5 py-2.5 text-sm font-medium text-white transition-colors duration-300 hover:bg-[#A18CEB] sm:text-base"
+              >
+                Schedule Diagnostic Testing
+
+                <img
+                  src="./assets/right-arrow.png"
+                  class="h-[15px] w-[15px] object-cover"
+                  alt=""
+                />
+              </a>
+            </div>
+
+            <!-- Right Image -->
+            <div class="h-full">
+              <img
+                src="./assets/diaganose-testing.png"
+                alt="Diagnostic testing"
+                class="h-full w-full rounded-3xl object-cover align-middle"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Consultation Section -->
+      <section class="w-full px-4 py-8 sm:px-6 lg:px-[20px] lg:py-[60px]">
+        <div
+          class="mx-auto flex max-w-[1440px] flex-col items-center justify-center overflow-hidden rounded-xl bg-cover bg-center bg-no-repeat px-5 py-20 text-center sm:px-8 lg:py-[100px]"
+          style="
+            background-image: url(&quot;./assets/services-appointment-bg.png&quot;);
+          "
+        >
+          <div class="z-10 mx-auto max-w-[1000px]">
+            <h2
+              class="mb-5 font-sans text-[24px] font-bold leading-tight text-white sm:text-[30px] lg:text-[48px]"
+            >
+              Ready to Schedule an Appointment?
+            </h2>
+
+            <p
+              class="mb-6 font-sans text-[16px] font-extralight tracking-wider text-white sm:text-[16px] lg:text-[25px]"
+            >
+              Same-week appointments available at all three locations.
+            </p>
+
+            <div
+              class="flex flex-col items-center justify-center gap-[10px] sm:flex-row"
+            >
+              <a
+                href="#"
+                class="inline-flex items-center justify-center rounded-full bg-[#9787E5] p-2.5 text-[16px] font-medium text-white transition duration-300 hover:bg-[#8573d4] sm:px-9 sm:py-3 lg:text-[20px]"
+              >
+                Book Same-Week Appointment
+              </a>
+
+              <a
+                href="tel:4074827788"
+                class="inline-flex items-center justify-center rounded-full border border-white p-2.5 text-[16px] font-medium text-white transition duration-300 hover:bg-[#8573d4] sm:px-9 sm:py-3 lg:text-[20px]"
+              >
+                Call - 407-482-7788
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="w-full px-2 sm:px-4">
+      <div
+        class="mx-auto max-w-[1440px] rounded-t-xl bg-[#191919] px-5 pb-5 pt-[60px] text-white sm:px-8 lg:px-12"
+      >
+        <div
+          class="mx-auto grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-[1.4fr_0.8fr_1fr]"
+        >
+          <!-- Logo and Description -->
+          <div>
+            <a href="./index.html" class="mb-4 inline-flex items-center gap-2">
+              <img
+                src="./assets/logo_white 2.png"
+                alt="Orlando Heart & Vascular Center"
+                class="w-[150px] object-contain"
+              />
+            </a>
+
+            <p
+              class="mb-[20px] max-w-[260px] font-sans text-[16px] leading-relaxed text-gray-300"
+            >
+              Orlando Heart & Vascular Center, was established for those seeking
+              cardiovascular healthcare tailored to their own terms.
+            </p>
+
+            <!-- Social Links -->
+            <div class="mt-4 flex items-center gap-3">
+              <a
+                href="#"
+                aria-label="Facebook"
+                class="flex h-7 w-7 items-center justify-center rounded bg-[#302b49] text-white transition hover:bg-[#9787E5]"
+              >
+                <i class="fa-brands fa-facebook-f text-sm"></i>
+              </a>
+
+              <a
+                href="#"
+                aria-label="X"
+                class="flex h-7 w-7 items-center justify-center rounded bg-[#302b49] text-white transition hover:bg-[#9787E5]"
+              >
+                <i class="fa-brands fa-x-twitter text-sm"></i>
+              </a>
+
+              <a
+                href="#"
+                aria-label="Instagram"
+                class="flex h-7 w-7 items-center justify-center rounded bg-[#302b49] text-white transition hover:bg-[#9787E5]"
+              >
+                <i class="fa-brands fa-instagram text-sm"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Quick Links -->
+          <div>
+            <h3 class="mb-4 font-sans text-[26px] font-semibold">
+              Quick Links
+            </h3>
+
+            <ul class="space-y-3 text-[16px] text-gray-300">
+              <li>
+                <a href="#" class="transition hover:text-[#9787E5]">Home</a>
+              </li>
+
+              <li>
+                <a href="#" class="transition hover:text-[#9787E5]">About</a>
+              </li>
+
+              <li>
+                <a href="#" class="transition hover:text-[#9787E5]">
+                  Our Doctors
+                </a>
+              </li>
+
+              <li>
+                <a href="#" class="transition hover:text-[#9787E5]">
+                  Insurance
+                </a>
+              </li>
+
+              <li>
+                <a href="#" class="transition hover:text-[#9787E5]">
+                  Privacy Policy
+                </a>
+              </li>
+
+              <li>
+                <a href="#" class="transition hover:text-[#9787E5]">
+                  Contacts
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Location Details -->
+          <div>
+            <h3 class="mb-4 font-sans text-[26px] font-semibold">
+              Our Locations
+            </h3>
+
+            <ul class="space-y-3 font-sans text-[16px] text-gray-300">
+              <li class="flex items-start gap-3">
+                <i class="fa-solid fa-location-dot mt-0.5 text-gray-400"></i>
+                <span>11616 Lake Underhill Rd, Ste 215, Orlando, FL</span>
+              </li>
+
+              <li class="flex items-center gap-3">
+                <i class="fa-solid fa-phone-volume text-gray-400"></i>
+
+                <a
+                  href="tel:4074827788"
+                  class="transition hover:text-[#9787E5]"
+                >
+                  407 482 7788
+                </a>
+              </li>
+
+              <li class="flex items-center gap-3">
+                <i class="fa-regular fa-clock text-gray-400"></i>
+                <span>Monday - Friday</span>
+              </li>
+
+              <li class="flex items-center gap-3">
+                <i class="fa-regular fa-clock text-gray-400"></i>
+                <span>08:30 AM - 05:00 PM</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Copyright -->
+        <div class="mt-8 pt-4 text-center">
+          <p class="font-sans text-[14px] text-gray-300">
+            Copyright 2025, Orlando Heart & Vascular Center, All Rights Reserved
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>

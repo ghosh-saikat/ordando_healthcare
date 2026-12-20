@@ -1,0 +1,1805 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Orlando Heart & Vascular Center</title>
+
+    <link rel="stylesheet" href="./src/output.css" />
+
+    <!---font awesome-->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <!-------Swiper-css-->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+  </head>
+
+  <body>
+    <!-- Navbar -->
+    <header class="relative w-full bg-white font-[inter,sans] tracking-widest">
+      <div
+        class="mx-auto flex max-w-[1440px] items-center justify-between px-4 py-3 lg:px-6"
+      >
+        <!-- Logo -->
+        <a
+          href="./index.html"
+          class="flex shrink-0 items-center"
+          aria-label="Orlando Heart & Vascular Center home"
+        >
+          <img
+            src="./assets/image 1989.png"
+            alt=" "
+            class="h-auto w-[145px] sm:w-[165px]"
+          />
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav aria-label="Primary navigation">
+          <ul
+            class="hidden items-center gap-5 min-[1120px]:flex xl:gap-7 font-sans font-normal"
+          >
+            <li>
+              <a
+                href="./index.html"
+                class="whitespace-nowrap text-[14px] text-[#292735] transition hover:text-[#7890a7]"
+                >Home</a
+              >
+            </li>
+            <li>
+              <a
+                href="./about.html"
+                class="whitespace-nowrap text-[14px] text-[#292735] transition hover:text-[#7890a7]"
+                >About</a
+              >
+            </li>
+            <li>
+              <a
+                href="./screening.html"
+                class="whitespace-nowrap text-[14px] text-[#292735] transition hover:text-[#7890a7]"
+                >Screening</a
+              >
+            </li>
+            <li>
+              <a
+                href="./services.html"
+                class="whitespace-nowrap text-[14px] text-[#292735] transition hover:text-[#7890a7]"
+                >Treatments</a
+              >
+            </li>
+            <li>
+              <a
+                href="#locations"
+                class="whitespace-nowrap text-[14px] text-[#292735] transition hover:text-[#7890a7]"
+                >Locations</a
+              >
+            </li>
+            <li>
+              <a
+                href="#contact"
+                class="whitespace-nowrap text-[14px] text-[#292735] transition hover:text-[#7890a7]"
+                >Contact</a
+              >
+            </li>
+          </ul>
+        </nav>
+
+        <!-- Desktop Right Side -->
+        <div
+          class="hidden items-center gap-5 min-[1120px]:flex font-sans font-normal"
+        >
+          <!-- Phone -->
+          <a
+            href="tel:4074827788"
+            class="flex items-center gap-2 whitespace-nowrap text-[14px] text-[#527393]"
+          >
+            <img
+              src="./assets/Call.png"
+              class="h-4 w-5 object-contain"
+              alt=""
+            />
+            <span>407 482 7788</span>
+          </a>
+
+          <!-- Language -->
+          <button
+            type="button"
+            class="flex items-center gap-1 whitespace-nowrap text-[14px] text-[#292735]"
+          >
+            <img
+              src="./assets/united-kingdom.png"
+              alt="English"
+              class="h-4 w-5 object-cover"
+            />
+
+            <span>En</span>
+
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="1.5"
+              stroke="currentColor"
+              class="h-3 w-3"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="m19.5 8.25-7.5 7.5-7.5-7.5"
+              />
+            </svg>
+          </button>
+
+          <!-- Appointment Button -->
+          <a
+            href="#"
+            class="whitespace-nowrap rounded-full bg-[#2B283B] px-5 py-2.5 text-center text-[14px] font-medium text-white transition hover:bg-[#414052]"
+          >
+            Schedule Appointment
+          </a>
+        </div>
+
+        <!-- Hamburger Button -->
+        <button
+          id="menuToggle"
+          type="button"
+          class="flex h-10 w-10 flex-col items-center justify-center gap-[5px] rounded-md border border-gray-200 bg-white min-[1120px]:hidden"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobileMenu"
+        >
+          <span
+            class="h-[2px] w-5 rounded bg-[#292735] transition-all duration-300"
+          ></span>
+          <span
+            class="h-[2px] w-5 rounded bg-[#292735] transition-all duration-300"
+          ></span>
+          <span
+            class="h-[2px] w-5 rounded bg-[#292735] transition-all duration-300"
+          ></span>
+        </button>
+      </div>
+
+      <!-- Mobile Menu -->
+      <nav
+        id="mobileMenu"
+        aria-label="Mobile navigation"
+        class="absolute left-0 top-full z-50 hidden w-full border-t border-gray-100 bg-white px-5 py-5 shadow-lg min-[1120px]:hidden"
+      >
+        <!-- Mobile Links -->
+        <ul class="m-0 flex list-none flex-col p-0 font-sans font-normal">
+          <li class="w-full border-b border-gray-100 py-[12px]">
+            <a
+              href="./index.html"
+              class="block text-sm transition hover:text-[#7890a7]"
+            >
+              Home
+            </a>
+          </li>
+          <li class="w-full border-b border-gray-100 py-[12px]">
+            <a
+              href="./about.html"
+              class="block text-sm transition hover:text-[#7890a7]"
+            >
+              About
+            </a>
+          </li>
+          <li class="w-full border-b border-gray-100 py-[12px]">
+            <a
+              href="./screening.html"
+              class="block text-sm transition hover:text-[#7890a7]"
+            >
+              Screening
+            </a>
+          </li>
+          <li class="w-full border-b border-gray-100 py-[12px]">
+            <a
+              href="./services.html"
+              class="block text-sm transition hover:text-[#7890a7]"
+            >
+              Treatments
+            </a>
+          </li>
+          <li class="w-full border-b border-gray-100 py-[12px]">
+            <a
+              href="#locations"
+              class="block text-sm transition hover:text-[#7890a7]"
+            >
+              Locations
+            </a>
+          </li>
+          <li class="w-full border-b border-gray-100 py-[12px]">
+            <a
+              href="#contact"
+              class="block text-sm transition hover:text-[#7890a7]"
+            >
+              Contact
+            </a>
+          </li>
+        </ul>
+
+        <!-- Mobile Phone -->
+        <a
+          href="tel:4074827788"
+          class="mt-5 flex items-center gap-2 text-sm text-[#527393] font-sans font-normal"
+        >
+          <img src="./assets/Call.png" class="h-4 w-5 object-cover" alt="" />
+          <span>407 482 7788</span>
+        </a>
+
+        <!-- Mobile Language -->
+        <button type="button" class="mt-4 flex items-center gap-2 text-sm">
+          <img
+            src="./assets/united-kingdom.png"
+            alt="English"
+            class="h-3 w-4 object-cover"
+          />
+          <span class="font-sans font-normal">English</span>
+          <span class="text-xs">⌄</span>
+        </button>
+
+        <!-- Mobile Appointment -->
+        <a
+          href="#"
+          class="mt-5 block w-full rounded-full bg-[#2B283B] px-5 py-3 font-sans font-normal text-center text-sm w-fit! text-white transition hover:bg-[#414052]"
+        >
+          Schedule Appointment
+        </a>
+      </nav>
+    </header>
+    <main>
+      <!--------------------Hero Section ------------------->
+      <section class="mx-auto mt-2 w-full max-w-[1440px] px-[20px]">
+        <!-- Hero Background Image -->
+        <div
+          class="flex items-center justify-center rounded-xl bg-cover bg-no-repeat bg-center px-4 pt-[80px] pb-[80px] max-2xl:min-h-screen"
+          style="background-image: url(&quot;./assets/about-banner.png&quot;)"
+        >
+          <!-- Hero Content -->
+          <div
+            class="flex w-full max-w-[1050px] flex-col items-center text-center text-white"
+          >
+            <!-- Heading -->
+            <h1
+              class="font-[instrument] text-[35px] max-w-[610px] font-normal leading-[1em] sm:text-3xl md:text-4xl lg:text-[62px]"
+            >
+              <span class="font-[inria] italic">About</span> Orlando Heart &
+              Vascular Center
+            </h1>
+
+            <!-- Description -->
+            <p
+              class="mt-4 max-w-[1090px] text-[16px] leading-[1.2em] font-sans font-extralight text-white sm:text-xl"
+            >
+              Board-certified cardiologists providing expert heart and vascular
+              care across Central Florida since [year founded]. Three convenient
+              locations, same-week appointments, comprehensive diagnostics.
+            </p>
+
+            <!-- Buttons -->
+            <div
+              class="mt-6 flex w-full flex-col items-center justify-center gap-3 sm:flex-row"
+            >
+              <a
+                href="#"
+                class="w-full rounded-full bg-white px-6 py-3 text-[16px] font-medium text-[#292735] shadow-sm transition hover:bg-gray-100 sm:w-auto"
+              >
+                Meet Our Cardiologists
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-----------------Our-cards------------------->
+      <section class="w-full px-4 py-[30px] lg:py-[60px] sm:px-6 lg:px-8">
+        <div
+          class="mx-auto grid max-w-[1222px] grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3 lg:gap-6"
+        >
+          <!-- Our Mission -->
+          <div
+            class="flex flex-col gap-2.5 items-center rounded-xl bg-white sm:px-10 px-5 py-7 text-center shadow-[0_16px_44px_rgba(213,219,228,0.44)] transition-all duration-300 hover:-translate-y-1"
+          >
+            <div
+              class="mb-4 flex size-[90px] items-center justify-center rounded-full bg-[#F5F5F5]"
+            >
+              <img
+                src="./assets/our-icon1.png"
+                class="size-[45px] object-cover"
+                alt="our-icon1"
+              />
+            </div>
+
+            <h3 class="mb-3 text-2xl font-semibold text-[#212529]">
+              Our Mission
+            </h3>
+
+            <p class="text-lg leading-relaxed text-[#464747]">
+              To provide exceptional cardiovascular care with compassion,
+              expertise, and convenience—helping Central Florida families live
+              heart-healthy lives.
+            </p>
+          </div>
+
+          <!-- Our Approach -->
+          <div
+            class="flex flex-col gap-2.5 items-center rounded-xl bg-[#F7F5FF] px-5 py-7 text-center shadow-[0_16px_44px_rgba(213,219,228,0.44)] transition-all duration-300 hover:-translate-y-1"
+          >
+            <div
+              class="mb-4 flex size-[90px] items-center justify-center rounded-full bg-[#EEEAFE]"
+            >
+              <img
+                src="./assets/our-icon2.png"
+                class="size-[45px] object-cover"
+                alt="our-icon2"
+              />
+            </div>
+
+            <h3 class="text-2xl font-semibold text-[#212529]">Our Approach</h3>
+
+            <p class="text-lg leading-relaxed text-[#464747]">
+              We combine board-certified cardiology expertise with advanced
+              on-site diagnostics and same-week availability, ensuring you get
+              answers and treatment quickly.
+            </p>
+          </div>
+
+          <!-- Our Values -->
+          <div
+            class="flex flex-col gap-2.5 items-center rounded-xl bg-white px-5 py-7 text-center shadow-[0_8px_30px_rgba(40,45,70,0.08)] transition-all duration-300 hover:-translate-y-1 sm:col-span-2 lg:col-span-1"
+          >
+            <div
+              class="mb-4 flex size-[90px] items-center justify-center rounded-full bg-[#F5F5F5]"
+            >
+              <img
+                src="./assets/our-icon3.png"
+                class="size-[45px] object-cover"
+                alt="our-icon3"
+              />
+            </div>
+
+            <h3 class="text-2xl font-semibold text-[#212529]">Our Values</h3>
+
+            <p class="text-lg leading-relaxed text-[#464747]">
+              Expert care, personalized attention, and accessible service at
+              three convenient locations across Orlando, Lake Mary, and Oviedo.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-------Choose section--------->
+
+      <section class="w-full px-5 pb-[30px] lg:pb-[60px] sm:px-6 lg:px-8">
+        <div class="mx-auto max-w-[1440px]">
+          <!-- Heading -->
+          <div class="mb-10 text-center">
+            <h2
+              class="font-[instrument] text-[30px] font-medium leading-tight text-[#212529] lg:text-[60px]"
+            >
+              Why Patients
+              <span class="font-[inria] font-bold italic text-[#9787E5]"
+                >Choose</span
+              >
+              <br />
+              Orlando Heart & Vascular Center
+            </h2>
+          </div>
+
+          <!-- Main Layout -->
+          <div
+            class="grid grid-cols-2 items-stretch gap-x-3 gap-y-0 sm:gap-x-5 md:grid-cols-[minmax(0,1fr)_minmax(0,1.5fr)_minmax(0,1fr)] md:gap-x-0 md:gap-y-45 max-md:grid-cols-2 max-sm:grid-cols-1 max-md:gap-[20px]"
+          >
+            <!-- Card 1: Top Left -->
+            <div
+              class="flex flex-col gap-[10px] justify-center rounded-xl border border-[#E9E5FD] bg-white py-[30px] px-2.5 lg:px-[30px] lg:py-[50px] text-center shadow-[0_16px_44px_rgba(213,219,228,0.44)] sm:px-4 sm:py-5 md:col-start-1 md:row-start-1"
+            >
+              <h3
+                class="mb-2 text-[16px] font-semibold text-[#212529] sm:text-[18px] lg:text-[24px]"
+              >
+                Board-Certified Specialists
+              </h3>
+              <p
+                class="text-[14px] leading-relaxed text-[#464747] sm:text-[13px] lg:text-[18px]"
+              >
+                Our cardiologists are board-certified with decades of combined
+                experience treating coronary disease, heart failure, and
+                vascular conditions.
+              </p>
+            </div>
+
+            <!-- Card 2: Top Right on Mobile, Bottom Left on Desktop -->
+            <div
+              class="flex flex-col gap-[10px] justify-center rounded-xl border border-[#E9E5FD] bg-white py-[30px] px-2.5 lg:px-[30px] lg:py-[50px] text-center shadow-[0_16px_44px_rgba(213,219,228,0.44)] sm:px-4 sm:py-5 md:col-start-1 md:row-start-2"
+            >
+              <h3
+                class="mb-2 text-[16px] font-semibold text-[#212529] sm:text-[18px] lg:text-[24px]"
+              >
+                Comprehensive On-Site Testing
+              </h3>
+              <p
+                class="text-[14px] leading-relaxed text-[#464747] sm:text-[13px] lg:text-[18px]"
+              >
+                From echocardiograms to stress tests to vascular ultrasounds—all
+                performed in-office for fast answers and seamless care.
+              </p>
+            </div>
+
+            <!-- Center Image -->
+            <div
+              class="col-span-2 flex w-full items-center justify-center md:col-span-1 md:col-start-2 md:row-span-2 md:row-start-1 max-sm:hidden"
+            >
+              <img
+                src="./assets/heart-with-connectors.png"
+                alt="Heart icon with decorative connector lines"
+                class="h-auto w-full max-w-[280px] object-contain md:max-h-[460px] md:max-w-[492px]"
+              />
+            </div>
+
+            <!-- Card 3: Bottom Left on Mobile, Top Right on Desktop -->
+            <div
+              class="flex flex-col gap-[10px] justify-center rounded-xl border border-[#E9E5FD] bg-white py-[30px] px-2.5 lg:px-[30px] lg:py-[50px] text-center shadow-[0_16px_44px_rgba(213,219,228,0.44)] sm:px-4 sm:py-5 md:col-start-3 md:row-start-1"
+            >
+              <h3
+                class="mb-2 text-[16px] font-semibold text-[#212529] sm:text-[18px] lg:text-[24px]"
+              >
+                Same-Week Appointments
+              </h3>
+              <p
+                class="text-[14px] leading-relaxed text-[#464747] sm:text-[13px] lg:text-[18px]"
+              >
+                No waiting months to be seen. We offer same-week appointments at
+                all three locations for urgent concerns.
+              </p>
+            </div>
+
+            <!-- Card 4: Bottom Right -->
+            <div
+              class="flex flex-col gap-[10px] justify-center rounded-xl border border-[#E9E5FD] bg-white py-[30px] px-2.5 lg:px-[30px] lg:py-[50px] text-center shadow-[0_16px_44px_rgba(213,219,228,0.44)] sm:px-4 sm:py-5 md:col-start-3 md:row-start-2"
+            >
+              <h3
+                class="mb-2 text-[16px] font-semibold text-[#212529] sm:text-[18px] lg:text-[24px]"
+              >
+                Coordinated, Personalized Care
+              </h3>
+              <p
+                class="text-[14px] leading-relaxed text-[#464747] sm:text-[13px] lg:text-[18px]"
+              >
+                We don't just treat symptoms. We coordinate with your other
+                doctors and create long-term plans tailored to your health
+                goals.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-------------Numbers-section-------->
+
+      <section class="w-full px-5 pb-[30px] lg:pb-[60px] sm:px-6 lg:px-8">
+        <div class="mx-auto max-w-[1440px]">
+          <!-- Heading -->
+          <div class="mb-8 text-center sm:mb-10">
+            <h2
+              class="font-[instrument] text-[30px] font-medium leading-tight text-[#292D32] lg:text-[60px]"
+            >
+              Our Impact in
+              <span class="font-[inria] font-medium italic text-[#9787E5]"
+                >Numbers</span
+              >
+            </h2>
+          </div>
+
+          <!-- Main Layout -->
+          <div
+            class="flex flex-col gap-5 min-[820px]:flex-row min-[820px]:items-stretch lg:gap-6"
+          >
+            <!-- Left Image -->
+            <div class="w-full overflow-hidden rounded-xl min-[820px]:w-[30%]">
+              <img
+                src="./assets/impact-image.png"
+                alt="Doctor discussing heart health with a patient"
+                class="w-full object-cover h-full"
+              />
+            </div>
+
+            <!-- Right Statistics Card -->
+            <div
+              class="flex w-full flex-col rounded-3xl border border-[#F0EDFA] bg-white p-4 shadow-[0_16px_44px_rgba(213,219,228,0.44)] sm:p-5 md:flex-1 lg:px-[36px] lg:py-[28px]"
+            >
+              <!-- Statistics -->
+              <div class="grid grid-cols-2 gap-3 sm:gap-8">
+                <div class="rounded-2xl bg-[#F7F5FF] p-3 sm:p-4">
+                  <h3
+                    class="mb-1 text-[20px] font-bold text-[#9787E5] sm:text-[28px]"
+                  >
+                    20,000+
+                  </h3>
+                  <p
+                    class="text-[16px] leading-snug text-[#464747] sm:text-[24px]"
+                  >
+                    Patients Served
+                  </p>
+                </div>
+                <div class="rounded-2xl bg-[#F7F5FF] p-3 sm:p-4">
+                  <h3
+                    class="mb-1 text-[20px] font-bold text-[#9787E5] sm:text-[28px]"
+                  >
+                    30+
+                  </h3>
+                  <p
+                    class="text-[16px] leading-snug text-[#464747] sm:text-[24px]"
+                  >
+                    Years Combined Experience
+                  </p>
+                </div>
+                <div class="rounded-2xl bg-[#F7F5FF] p-3 sm:p-4">
+                  <h3
+                    class="mb-1 text-[20px] font-bold text-[#9787E5] sm:text-[28px]"
+                  >
+                    3
+                  </h3>
+                  <p
+                    class="text-[16px] leading-snug text-[#464747] sm:text-[24px]"
+                  >
+                    Central Florida Locations
+                  </p>
+                </div>
+                <div class="rounded-2xl bg-[#F7F5FF] p-3 sm:p-4">
+                  <h3
+                    class="mb-1 text-[20px] font-bold text-[#9787E5] sm:text-[28px]"
+                  >
+                    88%
+                  </h3>
+                  <p
+                    class="text-[16px] leading-snug text-[#464747] sm:text-[24px]"
+                  >
+                    Of Patients Would Recommend Us*
+                  </p>
+                </div>
+              </div>
+
+              <!-- Highlights -->
+              <div class="mt-5 flex flex-col gap-2">
+                <div class="text-[#464747] flex items-center gap-3">
+                  <img
+                    src="./assets/fi_753344.png"
+                    class="size-5 object-cover"
+                    alt=""
+                  />
+                  <p class="text-lg">
+                    <strong>500+</strong> Heart Procedures Performed Annually
+                  </p>
+                </div>
+
+                <div class="text-[#464747] flex items-center gap-3">
+                  <img
+                    src="./assets/fi_753344.png"
+                    class="size-5 object-cover"
+                    alt=""
+                  />
+                  <p class="text-lg">
+                    <strong> 95% </strong>Same-Week Appointment Availability
+                  </p>
+                </div>
+
+                <div class="text-[#464747] flex items-center gap-3">
+                  <img
+                    src="./assets/fi_753344.png"
+                    class="size-5 object-cover"
+                    alt=""
+                  />
+                  <p class="text-lg">
+                    <strong> 15+</strong> Insurance Plans Accepted
+                  </p>
+                </div>
+              </div>
+
+              <!-- Footnote -->
+              <p class="mt-12 text-[12px] leading-relaxed text-[#464747]">
+                *Based on positive reviews (once you hit 4.0 stars, update this
+                to "4.8-star average rating")
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!--meet our board-section-->
+
+      <section class="w-full px-5 pb-[30px] lg:pb-[60px] sm:px-6 lg:px-8">
+        <div class="mx-auto max-w-[1440px]">
+          <!-- Heading -->
+          <div class="mb-8 text-center sm:mb-10">
+            <h2
+              class="font-[instrument] text-[30px] font-medium leading-tight text-[#292D32] lg:text-[60px]"
+            >
+              Meet Our Board-Certified
+              <span class="font-[inria] font-medium italic text-[#9787E5]"
+                >Cardiologists</span
+              >
+            </h2>
+
+            <p class="mt-3 text-[16px] text-[#464747] sm:text-[25px]">
+              Expert cardiovascular specialists dedicated to your heart health
+            </p>
+          </div>
+
+          <!-- Doctors Grid -->
+          <div
+            class="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3 lg:gap-6"
+          >
+            <!-- Doctor Card 1 -->
+            <div
+              class="flex flex-col overflow-hidden rounded-3xl bg-white shadow-[0_16px_44px_rgba(213,219,228,0.44)]"
+            >
+              <img
+                src="./assets/board-img.png"
+                alt="Dr. Satya Sompalli"
+                class="w-full h-[400px] object-cover rounded-3xl"
+              />
+
+              <div class="flex flex-1 flex-col p-4 sm:p-[24px] gap-3">
+                <h3 class="text-[24px] font-semibold text-[#212529]">
+                  Satya Sompalli, MD, FACC
+                </h3>
+
+                <p class="mt-1 text-[18px] font-semibold text-[#292735]">
+                  Interventional Cardiologist
+                </p>
+
+                <p class="mt-3 text-[18px] leading-[1.3em] text-[#464747]">
+                  30+ years of experience treating coronary disease, heart
+                  failure, and vascular conditions. Fellowship-trained in
+                  interventional cardiology.
+                </p>
+
+                <a href="#" class="mt-3 text-[14px] font-bold text-[#302B43]">
+                  LinkedIn Profile
+                </a>
+
+                <div class="mt-auto pt-4">
+                  <a
+                    href="#"
+                    class="inline-flex rounded-full bg-[#2B2740] px-5 py-3 font-medium text-base text-white transition-colors hover:bg-[#9787E5]"
+                  >
+                    View Full Bio
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Doctor Card 2 -->
+            <div
+              class="flex flex-col overflow-hidden rounded-3xl bg-white shadow-[0_16px_44px_rgba(213,219,228,0.44)]"
+            >
+              <img
+                src="./assets/board-img.png"
+                alt="Dr. Satya Sompalli"
+                class="w-full h-[400px] object-cover rounded-3xl"
+              />
+
+              <div class="flex flex-1 flex-col p-4 sm:p-[24px] gap-3">
+                <h3 class="text-[24px] font-semibold text-[#212529]">
+                  Satya Sompalli, MD, FACC
+                </h3>
+
+                <p class="mt-1 text-[18px] font-semibold text-[#292735]">
+                  Interventional Cardiologist
+                </p>
+
+                <p class="mt-3 text-[18px] leading-[1.3em] text-[#464747]">
+                  30+ years of experience treating coronary disease, heart
+                  failure, and vascular conditions. Fellowship-trained in
+                  interventional cardiology.
+                </p>
+
+                <a href="#" class="mt-3 text-[14px] font-bold text-[#302B43]">
+                  LinkedIn Profile
+                </a>
+
+                <div class="mt-auto pt-4">
+                  <a
+                    href="#"
+                    class="inline-flex rounded-full bg-[#2B2740] px-5 py-3 font-medium text-base text-white transition-colors hover:bg-[#9787E5]"
+                  >
+                    View Full Bio
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Doctor Card 3 -->
+            <div
+              class="flex flex-col overflow-hidden rounded-3xl bg-white shadow-[0_16px_44px_rgba(213,219,228,0.44)]"
+            >
+              <img
+                src="./assets/board-img.png"
+                alt="Dr. Satya Sompalli"
+                class="w-full h-[400px] object-cover rounded-3xl"
+              />
+
+              <div class="flex flex-1 flex-col p-4 sm:p-[24px] gap-3">
+                <h3 class="text-[24px] font-semibold text-[#212529]">
+                  Satya Sompalli, MD, FACC
+                </h3>
+
+                <p class="mt-1 text-[18px] font-semibold text-[#292735]">
+                  Interventional Cardiologist
+                </p>
+
+                <p class="mt-3 text-[18px] leading-[1.3em] text-[#464747]">
+                  30+ years of experience treating coronary disease, heart
+                  failure, and vascular conditions. Fellowship-trained in
+                  interventional cardiology.
+                </p>
+
+                <a href="#" class="mt-3 text-[14px] font-bold text-[#302B43]">
+                  LinkedIn Profile
+                </a>
+
+                <div class="mt-auto pt-4">
+                  <a
+                    href="#"
+                    class="inline-flex rounded-full bg-[#2B2740] px-5 py-3 font-medium text-base text-white transition-colors hover:bg-[#9787E5]"
+                  >
+                    View Full Bio
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!------Book appointment--------->
+      <section class="w-full px-5 pb-[30px] lg:pb-[60px] sm:px-6 lg:px-8">
+        <div class="mx-auto max-w-[1440px]">
+          <!-- Heading -->
+          <div class="mb-12 text-center">
+            <h2
+              class="text-[30px] font-medium font-[instrument] leading-tight text-[#212529] sm:text-[32px] lg:text-[60px]"
+            >
+              Ready to Take Control of Your Heart
+              <span class="font-[inria] italic text-[#9787E5]"> Health ?</span>
+            </h2>
+
+            <p class="text-[#464747] text-[25px] mt-5">
+              Same-week appointments available at all three locations. Most
+              insurance accepted.
+            </p>
+          </div>
+
+          <!-- Button -->
+          <div
+            class="flex items-center justify-center gap-[10px] flex-col sm:flex-row mt-[30px] lg:mt-[60px]"
+          >
+            <a
+              href="#"
+              class="inline-flex items-center justify-center rounded-full bg-[#9787E5] p-2.5 sm:px-7 sm:py-3 text-[16px] font-medium text-white transition duration-300 hover:bg-[#8573d4] sm:px-9 lg:text-[20px]"
+            >
+              Book Same-Week Appointment
+            </a>
+            <a
+              href="#"
+              class="inline-flex items-center justify-center border border-[#272727] rounded-full p-2.5 sm:px-7 sm:py-3 text-[16px] font-medium text-[#272727] transition duration-300 hover:bg-[#8573d4] sm:px-9 lg:text-[20px]"
+            >
+              Call - 407-482-7788
+            </a>
+          </div>
+
+          <!-- Cards -->
+          <div
+            class="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3 sm:mt-[30px] lg:mt-[50px]"
+          >
+            <!-- Card 1 -->
+            <div
+              class="flex flex-col rounded-2xl bg-white p-5 shadow-[0_8px_25px_rgba(30,40,60,0.08)]"
+            >
+              <!-- Card Heading -->
+              <h3
+                class="mb-4 text-[20px] font-medium text-[#212529] sm:text-[24px]"
+              >
+                Main Office - Lake Underhill
+              </h3>
+
+              <!-- Address -->
+              <div
+                class="mb-3 flex items-start gap-3 text-[16px] text-[#555] sm:text-[18px]"
+              >
+                <i class="fa-solid fa-location-dot mt-1 text-[#9787E5]"></i>
+
+                <p>11616 Lake Underhill Rd, Ste 215, Orlando</p>
+              </div>
+
+              <!-- Timing -->
+              <div
+                class="flex items-start gap-3 text-[16px] text-[#555] sm:text-[18px]"
+              >
+                <i class="fa-regular fa-clock mt-1 text-[#9787E5]"></i>
+
+                <div>
+                  <p>Mon-Fri: 8:00 AM - 5:00 PM</p>
+                  <p>Sat: 9:00 AM - 1:00 PM</p>
+                </div>
+              </div>
+
+              <!-- Divider -->
+              <div class="my-4 border-t border-gray-200"></div>
+
+              <!-- Buttons -->
+              <div class="flex items-center gap-3">
+                <a
+                  href="#"
+                  class="flex flex-1 items-center justify-center rounded-full border border-[#2B283D] px-3 py-2 text-[14px] text-[#2B283D] transition hover:bg-[#2B283D] hover:text-white sm:text-[16px]"
+                >
+                  Get Directions
+                </a>
+
+                <a
+                  href="tel:+14075551234"
+                  class="flex items-center justify-center gap-2 rounded-full bg-[#2B283D] px-4 py-2 text-[14px] text-white transition hover:bg-[#9787E5] sm:text-[16px]"
+                >
+                  Call
+                  <img
+                    src="./assets/call-calling.png"
+                    class="w-[15px] object-cover h-[15px]"
+                    alt=""
+                  />
+                </a>
+              </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div
+              class="flex flex-col rounded-2xl bg-white p-5 shadow-[0_8px_25px_rgba(30,40,60,0.08)]"
+            >
+              <h3
+                class="mb-4 text-[20px] font-medium text-[#212529] sm:text-[24px]"
+              >
+                Main Office - Lake Underhill
+              </h3>
+
+              <div
+                class="mb-3 flex items-start gap-3 text-[16px] text-[#555] sm:text-[18px]"
+              >
+                <i class="fa-solid fa-location-dot mt-1 text-[#9787E5]"></i>
+
+                <p>11616 Lake Underhill Rd, Ste 215, Orlando</p>
+              </div>
+
+              <div
+                class="flex items-start gap-3 text-[16px] text-[#555] sm:text-[18px]"
+              >
+                <i class="fa-regular fa-clock mt-1 text-[#9787E5]"></i>
+
+                <div>
+                  <p>Mon-Fri: 8:00 AM - 5:00 PM</p>
+                  <p>Sat: 9:00 AM - 1:00 PM</p>
+                </div>
+              </div>
+
+              <div class="my-4 border-t border-gray-200"></div>
+
+              <div class="flex items-center gap-3">
+                <a
+                  href="#"
+                  class="flex flex-1 items-center justify-center rounded-full border border-[#2B283D] px-3 py-2 text-[14px] text-[#2B283D] transition hover:bg-[#2B283D] hover:text-white sm:text-[16px]"
+                >
+                  Get Directions
+                </a>
+
+                <a
+                  href="tel:+14075551234"
+                  class="flex items-center justify-center gap-2 rounded-full bg-[#2B283D] px-4 py-2 text-[14px] text-white transition hover:bg-[#9787E5] sm:text-[16px]"
+                >
+                  Call
+                  <img
+                    src="./assets/call-calling.png"
+                    class="w-[15px] object-cover h-[15px]"
+                    alt=""
+                  />
+                </a>
+              </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div
+              class="flex flex-col rounded-2xl bg-white p-5 shadow-[0_8px_25px_rgba(30,40,60,0.08)]"
+            >
+              <h3
+                class="mb-4 text-[20px] font-medium text-[#212529] sm:text-[24px]"
+              >
+                Main Office - Lake Underhill
+              </h3>
+
+              <div
+                class="mb-3 flex items-start gap-3 text-[16px] text-[#555] sm:text-[18px]"
+              >
+                <i class="fa-solid fa-location-dot mt-1 text-[#9787E5]"></i>
+
+                <p>11616 Lake Underhill Rd, Ste 215, Orlando</p>
+              </div>
+
+              <div
+                class="flex items-start gap-3 text-[16px] text-[#555] sm:text-[18px]"
+              >
+                <i class="fa-regular fa-clock mt-1 text-[#9787E5]"></i>
+
+                <div>
+                  <p>Mon-Fri: 8:00 AM - 5:00 PM</p>
+                  <p>Sat: 9:00 AM - 1:00 PM</p>
+                </div>
+              </div>
+
+              <div class="my-4 border-t border-gray-200"></div>
+
+              <div class="flex items-center gap-3">
+                <a
+                  href="#"
+                  class="flex flex-1 items-center justify-center rounded-full border border-[#2B283D] px-3 py-2 text-[14px] text-[#2B283D] transition hover:bg-[#2B283D] hover:text-white sm:text-[16px]"
+                >
+                  Get Directions
+                </a>
+
+                <a
+                  href="tel:+14075551234"
+                  class="flex items-center justify-center gap-2 rounded-full bg-[#2B283D] px-4 py-2 text-[14px] text-white transition hover:bg-[#9787E5] sm:text-[16px]"
+                >
+                  Call
+                  <img
+                    src="./assets/call-calling.png"
+                    class="w-[15px] object-cover h-[15px]"
+                    alt=""
+                  />
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!----------Review-section-------->
+
+      <section class="w-full px-5 pb-[30px] lg:pb-[60px] sm:px-6 lg:px-8">
+        <div class="mx-auto max-w-[1440px]">
+          <!-- Heading -->
+          <div class="mb-8 text-center lg:mb-10">
+            <h2
+              class="font-[instrument] text-[30px] font-medium text-[#292D32] lg:text-[60px]"
+            >
+              What Our Patients
+              <span class="font-[inria] font-medium italic text-[#9787E5]"
+                >Say</span
+              >
+            </h2>
+
+            <p class="mt-3 text-[16px] text-[#464747] sm:text-[25px]">
+              Real experiences from Central Florida families we've cared for
+            </p>
+          </div>
+
+          <!-- Reviews Grid -->
+          <div
+            class="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-6 lg:gap-6"
+          >
+            <!-- Review 1 -->
+            <div
+              class="flex flex-col rounded-3xl bg-white p-7 shadow-[0_16px_44px_rgba(213,219,228,0.44)] lg:col-span-2"
+            >
+              <span class="mb-3">
+                <img src="./assets/quote.png" class="size-11" alt=""
+              /></span>
+
+              <p class="mb-5 text-[20px] leading-relaxed text-[#464747]">
+                Dr. Sompalli took the time to explain my heart condition in a
+                way I could understand. He didn't rush me, answered all my
+                questions, and gave me peace of mind. The staff is wonderful
+                too.
+              </p>
+
+              <div class="mt-auto flex items-center justify-between gap-2">
+                <span class="text-[16px] text-[#464747]"
+                  >— Patricia M., Lake Mary</span
+                >
+                <div
+                  class="flex items-center gap-1"
+                  aria-label="5 out of 5 stars"
+                >
+                  <img src="./assets/stars.png" class="size-5" />
+                  <img src="./assets/stars.png" class="size-5" />
+                  <img src="./assets/stars.png" class="size-5" />
+                  <img src="./assets/stars.png" class="size-5" />
+                  <img src="./assets/stars.png" class="size-5" />
+                </div>
+              </div>
+            </div>
+
+            <!-- Review 2 -->
+            <div
+              class="flex flex-col rounded-3xl bg-white p-7 shadow-[0_16px_44px_rgba(213,219,228,0.44)] lg:col-span-2"
+            >
+              <span class="mb-3">
+                <img src="./assets/quote.png" class="size-11" alt=""
+              /></span>
+
+              <p class="mb-5 text-[20px] leading-relaxed text-[#464747]">
+                I was able to get an appointment the same week I called, which
+                was critical because I was having chest pain. They did all the
+                testing right there in the office and I had answers that day.
+                Highly recommend.
+              </p>
+
+              <div class="mt-auto flex items-center justify-between gap-2">
+                <span class="text-[16px] text-[#464747]"
+                  >— Robert T., Orlando</span
+                >
+                <div class="flex items-center gap-1">
+                  <img src="./assets/stars.png" class="size-5" alt="stars" />
+                  <img src="./assets/stars.png" class="size-5" alt="stars" />
+                  <img src="./assets/stars.png" class="size-5" alt="stars" />
+                  <img src="./assets/stars.png" class="size-5" alt="stars" />
+                  <img src="./assets/stars.png" class="size-5" alt="stars" />
+                </div>
+              </div>
+            </div>
+
+            <!-- Review 3 -->
+            <div
+              class="flex flex-col rounded-3xl bg-white p-7 shadow-[0_16px_44px_rgba(213,219,228,0.44)] lg:col-span-2"
+            >
+              <span class="mb-3">
+                <img src="./assets/quote.png" class="size-11" alt=""
+              /></span>
+
+              <p class="mb-5 text-[20px] leading-relaxed text-[#464747]">
+                Testimonial 3 (bottom left card): "After my heart attack, Dr.
+                Sompalli coordinated my entire care—cardiologist, medications,
+                lifestyle changes. Five years later, I'm healthier than ever. He
+                saved my life.
+              </p>
+
+              <div class="mt-auto flex items-center justify-between gap-2">
+                <span class="text-[16px] text-[#464747]"
+                  >— James K., Oviedo</span
+                >
+                <div class="flex items-center gap-1">
+                  <img src="./assets/stars.png" class="size-5" alt="stars" />
+                  <img src="./assets/stars.png" class="size-5" alt="stars" />
+                  <img src="./assets/stars.png" class="size-5" alt="stars" />
+                  <img src="./assets/stars.png" class="size-5" alt="stars" />
+                  <img src="./assets/stars.png" class="size-5" alt="stars" />
+                </div>
+              </div>
+            </div>
+
+            <!-- Review 4 -->
+            <div
+              class="flex flex-col rounded-3xl bg-white p-7 shadow-[0_16px_44px_rgba(213,219,228,0.44)] lg:col-span-2 lg:col-start-2"
+            >
+              <span class="mb-3">
+                <img src="./assets/quote.png" class="size-11" alt=""
+              /></span>
+
+              <p class="mb-5 text-[20px] leading-relaxed text-[#464747]">
+                After my heart attack, Dr. Sompalli coordinated my entire
+                care—cardiologist, medications, lifestyle changes. Five years
+                later, I'm healthier than ever. He saved my life.
+              </p>
+
+              <div class="mt-auto flex items-center justify-between gap-2">
+                <span class="text-[16px] text-[#464747]"
+                  >— James K., Oviedo</span
+                >
+                <div class="flex items-center gap-1">
+                  <img src="./assets/stars.png" class="size-5" alt="stars" />
+                  <img src="./assets/stars.png" class="size-5" alt="stars" />
+                  <img src="./assets/stars.png" class="size-5" alt="stars" />
+                  <img src="./assets/stars.png" class="size-5" alt="stars" />
+                  <img src="./assets/stars.png" class="size-5" alt="stars" />
+                </div>
+              </div>
+            </div>
+
+            <!-- Review 5 -->
+            <div
+              class="flex flex-col rounded-3xl bg-white p-7 shadow-[0_16px_44px_rgba(213,219,228,0.44)] lg:col-span-2 lg:col-start-4"
+            >
+              <span class="mb-3">
+                <img src="./assets/quote.png" class="size-11" alt=""
+              /></span>
+
+              <p class="mb-5 text-[20px] leading-relaxed text-[#464747]">
+                I've been seeing Dr. Sompalli for 10 years. He's thorough,
+                knowledgeable, and genuinely cares about his patients. I trust
+                him completely with my heart health.
+              </p>
+
+              <div class="mt-auto flex items-center justify-between gap-2">
+                <span class="text-[16px] text-[#464747]"
+                  >— Michael R., Orlando</span
+                >
+                <div class="flex items-center gap-1">
+                  <img src="./assets/stars.png" class="size-5" alt="stars" />
+                  <img src="./assets/stars.png" class="size-5" alt="stars" />
+                  <img src="./assets/stars.png" class="size-5" alt="stars" />
+                  <img src="./assets/stars.png" class="size-5" alt="stars" />
+                  <img src="./assets/stars.png" class="size-5" alt="stars" />
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Read More Button -->
+          <div class="mt-8 flex justify-center">
+            <a
+              href="#"
+              class="rounded-full border border-[#272727] px-10 mt-[30px] lg:mt-[50px] py-4 text-[25px] font-semibold text-[#292D32] hover:border-[#9787E5] hover:bg-[#9787E5] hover:text-white"
+            >
+              Read More Reviews
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!--------------FAQ's------------>
+
+      <section class="w-full px-5 pb-[30px] lg:pb-[60px] sm:px-6 lg:px-8">
+        <div class="mx-auto max-w-[1440px]">
+          <h2
+            class="text-center mb-7 lg:mb-12 font-[instrument] text-[30px] text-[#212529] lg:text-[60px]"
+          >
+            Frequently Asked
+            <span class="text-[#9787E5] font-[inria] italic">Questions</span>
+          </h2>
+
+          <div
+            id="accordion-open"
+            data-accordion="open"
+            class="rounded-[24px] border border-[#E2E8F0] bg-white p-4 sm:p-6"
+          >
+            <p
+              class="text-[#212529] text-2xl py-[20px] leading-[1em] lg:py-[32px]"
+            >
+              Common questions about our cardiology services
+            </p>
+            <!-- FAQ 1 -->
+            <div class="mb-4">
+              <h3>
+                <button
+                  type="button"
+                  class="flex w-full items-center gap-3 rounded-[16px] bg-[#F5F5F5] px-4 py-3 text-left text-sm text-[#464747] md:text-xl"
+                  data-accordion-target="#faq-body-1"
+                  aria-expanded="false"
+                  aria-controls="faq-body-1"
+                >
+                  <svg
+                    data-accordion-icon
+                    class="size-5 text-[#464747] transition-transform duration-200"
+                    viewBox="0 0 20 20"
+                    fill="none"
+                  >
+                    <path
+                      d="M5 7.5L10 12.5L15 7.5"
+                      stroke="currentColor"
+                      stroke-width="1.5"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                  <span class="font-sans"
+                    >How do I book an appointment online?</span
+                  >
+                </button>
+              </h3>
+
+              <div
+                id="faq-body-1"
+                class="hidden ps-[24px] pt-3 text-sm leading-6 text-[#464747] md:text-xl font-sans"
+              >
+                Click the "Book Appointment" button at the top of the page or
+                call us at 407-482-7788. We offer same-week appointments at all
+                three locations.
+              </div>
+            </div>
+
+            <!-- FAQ 2 -->
+            <div class="mb-4">
+              <h3>
+                <button
+                  type="button"
+                  class="flex w-full items-center gap-3 rounded-[16px] bg-[#F5F5F5] px-4 py-3 text-left text-sm text-[#464747] md:text-xl"
+                  data-accordion-target="#faq-body-2"
+                  aria-expanded="false"
+                  aria-controls="faq-body-2"
+                >
+                  <svg
+                    data-accordion-icon
+                    class="size-5 text-[#464747] transition-transform duration-200"
+                    viewBox="0 0 20 20"
+                    fill="none"
+                  >
+                    <path
+                      d="M5 7.5L10 12.5L15 7.5"
+                      stroke="currentColor"
+                      stroke-width="1.5"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                  <span class="font-sans"
+                    >Can I transfer my medical records digitally?</span
+                  >
+                </button>
+              </h3>
+
+              <div
+                id="faq-body-2"
+                class="hidden ps-[24px] pt-3 text-sm leading-6 text-[#464747] md:text-xl font-sans"
+              >
+                Yes! You can request your records from your previous
+                cardiologist and we'll handle the transfer. Call our office and
+                we'll walk you through the process.
+              </div>
+            </div>
+
+            <!-- FAQ 3 -->
+            <div class="mb-4">
+              <h3>
+                <button
+                  type="button"
+                  class="flex w-full items-center gap-3 rounded-[16px] bg-[#F5F5F5] px-4 py-3 text-left text-sm text-[#464747] md:text-xl"
+                  data-accordion-target="#faq-body-3"
+                  aria-expanded="false"
+                  aria-controls="faq-body-3"
+                >
+                  <svg
+                    data-accordion-icon
+                    class="size-5 text-[#464747] transition-transform duration-200"
+                    viewBox="0 0 20 20"
+                    fill="none"
+                  >
+                    <path
+                      d="M5 7.5L10 12.5L15 7.5"
+                      stroke="currentColor"
+                      stroke-width="1.5"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                  <span class="font-sans"
+                    >What insurance plans do you accept?</span
+                  >
+                </button>
+              </h3>
+
+              <div
+                id="faq-body-3"
+                class="hidden ps-[24px] pt-3 text-sm leading-6 text-[#464747] md:text-xl font-sans"
+              >
+                We accept most major insurance plans including Medicare, Blue
+                Cross Blue Shield, Aetna, Humana, United Healthcare, and more.
+                [View full list →] or call to verify your coverage.
+              </div>
+            </div>
+
+            <!-- FAQ 4 -->
+            <div class="mb-4">
+              <h3>
+                <button
+                  type="button"
+                  class="flex w-full items-center gap-3 rounded-[16px] bg-[#F5F5F5] px-4 py-3 text-left text-sm text-[#464747] md:text-xl"
+                  data-accordion-target="#faq-body-4"
+                  aria-expanded="false"
+                  aria-controls="faq-body-4"
+                >
+                  <svg
+                    data-accordion-icon
+                    class="size-5 text-[#464747] transition-transform duration-200"
+                    viewBox="0 0 20 20"
+                    fill="none"
+                  >
+                    <path
+                      d="M5 7.5L10 12.5L15 7.5"
+                      stroke="currentColor"
+                      stroke-width="1.5"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                  <span class="font-sans"
+                    >Are online consultations available?</span
+                  >
+                </button>
+              </h3>
+
+              <div
+                id="faq-body-4"
+                class="hidden ps-[24px] pt-3 text-sm leading-6 text-[#464747] md:text-xl font-sans"
+              >
+                Yes, we offer telemedicine appointments for follow-ups and
+                medication management. New patient consultations are typically
+                in-person so we can perform necessary testing.
+              </div>
+            </div>
+
+            <!-- FAQ 5 -->
+            <div class="mb-4">
+              <h3>
+                <button
+                  type="button"
+                  class="flex w-full items-center gap-3 rounded-[16px] bg-[#F5F5F5] px-4 py-3 text-left text-sm text-[#464747] md:text-xl"
+                  data-accordion-target="#faq-body-5"
+                  aria-expanded="false"
+                  aria-controls="faq-body-5"
+                >
+                  <svg
+                    data-accordion-icon
+                    class="size-5 text-[#464747] transition-transform duration-200"
+                    viewBox="0 0 20 20"
+                    fill="none"
+                  >
+                    <path
+                      d="M5 7.5L10 12.5L15 7.5"
+                      stroke="currentColor"
+                      stroke-width="1.5"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                  <span class="font-sans">How secure is my medical data?</span>
+                </button>
+              </h3>
+
+              <div
+                id="faq-body-5"
+                class="hidden ps-[24px] pt-3 text-sm leading-6 text-[#464747] md:text-xl font-sans"
+              >
+                We take patient privacy seriously and comply with all HIPAA
+                regulations. Your medical information is stored securely and
+                only shared with your explicit consent.
+              </div>
+            </div>
+
+            <!-- FAQ 6 -->
+            <div class="mb-4">
+              <h3>
+                <button
+                  type="button"
+                  class="flex w-full items-center gap-3 rounded-[16px] bg-[#F5F5F5] px-4 py-3 text-left text-sm text-[#464747] md:text-xl"
+                  data-accordion-target="#faq-body-6"
+                  aria-expanded="false"
+                  aria-controls="faq-body-6"
+                >
+                  <svg
+                    data-accordion-icon
+                    class="size-5 text-[#464747] transition-transform duration-200"
+                    viewBox="0 0 20 20"
+                    fill="none"
+                  >
+                    <path
+                      d="M5 7.5L10 12.5L15 7.5"
+                      stroke="currentColor"
+                      stroke-width="1.5"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                  <span class="font-sans"
+                    >What if I need to reschedule or cancel my
+                    appointment?</span
+                  >
+                </button>
+              </h3>
+
+              <div
+                id="faq-body-6"
+                class="hidden ps-[24px] pt-3 text-sm leading-6 text-[#464747] md:text-xl font-sans"
+              >
+                You can reschedule by calling our office at 407-482-7788. We ask
+                for 24-hour notice when possible so we can offer the slot to
+                another patient.
+              </div>
+            </div>
+
+            <div class="mb-4">
+              <h3>
+                <button
+                  type="button"
+                  class="flex w-full items-center gap-3 rounded-[16px] bg-[#F5F5F5] px-4 py-3 text-left text-sm text-[#464747] md:text-xl"
+                  data-accordion-target="#faq-body-5"
+                  aria-expanded="false"
+                  aria-controls="faq-body-5"
+                >
+                  <svg
+                    data-accordion-icon
+                    class="size-5 text-[#464747] transition-transform duration-200"
+                    viewBox="0 0 20 20"
+                    fill="none"
+                  >
+                    <path
+                      d="M5 7.5L10 12.5L15 7.5"
+                      stroke="currentColor"
+                      stroke-width="1.5"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                  <span class="font-sans">How secure is my medical data?</span>
+                </button>
+              </h3>
+
+              <div
+                id="faq-body-5"
+                class="hidden ps-[24px] pt-3 text-sm leading-6 text-[#464747] md:text-xl font-sans"
+              >
+                We take patient privacy seriously and comply with all HIPAA
+                regulations. Your medical information is stored securely and
+                only shared with your explicit consent.
+              </div>
+            </div>
+
+            <!-- FAQ 7 -->
+            <div class="mb-4">
+              <h3>
+                <button
+                  type="button"
+                  class="flex w-full items-center gap-3 rounded-[16px] bg-[#F5F5F5] px-4 py-3 text-left text-sm text-[#464747] md:text-xl"
+                  data-accordion-target="#faq-body-7"
+                  aria-expanded="false"
+                  aria-controls="faq-body-7"
+                >
+                  <svg
+                    data-accordion-icon
+                    class="size-5 text-[#464747] transition-transform duration-200"
+                    viewBox="0 0 20 20"
+                    fill="none"
+                  >
+                    <path
+                      d="M5 7.5L10 12.5L15 7.5"
+                      stroke="currentColor"
+                      stroke-width="1.5"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                  <span class="font-sans"
+                    >Do I need a referral to see a cardiologist?</span
+                  >
+                </button>
+              </h3>
+
+              <div
+                id="faq-body-7"
+                class="hidden ps-[24px] pt-3 text-sm leading-6 text-[#464747] md:text-xl font-sans"
+              >
+                Most insurance plans do not require a referral, but we recommend
+                checking with your insurance provider. Medicare patients do not
+                need referrals.
+              </div>
+            </div>
+
+            <!-- FAQ 8 -->
+            <div class="mb-4">
+              <h3>
+                <button
+                  type="button"
+                  class="flex w-full items-center gap-3 rounded-[16px] bg-[#F5F5F5] px-4 py-3 text-left text-sm text-[#464747] md:text-xl"
+                  data-accordion-target="#faq-body-8"
+                  aria-expanded="false"
+                  aria-controls="faq-body-8"
+                >
+                  <svg
+                    data-accordion-icon
+                    class="size-5 text-[#464747] transition-transform duration-200"
+                    viewBox="0 0 20 20"
+                    fill="none"
+                  >
+                    <path
+                      d="M5 7.5L10 12.5L15 7.5"
+                      stroke="currentColor"
+                      stroke-width="1.5"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                  <span class="font-sans"
+                    >What should I bring to my first appointment?</span
+                  >
+                </button>
+              </h3>
+
+              <div
+                id="faq-body-8"
+                class="hidden ps-[24px] pt-3 text-sm leading-6 text-[#464747] md:text-xl font-sans"
+              >
+                Please bring:
+                <ul class="mt-2 list-disc pl-5">
+                  <li>Photo ID and insurance card</li>
+                  <li>List of current medications</li>
+                  <li>
+                    Previous test results or medical records (if available)
+                  </li>
+                  <li>List of questions or concerns</li>
+                  <li>Arrive 15 minutes early for check-in</li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- FAQ 9 -->
+            <div class="mb-4">
+              <h3>
+                <button
+                  type="button"
+                  class="flex w-full items-center gap-3 rounded-[16px] bg-[#F5F5F5] px-4 py-3 text-left text-sm text-[#464747] md:text-xl"
+                  data-accordion-target="#faq-body-9"
+                  aria-expanded="false"
+                  aria-controls="faq-body-9"
+                >
+                  <svg
+                    data-accordion-icon
+                    class="size-5 text-[#464747] transition-transform duration-200"
+                    viewBox="0 0 20 20"
+                    fill="none"
+                  >
+                    <path
+                      d="M5 7.5L10 12.5L15 7.5"
+                      stroke="currentColor"
+                      stroke-width="1.5"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                  <span class="font-sans"
+                    >How long is a typical cardiology appointment?</span
+                  >
+                </button>
+              </h3>
+
+              <div
+                id="faq-body-9"
+                class="hidden ps-[24px] pt-3 text-sm leading-6 text-[#464747] md:text-xl font-sans"
+              >
+                New patient appointments are typically 60-90 minutes, including
+                time for evaluation and any necessary testing. Follow-up
+                appointments are usually 20-30 minutes.
+              </div>
+            </div>
+
+            <!-- FAQ 10 -->
+            <div class="mb-4">
+              <h3>
+                <button
+                  type="button"
+                  class="flex w-full items-center gap-3 rounded-[16px] bg-[#F5F5F5] px-4 py-3 text-left text-sm text-[#464747] md:text-xl"
+                  data-accordion-target="#faq-body-10"
+                  aria-expanded="false"
+                  aria-controls="faq-body-10"
+                >
+                  <svg
+                    data-accordion-icon
+                    class="size-5 text-[#464747] transition-transform duration-200"
+                    viewBox="0 0 20 20"
+                    fill="none"
+                  >
+                    <path
+                      d="M5 7.5L10 12.5L15 7.5"
+                      stroke="currentColor"
+                      stroke-width="1.5"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                  <span class="font-sans"
+                    >Do you perform procedures in the office?</span
+                  >
+                </button>
+              </h3>
+
+              <div
+                id="faq-body-10"
+                class="hidden ps-[24px] pt-3 text-sm leading-6 text-[#464747] md:text-xl font-sans"
+              >
+                We perform comprehensive diagnostic testing in-office (stress
+                tests, echocardiograms, vascular ultrasounds). For
+                interventional procedures like angioplasty or stenting, we use
+                local hospitals.
+              </div>
+            </div>
+
+            <!-- FAQ 11 -->
+            <div>
+              <h3>
+                <button
+                  type="button"
+                  class="flex w-full items-center gap-3 rounded-[16px] bg-[#F5F5F5] px-4 py-3 text-left text-sm text-[#464747] md:text-xl"
+                  data-accordion-target="#faq-body-11"
+                  aria-expanded="false"
+                  aria-controls="faq-body-11"
+                >
+                  <svg
+                    data-accordion-icon
+                    class="size-5 text-[#464747] transition-transform duration-200"
+                    viewBox="0 0 20 20"
+                    fill="none"
+                  >
+                    <path
+                      d="M5 7.5L10 12.5L15 7.5"
+                      stroke="currentColor"
+                      stroke-width="1.5"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                  <span class="font-sans"
+                    >What if I have a cardiac emergency?</span
+                  >
+                </button>
+              </h3>
+
+              <div
+                id="faq-body-11"
+                class="hidden ps-[24px] pt-3 text-sm leading-6 text-[#464747] md:text-xl font-sans"
+              >
+                For chest pain, shortness of breath, or other cardiac
+                emergencies, call 911 immediately. For urgent but non-emergency
+                concerns, call our office and we'll help to see you same-day or
+                direct you to appropriate care.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ==================== Footer ==================== -->
+    <footer class="w-full px-2 sm:px-4">
+      <div
+        class="mx-auto max-w-[1440px] rounded-t-xl bg-[#191919] px-5 pb-5 pt-[60px] text-white sm:px-8 lg:px-12"
+      >
+        <!-- Footer Content -->
+        <div
+          class="mx-auto grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-[3fr_1fr_1fr]"
+        >
+          <!-- Logo and Description -->
+          <div>
+            <!-- Logo -->
+            <a href="#" class="mb-4 inline-flex items-center gap-2">
+              <img
+                src="./assets/logo_white 2.png"
+                alt="Orlando Heart & Vascular Center"
+                class="w-[150px] object-contain"
+              />
+            </a>
+
+            <!-- Description -->
+            <p
+              class="mb-[20px] max-w-[260px] font-sans text-[16px] leading-relaxed text-gray-300"
+            >
+              Orlando Heart & Vascular Center, was established for those seeking
+              cardiovascular healthcare tailored to their own terms.
+            </p>
+
+            <!-- Social Links -->
+            <div class="mt-4 flex items-center gap-3">
+              <a
+                href="#"
+                aria-label="Facebook"
+                class="flex h-7 w-7 items-center justify-center rounded bg-[#302b49] text-white transition hover:bg-[#9787E5]"
+              >
+                <i class="fa-brands fa-facebook-f text-sm"></i>
+              </a>
+
+              <a
+                href="#"
+                aria-label="X"
+                class="flex h-7 w-7 items-center justify-center rounded bg-[#302b49] text-white transition hover:bg-[#9787E5]"
+              >
+                <i class="fa-brands fa-x-twitter text-sm"></i>
+              </a>
+
+              <a
+                href="#"
+                aria-label="Instagram"
+                class="flex h-7 w-7 items-center justify-center rounded bg-[#302b49] text-white transition hover:bg-[#9787E5]"
+              >
+                <i class="fa-brands fa-instagram text-sm"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Quick Links -->
+          <div>
+            <h3 class="mb-4 font-sans text-[26px] font-semibold">
+              Quick Links
+            </h3>
+
+            <ul class="space-y-3 text-[16px] text-gray-300">
+              <li>
+                <a href="#" class="transition hover:text-[#9787E5]"> Home </a>
+              </li>
+
+              <li>
+                <a href="#" class="transition hover:text-[#9787E5]"> About </a>
+              </li>
+
+              <li>
+                <a href="#" class="transition hover:text-[#9787E5]">
+                  Our Doctors
+                </a>
+              </li>
+
+              <li>
+                <a href="#" class="transition hover:text-[#9787E5]">
+                  Insurance
+                </a>
+              </li>
+
+              <li>
+                <a href="#" class="transition hover:text-[#9787E5]">
+                  Privacy Policy
+                </a>
+              </li>
+
+              <li>
+                <a href="#" class="transition hover:text-[#9787E5]">
+                  Contacts
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Main Locations -->
+          <div>
+            <h3 class="mb-4 font-sans text-[26px] font-semibold">
+              Main Locations
+            </h3>
+
+            <ul class="space-y-3 font-sans text-[16px] text-gray-300">
+              <!-- Address -->
+              <li class="flex items-start gap-3">
+                <i class="fa-solid fa-location-dot mt-0.5 text-gray-400"></i>
+
+                <span> 11616 Lake Underhill Rd, Ste 215, Orlando, FL </span>
+              </li>
+
+              <!-- Phone -->
+              <li class="flex items-center gap-3">
+                <i class="fa-solid fa-phone-volume text-gray-400"></i>
+
+                <a
+                  href="tel:4074827788"
+                  class="transition hover:text-[#9787E5]"
+                >
+                  407 482 7788
+                </a>
+              </li>
+
+              <!-- Days -->
+              <li class="flex items-center gap-3">
+                <i class="fa-regular fa-clock text-gray-400"></i>
+
+                <span>Monday - Friday</span>
+              </li>
+
+              <!-- Time -->
+              <li class="flex items-center gap-3">
+                <i class="fa-regular fa-clock text-gray-400"></i>
+
+                <span>08:30AM - 05:00 PM</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Copyright -->
+        <div class="mt-8 pt-4 text-center">
+          <p class="font-sans text-[14px] text-gray-300">
+            Copyright 2025, Orlando Heart & Vascular Center, All Rights Reserved
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@2.5.2/dist/flowbite.min.js"></script>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
